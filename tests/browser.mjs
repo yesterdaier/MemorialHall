@@ -17,6 +17,16 @@ try{
  await visit('#/chronicle?view=timeline');assert.equal(await page.locator('.timeline-section').count(),3);
  const data=JSON.parse(fs.readFileSync(path.join(root,'data.json')));
  for(const [type,key]of [['generation','generations'],['volume','volumes'],['period','periods'],['event','events']])for(const x of data[key])await visit('#/chronicle/'+type+'/'+x.id);
+ await visit('#/chronicle/event/vol2-maocao');
+ const catArticle=page.locator('.reader .article-body');
+ assert.deepEqual(await page.locator('.breadcrumbs a').allTextContents(),['群史总目','第二代领导集体','卷二 · 洗涤剂量子时期','休养生息时期','键海遨游']);
+ assert.deepEqual(await catArticle.locator('h2').allTextContents(),['猫槽的建立与早期岁月（2025.8—9）','暗流涌动的“独立王国”（2025.10）','反指导事件和第一次清左（2025.10.13）','素槽群友在猫槽（2025.11）']);
+ assert.equal(await page.locator('.reader-toc .event-link').filter({hasText:'素槽群友在猫槽'}).count(),0);
+ await page.screenshot({path:path.join(out,'formal-maocao-desktop.png'),fullPage:true});
+ await visit('#/chronicle/period/jianhai');
+ assert.equal(await page.locator('.reader .pending').count(),0);
+ assert.equal(await page.locator('.reader a.timeline-event').filter({hasText:'要乐奈吐槽吧见闻'}).count(),1);
+ assert.equal(await page.locator('.reader a.timeline-event').filter({hasText:'偷摸零吐槽吧见闻'}).count(),1);
  await visit('#/chronicle/event/election');assert.match(await page.locator('.reader').innerText(),/绩溪选举/);await page.screenshot({path:path.join(out,'article-desktop.png'),fullPage:true});
  await page.evaluate(()=>window.scrollTo(0,500));await page.reload();await page.waitForFunction(()=>document.querySelector('.reader')&&window.scrollY>=450);await page.locator('.prev-next a').last().click();await page.waitForFunction(()=>document.querySelector('h1')?.textContent.includes('肃清大锤哥'));await page.goBack();await page.waitForFunction(()=>document.querySelector('h1')?.textContent.includes('绩溪选举'));await page.goForward();await page.waitForFunction(()=>document.querySelector('h1')?.textContent.includes('肃清大锤哥'));checks++;
  await visit('#/people');assert.equal(await page.locator('.portrait').count(),data.characters.length);await page.locator('input[name=q]').fill('梦指导');await page.locator('#people-filter button').click();await page.waitForFunction(()=>location.hash.includes('q=')&&document.querySelectorAll('.portrait').length===1);assert.equal(await page.locator('.portrait').count(),1);
@@ -27,7 +37,8 @@ try{
  await visit('#/gazetteers');for(const t of data.treatises)await visit('#/gazetteers/'+t.id);
  await visit('#/search?q='+encodeURIComponent('梦指导'));assert.ok(await page.locator('.result').count()>0);await visit('#/about');
  const sanitized=await page.evaluate(async()=>{const {sanitize}=await import('/assets/core.js');return sanitize('<p onclick="alert(1)">ok<script>alert(1)</script><img src="images/im.jpg" onerror="alert(1)"><a href="javascript:alert(1)">x</a><div style="position:fixed;background-image:url(https://evil.example/x)">x</div></p>');});assert.ok(!/onclick|onerror|<script|javascript:|position:|background-image/.test(sanitized));checks++;
- await page.setViewportSize({width:390,height:844});for(const route of ['#/chronicle','#/chronicle/event/election','#/people','#/person/im','#/tables/main','#/gazetteers/xicao','#/search?q=山头']){await visit(route);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),route+' overflows');}
+ await page.setViewportSize({width:390,height:844});for(const route of ['#/chronicle','#/chronicle/event/election','#/chronicle/event/vol2-maocao','#/people','#/person/im','#/tables/main','#/gazetteers/xicao','#/search?q=山头']){await visit(route);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),route+' overflows');}
+ await visit('#/chronicle/event/vol2-maocao');await page.screenshot({path:path.join(out,'formal-maocao-mobile.png'),fullPage:true});
  await visit('#/chronicle');await page.screenshot({path:path.join(out,'home-mobile.png'),fullPage:true});await visit('#/chronicle/event/election');await page.locator('#toc-trigger').click();assert.equal(await page.locator('#reader-toc.open').count(),1);await page.locator('#drawer-backdrop').click({position:{x:370,y:20}});await page.screenshot({path:path.join(out,'article-mobile.png'),fullPage:true});
  await page.setViewportSize({width:1440,height:1000});await page.goto(base+'/admin.html');await page.locator('.stats').waitFor();await page.screenshot({path:path.join(out,'admin-dashboard.png'),fullPage:true});
  for(const space of ['chronicle','people','tables','gazetteers','settings']){await page.locator('[data-space="'+space+'"]').click();await page.locator('#editor,.record-editor').first().waitFor();assert.equal(await page.locator('.empty').count(),0);checks++;}
