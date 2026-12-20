@@ -5,7 +5,7 @@ const require=createRequire(import.meta.url);
 const {chromium}=require(process.env.PLAYWRIGHT_PATH||'C:/Users/23514/.cache/codex-runtimes/codex-primary-runtime/dependencies/node/node_modules/playwright');
 const root=path.resolve(fileURLToPath(new URL('..',import.meta.url)));
 const out=path.join(root,'tmp','qa');fs.mkdirSync(out,{recursive:true});
-const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.png':'image/png','.jpg':'image/jpeg','.svg':'image/svg+xml','.pdf':'application/pdf'};
+const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.png':'image/png','.jpg':'image/jpeg','.svg':'image/svg+xml','.woff2':'font/woff2','.pdf':'application/pdf'};
 const server=http.createServer((req,res)=>{try{const p=decodeURIComponent(new URL(req.url,'http://localhost').pathname);const f=path.resolve(root,'.'+(p==='/'?'/index.html':p));if(!f.startsWith(root+path.sep)||!fs.statSync(f).isFile()){res.writeHead(404).end();return;}res.setHeader('Content-Type',mime[path.extname(f)]||'application/octet-stream');res.end(fs.readFileSync(f));}catch{res.writeHead(404).end();}});
 await new Promise(resolve=>server.listen(0,'127.0.0.1',resolve));const base='http://127.0.0.1:'+server.address().port;
 async function waitUntil(check){const end=Date.now()+10000;while(!(await check())){if(Date.now()>end)throw new Error('Timed out waiting for persisted state');await new Promise(r=>setTimeout(r,100));}}
@@ -46,7 +46,29 @@ try{
  await visit('#/search?q='+encodeURIComponent('梦指导'));assert.ok(await page.locator('.result').count()>0);await visit('#/about');
  const sanitized=await page.evaluate(async()=>{const {sanitize}=await import('/assets/core.js');return sanitize('<p onclick="alert(1)">ok<script>alert(1)</script><img src="images/im.jpg" onerror="alert(1)"><a href="javascript:alert(1)">x</a><div style="position:fixed;background-image:url(https://evil.example/x)">x</div></p>');});assert.ok(!/onclick|onerror|<script|javascript:|position:|background-image/.test(sanitized));checks++;
  await page.setViewportSize({width:390,height:844});for(const route of ['#/chronicle','#/chronicle/event/election','#/chronicle/event/vol2-maocao','#/people','#/person/im','#/tables/main','#/gazetteers/xicao','#/search?q=山头']){await visit(route);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),route+' overflows');}
- await visit('#/chronicle/event/vol2-maocao');await page.screenshot({path:path.join(out,'formal-maocao-mobile.png'),fullPage:true});
+ await visit('#/chronicle/volume/vol1');
+ assert.match(await page.locator('.manuscript-cover').evaluate(el=>getComputedStyle(el).fontFamily),/华文中宋/);
+ assert.match(await page.locator('.manuscript-cover + h2').evaluate(el=>getComputedStyle(el).fontFamily),/方正锐正黑_GBK/);
+ await visit('#/chronicle/event/shantou');
+ const shantouBody=page.locator('.reader .article-body');
+ assert.match(await shantouBody.locator('strong[style*="color"]').filter({hasText:'梦指导'}).first().evaluate(el=>getComputedStyle(el).color),/^rgb\(112, 48, 160\)$/);
+ assert.match(await shantouBody.locator('span[style*="color"]').filter({hasText:'根鸟'}).first().evaluate(el=>getComputedStyle(el).color),/^rgb\(0, 106, 166\)$/);
+ const directQuote=shantouBody.locator('em[style*="color"]').filter({hasText:'素槽吧群呢？'}).first();
+ assert.deepEqual(await directQuote.evaluate(el=>{const s=getComputedStyle(el);return [s.color,s.fontStyle];}),['rgb(167, 42, 38)','italic']);
+ assert.ok(await shantouBody.locator('strong').filter({hasText:'水电站遭受重创'}).count());
+ const cdp=await context.newCDPSession(page);
+ await cdp.send('DOM.enable');await cdp.send('CSS.enable');
+ for(const route of ['#/chronicle/event/shantou','#/chronicle/event/vol2-maocao']){
+   await visit(route);
+   await page.locator('.reader').evaluate(el=>el.style.setProperty('--manuscript-sans','"Soyo Reading Sans", sans-serif'));
+   await page.evaluate(()=>document.fonts.ready);
+   const {root:dom}=await cdp.send('DOM.getDocument');
+   const {nodeId}=await cdp.send('DOM.querySelector',{nodeId:dom.nodeId,selector:'.reader .article-body p.manuscript-paragraph'});
+   const {fonts}=await cdp.send('CSS.getPlatformFontsForNode',{nodeId});
+   assert.ok(fonts.some(f=>f.isCustomFont&&f.glyphCount>0),route+' should render with the downloaded font when Founder is absent');
+   await page.screenshot({path:path.join(out,route.endsWith('shantou')?'vol1-shantou-mobile.png':'formal-maocao-mobile.png'),fullPage:true});
+ }
+ await cdp.detach();
  await visit('#/chronicle');await page.screenshot({path:path.join(out,'home-mobile.png'),fullPage:true});await visit('#/chronicle/event/election');await page.locator('#toc-trigger').click();assert.equal(await page.locator('#reader-toc.open').count(),1);await page.locator('#drawer-backdrop').click({position:{x:370,y:20}});await page.screenshot({path:path.join(out,'article-mobile.png'),fullPage:true});
  await page.setViewportSize({width:1440,height:1000});await page.goto(base+'/admin.html');await page.locator('.stats').waitFor();await page.screenshot({path:path.join(out,'admin-dashboard.png'),fullPage:true});
  for(const space of ['chronicle','people','tables','gazetteers','settings']){await page.locator('[data-space="'+space+'"]').click();await page.locator('#editor,.record-editor').first().waitFor();assert.equal(await page.locator('.empty').count(),0);checks++;}

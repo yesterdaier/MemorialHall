@@ -97,3 +97,5 @@ migration.sections 记录 52 个手工核定分段、页码、原题和 758 行�
 - 原凡例仍作为史料展示。第一、二卷正式稿按当前发布范围全文刊载，保留原稿红字、字体和段落格式；阅读设备缺少原字体时使用候补字体。网站目录对应原稿层级，Word 的分页和页码不带入网页。
 
 迁移脚本用于审计，不是日常更新入口。migrate_history.py 会拒绝覆盖 v2；refine_migration.py 是一次性修订记录，不应在已编纂数据上重复执行。
+
+第一卷阅读页（群史总标题除外）和第二卷原稿中使用方正锐正黑的文字，优先使用设备已安装的方正锐正黑。设备缺少该字体时，本站提供 [Noto Sans SC](https://github.com/google/fonts/tree/main/ofl/notosanssc) 的 WOFF2 子集，覆盖现有纪事用字，并随字体保留 [SIL Open Font License](assets/fonts/OFL-NotoSansSC.txt)。子集文件位于 `assets/fonts/soyo-reading-sans.woff2`；新添字形可继续使用系统候补字体。
