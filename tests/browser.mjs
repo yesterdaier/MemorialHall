@@ -60,7 +60,7 @@ try{
  await cdp.send('DOM.enable');await cdp.send('CSS.enable');
  for(const route of ['#/chronicle/event/shantou','#/chronicle/event/vol2-maocao']){
    await visit(route);
-   await page.locator('.reader').evaluate(el=>el.style.setProperty('--manuscript-sans','"Soyo Reading Sans", sans-serif'));
+   await page.locator('.reader').evaluate(el=>el.style.setProperty('--manuscript-sans','"方正锐正黑_GBK", sans-serif'));
    await page.evaluate(()=>document.fonts.ready);
    const {root:dom}=await cdp.send('DOM.getDocument');
    const {nodeId}=await cdp.send('DOM.querySelector',{nodeId:dom.nodeId,selector:'.reader .article-body p.manuscript-paragraph'});
