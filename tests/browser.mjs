@@ -21,14 +21,22 @@ try{
  const catArticle=page.locator('.reader .article-body');
  assert.deepEqual(await page.locator('.breadcrumbs a').allTextContents(),['群史总目','第二代领导集体','卷二 · 洗涤剂量子时期','休养生息时期','键海遨游']);
  assert.deepEqual(await catArticle.locator('h2').allTextContents(),['猫槽的建立与早期岁月（2025.8—9）','暗流涌动的“独立王国”（2025.10）','反指导事件和第一次清左（2025.10.13）','素槽群友在猫槽（2025.11）']);
+ assert.match(await catArticle.locator('p').first().evaluate(el=>getComputedStyle(el).fontFamily),/方正锐正黑_GBK/);
+ assert.equal(await catArticle.locator('h2').first().evaluate(el=>getComputedStyle(el).textAlign),'center');
+ assert.equal(await catArticle.locator('.manuscript-blank').count()>0,true);
  assert.equal(await page.locator('.reader-toc .event-link').filter({hasText:'素槽群友在猫槽'}).count(),0);
  await page.screenshot({path:path.join(out,'formal-maocao-desktop.png'),fullPage:true});
+ await visit('#/chronicle/event/vol2-shantou-six');
+ assert.ok(await page.locator('.article-body span[style*=color]').evaluateAll(spans=>spans.some(el=>getComputedStyle(el).color==='rgb(192, 0, 0)')));
+ assert.ok(await page.locator('.article-body em').count());
+ await visit('#/chronicle/event/night-talk');
+ assert.ok(await page.locator('h1 .manuscript-heading').evaluate(el=>[el,...el.querySelectorAll('span')].some(span=>getComputedStyle(span).color==='rgb(238, 0, 0)')));
  await visit('#/chronicle/period/jianhai');
  assert.equal(await page.locator('.reader .pending').count(),0);
  assert.equal(await page.locator('.reader a.timeline-event').filter({hasText:'要乐奈吐槽吧见闻'}).count(),1);
  assert.equal(await page.locator('.reader a.timeline-event').filter({hasText:'偷摸零吐槽吧见闻'}).count(),1);
  await visit('#/chronicle/event/election');assert.match(await page.locator('.reader').innerText(),/绩溪选举/);await page.screenshot({path:path.join(out,'article-desktop.png'),fullPage:true});
- await page.evaluate(()=>window.scrollTo(0,500));await page.reload();await page.waitForFunction(()=>document.querySelector('.reader')&&window.scrollY>=450);await page.locator('.prev-next a').last().click();await page.waitForFunction(()=>document.querySelector('h1')?.textContent.includes('肃清大锤哥'));await page.goBack();await page.waitForFunction(()=>document.querySelector('h1')?.textContent.includes('绩溪选举'));await page.goForward();await page.waitForFunction(()=>document.querySelector('h1')?.textContent.includes('肃清大锤哥'));checks++;
+ const articleScroll=await page.evaluate(()=>{window.scrollTo({top:500,behavior:'instant'});return window.scrollY;});assert.ok(articleScroll>0);await page.reload();await page.waitForFunction(y=>document.querySelector('.reader')&&Math.abs(window.scrollY-y)<=2,articleScroll);await page.locator('.prev-next a').last().click();await page.waitForFunction(()=>document.querySelector('h1')?.textContent.includes('肃清大锤哥'));await page.goBack();await page.waitForFunction(()=>document.querySelector('h1')?.textContent.includes('绩溪选举'));await page.goForward();await page.waitForFunction(()=>document.querySelector('h1')?.textContent.includes('肃清大锤哥'));checks++;
  await visit('#/people');assert.equal(await page.locator('.portrait').count(),data.characters.length);await page.locator('input[name=q]').fill('梦指导');await page.locator('#people-filter button').click();await page.waitForFunction(()=>location.hash.includes('q=')&&document.querySelectorAll('.portrait').length===1);assert.equal(await page.locator('.portrait').count(),1);
  for(const c of data.characters){await visit('#/person/'+c.id);assert.match(await page.locator('.article-header-title').innerText(),/列传/);assert.equal(await page.locator('.article-content').count(),1);}
  await visit('#/person/im');await page.screenshot({path:path.join(out,'memorial-desktop.png'),fullPage:true});await page.locator('.notice-item').filter({hasText:'群友挽诗三首'}).click();await page.waitForFunction(()=>location.hash.endsWith('/article/poems')&&document.querySelectorAll('.poem-line').length>0);assert.ok(await page.locator('.poem-line').count()>0);

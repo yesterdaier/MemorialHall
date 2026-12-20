@@ -38,7 +38,7 @@ export function sanitize(markup){
     if(!globalThis.DOMPurify)throw new Error('正文清洗组件未加载，请刷新页面。');
     const clean=DOMPurify.sanitize(String(markup||''),{USE_PROFILES:{html:true},FORBID_TAGS:['style','form','input','button','iframe','object','embed'],FORBID_ATTR:['srcset','id','name'],ADD_ATTR:['data-entity']});
     const template=document.createElement('template');template.innerHTML=clean;
-    const allowed=['text-align','text-indent','font-weight','font-style','text-decoration','color','background-color','font-size','line-height','margin-bottom','padding','border','border-bottom'];
+    const allowed=['text-align','text-indent','font-weight','font-style','text-decoration','color','background-color','font-family','font-size','line-height','margin-bottom','padding','border','border-bottom'];
     for(const el of template.content.querySelectorAll('[style]')){
         const old=el.style.cssText;el.removeAttribute('style');
         const temp=document.createElement('span');temp.style.cssText=old;
