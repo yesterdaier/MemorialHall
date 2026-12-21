@@ -5680,7 +5680,7 @@
   "preface": "<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;等线&quot;,&quot;DengXian&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:2em\">首先，特别感谢<span style=\"color:#006aa6\">矢禾女</span>和<strong style=\"color:#7030a0\">清角吹寒</strong>两位素槽老群友。他们为本书提供了珍贵的素槽早期一手史料与群聊编年史。由于编者早期的个人记录已散佚，他们对素槽群早期历史的挖掘与整理，为本书第一代领导集体部分的撰写奠定了坚实基础。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;等线&quot;,&quot;DengXian&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:2em\">本文在许多细节上还参考了<strong style=\"color:#7030a0\">清角吹寒</strong>所撰《对素槽群史的回顾》、《素槽、灯槽、高尔夫和我》和<span style=\"color:#006aa6\">SA</span>对第三次素槽危机始末的整理，在此衷心感谢他们分享的珍贵史料与独到回顾。</p>\n<p class=\"manuscript-paragraph manuscript-blank\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;等线&quot;,&quot;DengXian&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:2em\"><br></p>",
   "conventions": "<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;等线&quot;,&quot;DengXian&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:2em\">黑色字体撰写部分为可以公开发布内容</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#c00000;font-family:&quot;等线&quot;,&quot;DengXian&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:2em\">红色字体撰写部分为仅供内部参考内容</p>\n<p class=\"manuscript-paragraph manuscript-blank\" style=\"font-size:10.5pt;color:#c00000;font-family:&quot;等线&quot;,&quot;DengXian&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:2em\"><br></p>",
   "publicationNote": "网站版按现行发布范围全文收录正式稿，原稿红字及其他格式照录。原凡例保留，以供对照。",
-  "updatedAt": "2026-12-20",
+  "updatedAt": "2026-12-21",
   "sources": [
     {
       "id": "source-history",
@@ -5707,6 +5707,12 @@
       "title": "正式版《素槽纪事 第二卷 洗涤剂量子时期》",
       "author": "洗涤剂量子",
       "publisher": "素槽群史编纂委员会"
+    },
+    {
+      "id": "source-shihe-main-groups",
+      "title": "矢禾女转发的素槽10至19群聊天记录",
+      "author": "矢禾女",
+      "publisher": ""
     }
   ],
   "migration": {
@@ -8959,6 +8965,132 @@
       ]
     },
     {
+      "id": "g11",
+      "name": "素槽11群",
+      "aliases": [],
+      "isSystem": false,
+      "publication": "published",
+      "notes": "",
+      "sourceRefs": [
+        {
+          "sourceId": "source-shihe-main-groups",
+          "pages": []
+        }
+      ]
+    },
+    {
+      "id": "g12",
+      "name": "素槽12群",
+      "aliases": [],
+      "isSystem": false,
+      "publication": "published",
+      "notes": "",
+      "sourceRefs": [
+        {
+          "sourceId": "source-shihe-main-groups",
+          "pages": []
+        }
+      ]
+    },
+    {
+      "id": "g13",
+      "name": "素槽13群",
+      "aliases": [],
+      "isSystem": false,
+      "publication": "published",
+      "notes": "",
+      "sourceRefs": [
+        {
+          "sourceId": "source-shihe-main-groups",
+          "pages": []
+        }
+      ]
+    },
+    {
+      "id": "g14",
+      "name": "素槽14群",
+      "aliases": [],
+      "isSystem": false,
+      "publication": "published",
+      "notes": "",
+      "sourceRefs": [
+        {
+          "sourceId": "source-shihe-main-groups",
+          "pages": []
+        }
+      ]
+    },
+    {
+      "id": "g15",
+      "name": "素槽15群",
+      "aliases": [],
+      "isSystem": false,
+      "publication": "published",
+      "notes": "",
+      "sourceRefs": [
+        {
+          "sourceId": "source-shihe-main-groups",
+          "pages": []
+        }
+      ]
+    },
+    {
+      "id": "g16",
+      "name": "素槽16群",
+      "aliases": [],
+      "isSystem": false,
+      "publication": "published",
+      "notes": "",
+      "sourceRefs": [
+        {
+          "sourceId": "source-shihe-main-groups",
+          "pages": []
+        }
+      ]
+    },
+    {
+      "id": "g17",
+      "name": "素槽17群",
+      "aliases": [],
+      "isSystem": false,
+      "publication": "published",
+      "notes": "",
+      "sourceRefs": [
+        {
+          "sourceId": "source-shihe-main-groups",
+          "pages": []
+        }
+      ]
+    },
+    {
+      "id": "g18",
+      "name": "素槽18群",
+      "aliases": [],
+      "isSystem": false,
+      "publication": "published",
+      "notes": "",
+      "sourceRefs": [
+        {
+          "sourceId": "source-shihe-main-groups",
+          "pages": []
+        }
+      ]
+    },
+    {
+      "id": "g19",
+      "name": "素槽19群",
+      "aliases": [],
+      "isSystem": false,
+      "publication": "published",
+      "notes": "",
+      "sourceRefs": [
+        {
+          "sourceId": "source-shihe-main-groups",
+          "pages": []
+        }
+      ]
+    },
+    {
       "id": "g-branch",
       "name": "五洲四海／第二支部／中转群",
       "aliases": [],
@@ -9350,20 +9482,25 @@
       "sequence": 10,
       "order": 9,
       "time": {
-        "label": "2025-11-21 — 待考",
+        "label": "2025-11-21 — 2025-12-02",
         "start": "2025-11-21",
-        "end": null,
+        "end": "2025-12-02",
         "precision": "day",
         "dates": [],
         "ongoing": false
       },
-      "notes": "群主交接洗涤剂量子；结束日期未载。",
+      "notes": "梦指导建群，当日将群主交给洗涤剂量子。",
       "publication": "published",
       "sourceRefs": [
         {
+          "sourceId": "source-shihe-main-groups",
+          "pages": []
+        },
+        {
           "sourceId": "source-history",
           "pages": [
-            7
+            7,
+            16
           ]
         }
       ],
@@ -9371,6 +9508,286 @@
         "kong-crisis",
         "events-93a786c9-591"
       ]
+    },
+    {
+      "id": "s11",
+      "groupId": "g11",
+      "category": "main",
+      "title": "素槽11群",
+      "sequence": 11,
+      "order": 10,
+      "time": {
+        "label": "2025-12-02 — 2025-12-25",
+        "start": "2025-12-02",
+        "end": "2025-12-25",
+        "precision": "day",
+        "dates": [],
+        "ongoing": false
+      },
+      "notes": "群主：洗涤剂量子。12月2日接续10群，25日转入12群。",
+      "publication": "published",
+      "sourceRefs": [
+        {
+          "sourceId": "source-shihe-main-groups",
+          "pages": []
+        },
+        {
+          "sourceId": "source-history",
+          "pages": [
+            16
+          ]
+        }
+      ],
+      "eventIds": []
+    },
+    {
+      "id": "s12",
+      "groupId": "g12",
+      "category": "main",
+      "title": "素槽12群",
+      "sequence": 12,
+      "order": 11,
+      "time": {
+        "label": "2025-12-25 — 2025-12-29",
+        "start": "2025-12-25",
+        "end": "2025-12-29",
+        "precision": "day",
+        "dates": [],
+        "ongoing": false
+      },
+      "notes": "群主：洗涤剂量子。12月29日转入13群。",
+      "publication": "published",
+      "sourceRefs": [
+        {
+          "sourceId": "source-shihe-main-groups",
+          "pages": []
+        },
+        {
+          "sourceId": "source-history",
+          "pages": [
+            16
+          ]
+        }
+      ],
+      "eventIds": []
+    },
+    {
+      "id": "s13",
+      "groupId": "g13",
+      "category": "main",
+      "title": "素槽13群",
+      "sequence": 13,
+      "order": 12,
+      "time": {
+        "label": "2025-12-29 — 2026-01-15",
+        "start": "2025-12-29",
+        "end": "2026-01-15",
+        "precision": "day",
+        "dates": [],
+        "ongoing": false
+      },
+      "notes": "群主：洗涤剂量子。跨年沿用至次年1月15日。",
+      "publication": "published",
+      "sourceRefs": [
+        {
+          "sourceId": "source-shihe-main-groups",
+          "pages": []
+        },
+        {
+          "sourceId": "source-history",
+          "pages": [
+            16
+          ]
+        }
+      ],
+      "eventIds": []
+    },
+    {
+      "id": "s14",
+      "groupId": "g14",
+      "category": "main",
+      "title": "素槽14群",
+      "sequence": 14,
+      "order": 13,
+      "time": {
+        "label": "2026-01-15 — 2026-01-18",
+        "start": "2026-01-15",
+        "end": "2026-01-18",
+        "precision": "day",
+        "dates": [],
+        "ongoing": false
+      },
+      "notes": "群主：洗涤剂量子。1月18日转入15群。",
+      "publication": "published",
+      "sourceRefs": [
+        {
+          "sourceId": "source-shihe-main-groups",
+          "pages": []
+        },
+        {
+          "sourceId": "source-history",
+          "pages": [
+            16
+          ]
+        }
+      ],
+      "eventIds": []
+    },
+    {
+      "id": "s15",
+      "groupId": "g15",
+      "category": "main",
+      "title": "素槽15群",
+      "sequence": 15,
+      "order": 14,
+      "time": {
+        "label": "2026-01-18 — 2026-01-21",
+        "start": "2026-01-18",
+        "end": "2026-01-21",
+        "precision": "day",
+        "dates": [],
+        "ongoing": false
+      },
+      "notes": "群主：洗涤剂量子。1月21日，洗涤剂量子将群主交给心上秋。",
+      "publication": "published",
+      "sourceRefs": [
+        {
+          "sourceId": "source-shihe-main-groups",
+          "pages": []
+        },
+        {
+          "sourceId": "source-history",
+          "pages": [
+            16
+          ]
+        }
+      ],
+      "eventIds": []
+    },
+    {
+      "id": "s16",
+      "groupId": "g16",
+      "category": "main",
+      "title": "素槽16群",
+      "sequence": 16,
+      "order": 15,
+      "time": {
+        "label": "2026-01-21 — 2026-03-18",
+        "start": "2026-01-21",
+        "end": "2026-03-18",
+        "precision": "day",
+        "dates": [],
+        "ongoing": false
+      },
+      "notes": "群主：心上秋。心上秋接任群主当日启用16群。",
+      "publication": "published",
+      "sourceRefs": [
+        {
+          "sourceId": "source-shihe-main-groups",
+          "pages": []
+        },
+        {
+          "sourceId": "source-history",
+          "pages": [
+            16
+          ]
+        }
+      ],
+      "eventIds": []
+    },
+    {
+      "id": "s17",
+      "groupId": "g17",
+      "category": "main",
+      "title": "素槽17群",
+      "sequence": 17,
+      "order": 16,
+      "time": {
+        "label": "2026-03-18 — 待考",
+        "start": "2026-03-18",
+        "end": null,
+        "precision": "day",
+        "dates": [],
+        "ongoing": false
+      },
+      "notes": "群主：心上秋。原记“17群（18群）”，结束日期未显示，群号对应关系待核。",
+      "publication": "published",
+      "sourceRefs": [
+        {
+          "sourceId": "source-shihe-main-groups",
+          "pages": []
+        },
+        {
+          "sourceId": "source-history",
+          "pages": [
+            16
+          ]
+        }
+      ],
+      "eventIds": []
+    },
+    {
+      "id": "s18",
+      "groupId": "g18",
+      "category": "main",
+      "title": "素槽18群",
+      "sequence": 18,
+      "order": 17,
+      "time": {
+        "label": "2026-03-19 — 2026-04-23",
+        "start": "2026-03-19",
+        "end": "2026-04-23",
+        "precision": "day",
+        "dates": [],
+        "ongoing": false
+      },
+      "notes": "群主：心上秋。记录另列18群，4月23日转入19群。",
+      "publication": "published",
+      "sourceRefs": [
+        {
+          "sourceId": "source-shihe-main-groups",
+          "pages": []
+        },
+        {
+          "sourceId": "source-history",
+          "pages": [
+            16
+          ]
+        }
+      ],
+      "eventIds": []
+    },
+    {
+      "id": "s19",
+      "groupId": "g19",
+      "category": "main",
+      "title": "素槽19群",
+      "sequence": 19,
+      "order": 18,
+      "time": {
+        "label": "2026-04-23 — 至今",
+        "start": "2026-04-23",
+        "end": null,
+        "precision": "day",
+        "dates": [],
+        "ongoing": true
+      },
+      "notes": "群主：心上秋 → 珺宁。5月30日，珺宁接任群主，继续沿用19群。",
+      "publication": "published",
+      "sourceRefs": [
+        {
+          "sourceId": "source-shihe-main-groups",
+          "pages": []
+        },
+        {
+          "sourceId": "source-history",
+          "pages": [
+            16,
+            18
+          ]
+        }
+      ],
+      "eventIds": []
     },
     {
       "id": "s-night1",
