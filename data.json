@@ -14,12 +14,16 @@
         {
           "key": "manager",
           "title": "管理"
+        },
+        {
+          "key": "shantou",
+          "title": "山头管理"
         }
       ]
     },
     {
       "key": "main",
-      "title": "群友",
+      "title": "山头",
       "subtitle": ""
     },
     {
@@ -2535,8 +2539,8 @@
       "hallSubtitle": "",
       "hasStamp": false,
       "stampText": "",
-      "homeSection": "admin",
-      "homeRole": "manager",
+      "homeSection": "toxic",
+      "homeRole": "",
       "homeNote": "水电站 3.18-4.12",
       "homeOrder": 27,
       "funeralCommittee": "",
@@ -4245,8 +4249,8 @@
       "id": "person-yuhua",
       "name": "玉华",
       "imagePath": "",
-      "homeSection": "main",
-      "homeRole": "",
+      "homeSection": "admin",
+      "homeRole": "shantou",
       "homeOrder": 46,
       "status": "normal",
       "statusText": "",
@@ -4309,8 +4313,8 @@
       "id": "person-houshunmi",
       "name": "厚顺米",
       "imagePath": "",
-      "homeSection": "main",
-      "homeRole": "",
+      "homeSection": "admin",
+      "homeRole": "shantou",
       "homeOrder": 47,
       "status": "normal",
       "statusText": "",
@@ -4675,6 +4679,1350 @@
           "pages": []
         }
       ],
+      "defaultArticleKey": "biography"
+    },
+    {
+      "id": "person--e69e97",
+      "name": "纯良受诱林",
+      "imagePath": "",
+      "homeSection": "admin",
+      "homeRole": "shantou",
+      "homeOrder": 152,
+      "status": "normal",
+      "statusText": "",
+      "homeNote": "",
+      "articles": [
+        {
+          "key": "biography",
+          "title": "纯良受诱林列传",
+          "meta": "群史编纂委员会 · 待补",
+          "body": "",
+          "publication": "published",
+          "completion": "pending",
+          "sourceRefs": []
+        }
+      ],
+      "banners": [],
+      "sidebarNav": [
+        {
+          "tag": "列传",
+          "label": "纯良受诱林列传",
+          "articleKey": "biography",
+          "style": ""
+        }
+      ],
+      "deathDate": "",
+      "deathDateLabel": "",
+      "bgColorFrom": "#1a2a3a",
+      "borderColor": "#b79864",
+      "hallTitle": "纯良受诱林 · 人物档案",
+      "hallSubtitle": "山头人物列传",
+      "coupletLeft": "",
+      "coupletRight": "",
+      "hasStamp": false,
+      "stampText": "",
+      "funeralCommittee": "",
+      "aliases": [],
+      "generationIds": [],
+      "publication": "published",
+      "editorialNotes": [],
+      "sourceRefs": [],
+      "defaultArticleKey": "biography"
+    },
+    {
+      "id": "person-darkpig-706967",
+      "name": "Darkpig",
+      "imagePath": "",
+      "homeSection": "admin",
+      "homeRole": "shantou",
+      "homeOrder": 153,
+      "status": "normal",
+      "statusText": "",
+      "homeNote": "",
+      "articles": [
+        {
+          "key": "biography",
+          "title": "Darkpig列传",
+          "meta": "群史编纂委员会 · 待补",
+          "body": "",
+          "publication": "published",
+          "completion": "pending",
+          "sourceRefs": []
+        }
+      ],
+      "banners": [],
+      "sidebarNav": [
+        {
+          "tag": "列传",
+          "label": "Darkpig列传",
+          "articleKey": "biography",
+          "style": ""
+        }
+      ],
+      "deathDate": "",
+      "deathDateLabel": "",
+      "bgColorFrom": "#1a2a3a",
+      "borderColor": "#b79864",
+      "hallTitle": "Darkpig · 人物档案",
+      "hallSubtitle": "山头人物列传",
+      "coupletLeft": "",
+      "coupletRight": "",
+      "hasStamp": false,
+      "stampText": "",
+      "funeralCommittee": "",
+      "aliases": [],
+      "generationIds": [],
+      "publication": "published",
+      "editorialNotes": [],
+      "sourceRefs": [],
+      "defaultArticleKey": "biography"
+    },
+    {
+      "id": "person--e7bd97",
+      "name": "冗左希顺罗",
+      "imagePath": "",
+      "homeSection": "admin",
+      "homeRole": "shantou",
+      "homeOrder": 154,
+      "status": "normal",
+      "statusText": "",
+      "homeNote": "",
+      "articles": [
+        {
+          "key": "biography",
+          "title": "冗左希顺罗列传",
+          "meta": "群史编纂委员会 · 待补",
+          "body": "",
+          "publication": "published",
+          "completion": "pending",
+          "sourceRefs": []
+        }
+      ],
+      "banners": [],
+      "sidebarNav": [
+        {
+          "tag": "列传",
+          "label": "冗左希顺罗列传",
+          "articleKey": "biography",
+          "style": ""
+        }
+      ],
+      "deathDate": "",
+      "deathDateLabel": "",
+      "bgColorFrom": "#1a2a3a",
+      "borderColor": "#b79864",
+      "hallTitle": "冗左希顺罗 · 人物档案",
+      "hallSubtitle": "山头人物列传",
+      "coupletLeft": "",
+      "coupletRight": "",
+      "hasStamp": false,
+      "stampText": "",
+      "funeralCommittee": "",
+      "aliases": [],
+      "generationIds": [],
+      "publication": "published",
+      "editorialNotes": [],
+      "sourceRefs": [],
+      "defaultArticleKey": "biography"
+    },
+    {
+      "id": "person--e5b9bb",
+      "name": "祈愿如梦亦如幻",
+      "imagePath": "",
+      "homeSection": "admin",
+      "homeRole": "shantou",
+      "homeOrder": 155,
+      "status": "normal",
+      "statusText": "",
+      "homeNote": "",
+      "articles": [
+        {
+          "key": "biography",
+          "title": "祈愿如梦亦如幻列传",
+          "meta": "群史编纂委员会 · 待补",
+          "body": "",
+          "publication": "published",
+          "completion": "pending",
+          "sourceRefs": []
+        }
+      ],
+      "banners": [],
+      "sidebarNav": [
+        {
+          "tag": "列传",
+          "label": "祈愿如梦亦如幻列传",
+          "articleKey": "biography",
+          "style": ""
+        }
+      ],
+      "deathDate": "",
+      "deathDateLabel": "",
+      "bgColorFrom": "#1a2a3a",
+      "borderColor": "#b79864",
+      "hallTitle": "祈愿如梦亦如幻 · 人物档案",
+      "hallSubtitle": "山头人物列传",
+      "coupletLeft": "",
+      "coupletRight": "",
+      "hasStamp": false,
+      "stampText": "",
+      "funeralCommittee": "",
+      "aliases": [],
+      "generationIds": [],
+      "publication": "published",
+      "editorialNotes": [],
+      "sourceRefs": [],
+      "defaultArticleKey": "biography"
+    },
+    {
+      "id": "person--e58588",
+      "name": "流水不争先",
+      "imagePath": "",
+      "homeSection": "admin",
+      "homeRole": "shantou",
+      "homeOrder": 156,
+      "status": "normal",
+      "statusText": "",
+      "homeNote": "",
+      "articles": [
+        {
+          "key": "biography",
+          "title": "流水不争先列传",
+          "meta": "群史编纂委员会 · 待补",
+          "body": "",
+          "publication": "published",
+          "completion": "pending",
+          "sourceRefs": []
+        }
+      ],
+      "banners": [],
+      "sidebarNav": [
+        {
+          "tag": "列传",
+          "label": "流水不争先列传",
+          "articleKey": "biography",
+          "style": ""
+        }
+      ],
+      "deathDate": "",
+      "deathDateLabel": "",
+      "bgColorFrom": "#1a2a3a",
+      "borderColor": "#b79864",
+      "hallTitle": "流水不争先 · 人物档案",
+      "hallSubtitle": "山头人物列传",
+      "coupletLeft": "",
+      "coupletRight": "",
+      "hasStamp": false,
+      "stampText": "",
+      "funeralCommittee": "",
+      "aliases": [],
+      "generationIds": [],
+      "publication": "published",
+      "editorialNotes": [],
+      "sourceRefs": [],
+      "defaultArticleKey": "biography"
+    },
+    {
+      "id": "person-shantou-8fe9a9ac",
+      "name": "邪恶小马",
+      "imagePath": "",
+      "homeSection": "main",
+      "homeRole": "",
+      "homeOrder": 157,
+      "status": "normal",
+      "statusText": "",
+      "homeNote": "",
+      "articles": [
+        {
+          "key": "biography",
+          "title": "邪恶小马列传",
+          "meta": "群史编纂委员会 · 待补",
+          "body": "",
+          "publication": "published",
+          "completion": "pending",
+          "sourceRefs": []
+        }
+      ],
+      "banners": [],
+      "sidebarNav": [
+        {
+          "tag": "列传",
+          "label": "邪恶小马列传",
+          "articleKey": "biography",
+          "style": ""
+        }
+      ],
+      "deathDate": "",
+      "deathDateLabel": "",
+      "bgColorFrom": "#1a2a3a",
+      "borderColor": "#b79864",
+      "hallTitle": "邪恶小马 · 人物档案",
+      "hallSubtitle": "山头人物列传",
+      "coupletLeft": "",
+      "coupletRight": "",
+      "hasStamp": false,
+      "stampText": "",
+      "funeralCommittee": "",
+      "aliases": [],
+      "generationIds": [],
+      "publication": "published",
+      "editorialNotes": [],
+      "sourceRefs": [],
+      "defaultArticleKey": "biography"
+    },
+    {
+      "id": "person-shantou-6c61626f",
+      "name": "Milabo",
+      "imagePath": "",
+      "homeSection": "main",
+      "homeRole": "",
+      "homeOrder": 158,
+      "status": "normal",
+      "statusText": "",
+      "homeNote": "",
+      "articles": [
+        {
+          "key": "biography",
+          "title": "Milabo列传",
+          "meta": "群史编纂委员会 · 待补",
+          "body": "",
+          "publication": "published",
+          "completion": "pending",
+          "sourceRefs": []
+        }
+      ],
+      "banners": [],
+      "sidebarNav": [
+        {
+          "tag": "列传",
+          "label": "Milabo列传",
+          "articleKey": "biography",
+          "style": ""
+        }
+      ],
+      "deathDate": "",
+      "deathDateLabel": "",
+      "bgColorFrom": "#1a2a3a",
+      "borderColor": "#b79864",
+      "hallTitle": "Milabo · 人物档案",
+      "hallSubtitle": "山头人物列传",
+      "coupletLeft": "",
+      "coupletRight": "",
+      "hasStamp": false,
+      "stampText": "",
+      "funeralCommittee": "",
+      "aliases": [],
+      "generationIds": [],
+      "publication": "published",
+      "editorialNotes": [],
+      "sourceRefs": [],
+      "defaultArticleKey": "biography"
+    },
+    {
+      "id": "person-shantou-42616e6b",
+      "name": "Bank",
+      "imagePath": "",
+      "homeSection": "main",
+      "homeRole": "",
+      "homeOrder": 159,
+      "status": "normal",
+      "statusText": "",
+      "homeNote": "",
+      "articles": [
+        {
+          "key": "biography",
+          "title": "Bank列传",
+          "meta": "群史编纂委员会 · 待补",
+          "body": "",
+          "publication": "published",
+          "completion": "pending",
+          "sourceRefs": []
+        }
+      ],
+      "banners": [],
+      "sidebarNav": [
+        {
+          "tag": "列传",
+          "label": "Bank列传",
+          "articleKey": "biography",
+          "style": ""
+        }
+      ],
+      "deathDate": "",
+      "deathDateLabel": "",
+      "bgColorFrom": "#1a2a3a",
+      "borderColor": "#b79864",
+      "hallTitle": "Bank · 人物档案",
+      "hallSubtitle": "山头人物列传",
+      "coupletLeft": "",
+      "coupletRight": "",
+      "hasStamp": false,
+      "stampText": "",
+      "funeralCommittee": "",
+      "aliases": [],
+      "generationIds": [],
+      "publication": "published",
+      "editorialNotes": [],
+      "sourceRefs": [],
+      "defaultArticleKey": "biography"
+    },
+    {
+      "id": "person-shantou-b9e9b89f",
+      "name": "根鸟",
+      "imagePath": "",
+      "homeSection": "main",
+      "homeRole": "",
+      "homeOrder": 160,
+      "status": "normal",
+      "statusText": "",
+      "homeNote": "",
+      "articles": [
+        {
+          "key": "biography",
+          "title": "根鸟列传",
+          "meta": "群史编纂委员会 · 待补",
+          "body": "",
+          "publication": "published",
+          "completion": "pending",
+          "sourceRefs": []
+        }
+      ],
+      "banners": [],
+      "sidebarNav": [
+        {
+          "tag": "列传",
+          "label": "根鸟列传",
+          "articleKey": "biography",
+          "style": ""
+        }
+      ],
+      "deathDate": "",
+      "deathDateLabel": "",
+      "bgColorFrom": "#1a2a3a",
+      "borderColor": "#b79864",
+      "hallTitle": "根鸟 · 人物档案",
+      "hallSubtitle": "山头人物列传",
+      "coupletLeft": "",
+      "coupletRight": "",
+      "hasStamp": false,
+      "stampText": "",
+      "funeralCommittee": "",
+      "aliases": [],
+      "generationIds": [],
+      "publication": "published",
+      "editorialNotes": [],
+      "sourceRefs": [],
+      "defaultArticleKey": "biography"
+    },
+    {
+      "id": "person-shantou-9ce593bc",
+      "name": "颜哼",
+      "imagePath": "",
+      "homeSection": "main",
+      "homeRole": "",
+      "homeOrder": 161,
+      "status": "normal",
+      "statusText": "",
+      "homeNote": "",
+      "articles": [
+        {
+          "key": "biography",
+          "title": "颜哼列传",
+          "meta": "群史编纂委员会 · 待补",
+          "body": "",
+          "publication": "published",
+          "completion": "pending",
+          "sourceRefs": []
+        }
+      ],
+      "banners": [],
+      "sidebarNav": [
+        {
+          "tag": "列传",
+          "label": "颜哼列传",
+          "articleKey": "biography",
+          "style": ""
+        }
+      ],
+      "deathDate": "",
+      "deathDateLabel": "",
+      "bgColorFrom": "#1a2a3a",
+      "borderColor": "#b79864",
+      "hallTitle": "颜哼 · 人物档案",
+      "hallSubtitle": "山头人物列传",
+      "coupletLeft": "",
+      "coupletRight": "",
+      "hasStamp": false,
+      "stampText": "",
+      "funeralCommittee": "",
+      "aliases": [],
+      "generationIds": [],
+      "publication": "published",
+      "editorialNotes": [],
+      "sourceRefs": [],
+      "defaultArticleKey": "biography"
+    },
+    {
+      "id": "person-shantou-9be7abb9",
+      "name": "含青洛竹",
+      "imagePath": "",
+      "homeSection": "main",
+      "homeRole": "",
+      "homeOrder": 162,
+      "status": "normal",
+      "statusText": "",
+      "homeNote": "",
+      "articles": [
+        {
+          "key": "biography",
+          "title": "含青洛竹列传",
+          "meta": "群史编纂委员会 · 待补",
+          "body": "",
+          "publication": "published",
+          "completion": "pending",
+          "sourceRefs": []
+        }
+      ],
+      "banners": [],
+      "sidebarNav": [
+        {
+          "tag": "列传",
+          "label": "含青洛竹列传",
+          "articleKey": "biography",
+          "style": ""
+        }
+      ],
+      "deathDate": "",
+      "deathDateLabel": "",
+      "bgColorFrom": "#1a2a3a",
+      "borderColor": "#b79864",
+      "hallTitle": "含青洛竹 · 人物档案",
+      "hallSubtitle": "山头人物列传",
+      "coupletLeft": "",
+      "coupletRight": "",
+      "hasStamp": false,
+      "stampText": "",
+      "funeralCommittee": "",
+      "aliases": [],
+      "generationIds": [],
+      "publication": "published",
+      "editorialNotes": [],
+      "sourceRefs": [],
+      "defaultArticleKey": "biography"
+    },
+    {
+      "id": "person-shantou-88e5979d",
+      "name": "哈哈哈嗝",
+      "imagePath": "",
+      "homeSection": "main",
+      "homeRole": "",
+      "homeOrder": 163,
+      "status": "normal",
+      "statusText": "",
+      "homeNote": "",
+      "articles": [
+        {
+          "key": "biography",
+          "title": "哈哈哈嗝列传",
+          "meta": "群史编纂委员会 · 待补",
+          "body": "",
+          "publication": "published",
+          "completion": "pending",
+          "sourceRefs": []
+        }
+      ],
+      "banners": [],
+      "sidebarNav": [
+        {
+          "tag": "列传",
+          "label": "哈哈哈嗝列传",
+          "articleKey": "biography",
+          "style": ""
+        }
+      ],
+      "deathDate": "",
+      "deathDateLabel": "",
+      "bgColorFrom": "#1a2a3a",
+      "borderColor": "#b79864",
+      "hallTitle": "哈哈哈嗝 · 人物档案",
+      "hallSubtitle": "山头人物列传",
+      "coupletLeft": "",
+      "coupletRight": "",
+      "hasStamp": false,
+      "stampText": "",
+      "funeralCommittee": "",
+      "aliases": [],
+      "generationIds": [],
+      "publication": "published",
+      "editorialNotes": [],
+      "sourceRefs": [],
+      "defaultArticleKey": "biography"
+    },
+    {
+      "id": "person-shantou-8be8af97",
+      "name": "未之诗",
+      "imagePath": "",
+      "homeSection": "main",
+      "homeRole": "",
+      "homeOrder": 164,
+      "status": "normal",
+      "statusText": "",
+      "homeNote": "",
+      "articles": [
+        {
+          "key": "biography",
+          "title": "未之诗列传",
+          "meta": "群史编纂委员会 · 待补",
+          "body": "",
+          "publication": "published",
+          "completion": "pending",
+          "sourceRefs": []
+        }
+      ],
+      "banners": [],
+      "sidebarNav": [
+        {
+          "tag": "列传",
+          "label": "未之诗列传",
+          "articleKey": "biography",
+          "style": ""
+        }
+      ],
+      "deathDate": "",
+      "deathDateLabel": "",
+      "bgColorFrom": "#1a2a3a",
+      "borderColor": "#b79864",
+      "hallTitle": "未之诗 · 人物档案",
+      "hallSubtitle": "山头人物列传",
+      "coupletLeft": "",
+      "coupletRight": "",
+      "hasStamp": false,
+      "stampText": "",
+      "funeralCommittee": "",
+      "aliases": [],
+      "generationIds": [],
+      "publication": "published",
+      "editorialNotes": [],
+      "sourceRefs": [],
+      "defaultArticleKey": "biography"
+    },
+    {
+      "id": "person-shantou-b9e5ad90",
+      "name": "玄虹子",
+      "imagePath": "",
+      "homeSection": "main",
+      "homeRole": "",
+      "homeOrder": 165,
+      "status": "normal",
+      "statusText": "",
+      "homeNote": "",
+      "articles": [
+        {
+          "key": "biography",
+          "title": "玄虹子列传",
+          "meta": "群史编纂委员会 · 待补",
+          "body": "",
+          "publication": "published",
+          "completion": "pending",
+          "sourceRefs": []
+        }
+      ],
+      "banners": [],
+      "sidebarNav": [
+        {
+          "tag": "列传",
+          "label": "玄虹子列传",
+          "articleKey": "biography",
+          "style": ""
+        }
+      ],
+      "deathDate": "",
+      "deathDateLabel": "",
+      "bgColorFrom": "#1a2a3a",
+      "borderColor": "#b79864",
+      "hallTitle": "玄虹子 · 人物档案",
+      "hallSubtitle": "山头人物列传",
+      "coupletLeft": "",
+      "coupletRight": "",
+      "hasStamp": false,
+      "stampText": "",
+      "funeralCommittee": "",
+      "aliases": [],
+      "generationIds": [],
+      "publication": "published",
+      "editorialNotes": [],
+      "sourceRefs": [],
+      "defaultArticleKey": "biography"
+    },
+    {
+      "id": "person-shantou-b8e69dbf",
+      "name": "小纸板",
+      "imagePath": "",
+      "homeSection": "main",
+      "homeRole": "",
+      "homeOrder": 166,
+      "status": "normal",
+      "statusText": "",
+      "homeNote": "",
+      "articles": [
+        {
+          "key": "biography",
+          "title": "小纸板列传",
+          "meta": "群史编纂委员会 · 待补",
+          "body": "",
+          "publication": "published",
+          "completion": "pending",
+          "sourceRefs": []
+        }
+      ],
+      "banners": [],
+      "sidebarNav": [
+        {
+          "tag": "列传",
+          "label": "小纸板列传",
+          "articleKey": "biography",
+          "style": ""
+        }
+      ],
+      "deathDate": "",
+      "deathDateLabel": "",
+      "bgColorFrom": "#1a2a3a",
+      "borderColor": "#b79864",
+      "hallTitle": "小纸板 · 人物档案",
+      "hallSubtitle": "山头人物列传",
+      "coupletLeft": "",
+      "coupletRight": "",
+      "hasStamp": false,
+      "stampText": "",
+      "funeralCommittee": "",
+      "aliases": [],
+      "generationIds": [],
+      "publication": "published",
+      "editorialNotes": [],
+      "sourceRefs": [],
+      "defaultArticleKey": "biography"
+    },
+    {
+      "id": "person-shantou-85e596b5",
+      "name": "是勇者喵",
+      "imagePath": "",
+      "homeSection": "main",
+      "homeRole": "",
+      "homeOrder": 167,
+      "status": "normal",
+      "statusText": "",
+      "homeNote": "",
+      "articles": [
+        {
+          "key": "biography",
+          "title": "是勇者喵列传",
+          "meta": "群史编纂委员会 · 待补",
+          "body": "",
+          "publication": "published",
+          "completion": "pending",
+          "sourceRefs": []
+        }
+      ],
+      "banners": [],
+      "sidebarNav": [
+        {
+          "tag": "列传",
+          "label": "是勇者喵列传",
+          "articleKey": "biography",
+          "style": ""
+        }
+      ],
+      "deathDate": "",
+      "deathDateLabel": "",
+      "bgColorFrom": "#1a2a3a",
+      "borderColor": "#b79864",
+      "hallTitle": "是勇者喵 · 人物档案",
+      "hallSubtitle": "山头人物列传",
+      "coupletLeft": "",
+      "coupletRight": "",
+      "hasStamp": false,
+      "stampText": "",
+      "funeralCommittee": "",
+      "aliases": [],
+      "generationIds": [],
+      "publication": "published",
+      "editorialNotes": [],
+      "sourceRefs": [],
+      "defaultArticleKey": "biography"
+    },
+    {
+      "id": "person-shantou-736f796f",
+      "name": "稚嫩的soyo",
+      "imagePath": "",
+      "homeSection": "main",
+      "homeRole": "",
+      "homeOrder": 168,
+      "status": "normal",
+      "statusText": "",
+      "homeNote": "",
+      "articles": [
+        {
+          "key": "biography",
+          "title": "稚嫩的soyo列传",
+          "meta": "群史编纂委员会 · 待补",
+          "body": "",
+          "publication": "published",
+          "completion": "pending",
+          "sourceRefs": []
+        }
+      ],
+      "banners": [],
+      "sidebarNav": [
+        {
+          "tag": "列传",
+          "label": "稚嫩的soyo列传",
+          "articleKey": "biography",
+          "style": ""
+        }
+      ],
+      "deathDate": "",
+      "deathDateLabel": "",
+      "bgColorFrom": "#1a2a3a",
+      "borderColor": "#b79864",
+      "hallTitle": "稚嫩的soyo · 人物档案",
+      "hallSubtitle": "山头人物列传",
+      "coupletLeft": "",
+      "coupletRight": "",
+      "hasStamp": false,
+      "stampText": "",
+      "funeralCommittee": "",
+      "aliases": [],
+      "generationIds": [],
+      "publication": "published",
+      "editorialNotes": [],
+      "sourceRefs": [],
+      "defaultArticleKey": "biography"
+    },
+    {
+      "id": "person-shantou-a9e6989f",
+      "name": "KMS天星",
+      "imagePath": "",
+      "homeSection": "main",
+      "homeRole": "",
+      "homeOrder": 169,
+      "status": "normal",
+      "statusText": "",
+      "homeNote": "",
+      "articles": [
+        {
+          "key": "biography",
+          "title": "KMS天星列传",
+          "meta": "群史编纂委员会 · 待补",
+          "body": "",
+          "publication": "published",
+          "completion": "pending",
+          "sourceRefs": []
+        }
+      ],
+      "banners": [],
+      "sidebarNav": [
+        {
+          "tag": "列传",
+          "label": "KMS天星列传",
+          "articleKey": "biography",
+          "style": ""
+        }
+      ],
+      "deathDate": "",
+      "deathDateLabel": "",
+      "bgColorFrom": "#1a2a3a",
+      "borderColor": "#b79864",
+      "hallTitle": "KMS天星 · 人物档案",
+      "hallSubtitle": "山头人物列传",
+      "coupletLeft": "",
+      "coupletRight": "",
+      "hasStamp": false,
+      "stampText": "",
+      "funeralCommittee": "",
+      "aliases": [],
+      "generationIds": [],
+      "publication": "published",
+      "editorialNotes": [],
+      "sourceRefs": [],
+      "defaultArticleKey": "biography"
+    },
+    {
+      "id": "person-shantou-b4e9878c",
+      "name": "五河琴里",
+      "imagePath": "",
+      "homeSection": "main",
+      "homeRole": "",
+      "homeOrder": 170,
+      "status": "normal",
+      "statusText": "",
+      "homeNote": "",
+      "articles": [
+        {
+          "key": "biography",
+          "title": "五河琴里列传",
+          "meta": "群史编纂委员会 · 待补",
+          "body": "",
+          "publication": "published",
+          "completion": "pending",
+          "sourceRefs": []
+        }
+      ],
+      "banners": [],
+      "sidebarNav": [
+        {
+          "tag": "列传",
+          "label": "五河琴里列传",
+          "articleKey": "biography",
+          "style": ""
+        }
+      ],
+      "deathDate": "",
+      "deathDateLabel": "",
+      "bgColorFrom": "#1a2a3a",
+      "borderColor": "#b79864",
+      "hallTitle": "五河琴里 · 人物档案",
+      "hallSubtitle": "山头人物列传",
+      "coupletLeft": "",
+      "coupletRight": "",
+      "hasStamp": false,
+      "stampText": "",
+      "funeralCommittee": "",
+      "aliases": [],
+      "generationIds": [],
+      "publication": "published",
+      "editorialNotes": [],
+      "sourceRefs": [],
+      "defaultArticleKey": "biography"
+    },
+    {
+      "id": "person-shantou-aee4bd8d",
+      "name": "印欧人改我键位",
+      "imagePath": "",
+      "homeSection": "main",
+      "homeRole": "",
+      "homeOrder": 171,
+      "status": "normal",
+      "statusText": "",
+      "homeNote": "",
+      "articles": [
+        {
+          "key": "biography",
+          "title": "印欧人改我键位列传",
+          "meta": "群史编纂委员会 · 待补",
+          "body": "",
+          "publication": "published",
+          "completion": "pending",
+          "sourceRefs": []
+        }
+      ],
+      "banners": [],
+      "sidebarNav": [
+        {
+          "tag": "列传",
+          "label": "印欧人改我键位列传",
+          "articleKey": "biography",
+          "style": ""
+        }
+      ],
+      "deathDate": "",
+      "deathDateLabel": "",
+      "bgColorFrom": "#1a2a3a",
+      "borderColor": "#b79864",
+      "hallTitle": "印欧人改我键位 · 人物档案",
+      "hallSubtitle": "山头人物列传",
+      "coupletLeft": "",
+      "coupletRight": "",
+      "hasStamp": false,
+      "stampText": "",
+      "funeralCommittee": "",
+      "aliases": [],
+      "generationIds": [],
+      "publication": "published",
+      "editorialNotes": [],
+      "sourceRefs": [],
+      "defaultArticleKey": "biography"
+    },
+    {
+      "id": "person-shantou-88e99ba8",
+      "name": "六月雨",
+      "imagePath": "",
+      "homeSection": "main",
+      "homeRole": "",
+      "homeOrder": 172,
+      "status": "normal",
+      "statusText": "",
+      "homeNote": "",
+      "articles": [
+        {
+          "key": "biography",
+          "title": "六月雨列传",
+          "meta": "群史编纂委员会 · 待补",
+          "body": "",
+          "publication": "published",
+          "completion": "pending",
+          "sourceRefs": []
+        }
+      ],
+      "banners": [],
+      "sidebarNav": [
+        {
+          "tag": "列传",
+          "label": "六月雨列传",
+          "articleKey": "biography",
+          "style": ""
+        }
+      ],
+      "deathDate": "",
+      "deathDateLabel": "",
+      "bgColorFrom": "#1a2a3a",
+      "borderColor": "#b79864",
+      "hallTitle": "六月雨 · 人物档案",
+      "hallSubtitle": "山头人物列传",
+      "coupletLeft": "",
+      "coupletRight": "",
+      "hasStamp": false,
+      "stampText": "",
+      "funeralCommittee": "",
+      "aliases": [],
+      "generationIds": [],
+      "publication": "published",
+      "editorialNotes": [],
+      "sourceRefs": [],
+      "defaultArticleKey": "biography"
+    },
+    {
+      "id": "person-shantou-afe59fba",
+      "name": "233斯基",
+      "imagePath": "",
+      "homeSection": "main",
+      "homeRole": "",
+      "homeOrder": 173,
+      "status": "normal",
+      "statusText": "",
+      "homeNote": "",
+      "articles": [
+        {
+          "key": "biography",
+          "title": "233斯基列传",
+          "meta": "群史编纂委员会 · 待补",
+          "body": "",
+          "publication": "published",
+          "completion": "pending",
+          "sourceRefs": []
+        }
+      ],
+      "banners": [],
+      "sidebarNav": [
+        {
+          "tag": "列传",
+          "label": "233斯基列传",
+          "articleKey": "biography",
+          "style": ""
+        }
+      ],
+      "deathDate": "",
+      "deathDateLabel": "",
+      "bgColorFrom": "#1a2a3a",
+      "borderColor": "#b79864",
+      "hallTitle": "233斯基 · 人物档案",
+      "hallSubtitle": "山头人物列传",
+      "coupletLeft": "",
+      "coupletRight": "",
+      "hasStamp": false,
+      "stampText": "",
+      "funeralCommittee": "",
+      "aliases": [],
+      "generationIds": [],
+      "publication": "published",
+      "editorialNotes": [],
+      "sourceRefs": [],
+      "defaultArticleKey": "biography"
+    },
+    {
+      "id": "person-shantou-90e4baba",
+      "name": "影子人",
+      "imagePath": "",
+      "homeSection": "main",
+      "homeRole": "",
+      "homeOrder": 174,
+      "status": "normal",
+      "statusText": "",
+      "homeNote": "",
+      "articles": [
+        {
+          "key": "biography",
+          "title": "影子人列传",
+          "meta": "群史编纂委员会 · 待补",
+          "body": "",
+          "publication": "published",
+          "completion": "pending",
+          "sourceRefs": []
+        }
+      ],
+      "banners": [],
+      "sidebarNav": [
+        {
+          "tag": "列传",
+          "label": "影子人列传",
+          "articleKey": "biography",
+          "style": ""
+        }
+      ],
+      "deathDate": "",
+      "deathDateLabel": "",
+      "bgColorFrom": "#1a2a3a",
+      "borderColor": "#b79864",
+      "hallTitle": "影子人 · 人物档案",
+      "hallSubtitle": "山头人物列传",
+      "coupletLeft": "",
+      "coupletRight": "",
+      "hasStamp": false,
+      "stampText": "",
+      "funeralCommittee": "",
+      "aliases": [],
+      "generationIds": [],
+      "publication": "published",
+      "editorialNotes": [],
+      "sourceRefs": [],
+      "defaultArticleKey": "biography"
+    },
+    {
+      "id": "person-shantou-97e7bbb4",
+      "name": "林维",
+      "imagePath": "",
+      "homeSection": "main",
+      "homeRole": "",
+      "homeOrder": 175,
+      "status": "normal",
+      "statusText": "",
+      "homeNote": "",
+      "articles": [
+        {
+          "key": "biography",
+          "title": "林维列传",
+          "meta": "群史编纂委员会 · 待补",
+          "body": "",
+          "publication": "published",
+          "completion": "pending",
+          "sourceRefs": []
+        }
+      ],
+      "banners": [],
+      "sidebarNav": [
+        {
+          "tag": "列传",
+          "label": "林维列传",
+          "articleKey": "biography",
+          "style": ""
+        }
+      ],
+      "deathDate": "",
+      "deathDateLabel": "",
+      "bgColorFrom": "#1a2a3a",
+      "borderColor": "#b79864",
+      "hallTitle": "林维 · 人物档案",
+      "hallSubtitle": "山头人物列传",
+      "coupletLeft": "",
+      "coupletRight": "",
+      "hasStamp": false,
+      "stampText": "",
+      "funeralCommittee": "",
+      "aliases": [],
+      "generationIds": [],
+      "publication": "published",
+      "editorialNotes": [],
+      "sourceRefs": [],
+      "defaultArticleKey": "biography"
+    },
+    {
+      "id": "person-shantou-73747a7a",
+      "name": "Twistzz",
+      "imagePath": "",
+      "homeSection": "main",
+      "homeRole": "",
+      "homeOrder": 176,
+      "status": "normal",
+      "statusText": "",
+      "homeNote": "",
+      "articles": [
+        {
+          "key": "biography",
+          "title": "Twistzz列传",
+          "meta": "群史编纂委员会 · 待补",
+          "body": "",
+          "publication": "published",
+          "completion": "pending",
+          "sourceRefs": []
+        }
+      ],
+      "banners": [],
+      "sidebarNav": [
+        {
+          "tag": "列传",
+          "label": "Twistzz列传",
+          "articleKey": "biography",
+          "style": ""
+        }
+      ],
+      "deathDate": "",
+      "deathDateLabel": "",
+      "bgColorFrom": "#1a2a3a",
+      "borderColor": "#b79864",
+      "hallTitle": "Twistzz · 人物档案",
+      "hallSubtitle": "山头人物列传",
+      "coupletLeft": "",
+      "coupletRight": "",
+      "hasStamp": false,
+      "stampText": "",
+      "funeralCommittee": "",
+      "aliases": [],
+      "generationIds": [],
+      "publication": "published",
+      "editorialNotes": [],
+      "sourceRefs": [],
+      "defaultArticleKey": "biography"
+    },
+    {
+      "id": "person-shantou-b0e5a4a9",
+      "name": "绘新天",
+      "imagePath": "",
+      "homeSection": "main",
+      "homeRole": "",
+      "homeOrder": 177,
+      "status": "normal",
+      "statusText": "",
+      "homeNote": "",
+      "articles": [
+        {
+          "key": "biography",
+          "title": "绘新天列传",
+          "meta": "群史编纂委员会 · 待补",
+          "body": "",
+          "publication": "published",
+          "completion": "pending",
+          "sourceRefs": []
+        }
+      ],
+      "banners": [],
+      "sidebarNav": [
+        {
+          "tag": "列传",
+          "label": "绘新天列传",
+          "articleKey": "biography",
+          "style": ""
+        }
+      ],
+      "deathDate": "",
+      "deathDateLabel": "",
+      "bgColorFrom": "#1a2a3a",
+      "borderColor": "#b79864",
+      "hallTitle": "绘新天 · 人物档案",
+      "hallSubtitle": "山头人物列传",
+      "coupletLeft": "",
+      "coupletRight": "",
+      "hasStamp": false,
+      "stampText": "",
+      "funeralCommittee": "",
+      "aliases": [],
+      "generationIds": [],
+      "publication": "published",
+      "editorialNotes": [],
+      "sourceRefs": [],
+      "defaultArticleKey": "biography"
+    },
+    {
+      "id": "person-shantou-bee78e9b",
+      "name": "樱羽艾玛",
+      "imagePath": "",
+      "homeSection": "main",
+      "homeRole": "",
+      "homeOrder": 178,
+      "status": "normal",
+      "statusText": "",
+      "homeNote": "",
+      "articles": [
+        {
+          "key": "biography",
+          "title": "樱羽艾玛列传",
+          "meta": "群史编纂委员会 · 待补",
+          "body": "",
+          "publication": "published",
+          "completion": "pending",
+          "sourceRefs": []
+        }
+      ],
+      "banners": [],
+      "sidebarNav": [
+        {
+          "tag": "列传",
+          "label": "樱羽艾玛列传",
+          "articleKey": "biography",
+          "style": ""
+        }
+      ],
+      "deathDate": "",
+      "deathDateLabel": "",
+      "bgColorFrom": "#1a2a3a",
+      "borderColor": "#b79864",
+      "hallTitle": "樱羽艾玛 · 人物档案",
+      "hallSubtitle": "山头人物列传",
+      "coupletLeft": "",
+      "coupletRight": "",
+      "hasStamp": false,
+      "stampText": "",
+      "funeralCommittee": "",
+      "aliases": [],
+      "generationIds": [],
+      "publication": "published",
+      "editorialNotes": [],
+      "sourceRefs": [],
+      "defaultArticleKey": "biography"
+    },
+    {
+      "id": "person-shantou-bbe5a4b4",
+      "name": "钻头",
+      "imagePath": "",
+      "homeSection": "main",
+      "homeRole": "",
+      "homeOrder": 179,
+      "status": "normal",
+      "statusText": "",
+      "homeNote": "",
+      "articles": [
+        {
+          "key": "biography",
+          "title": "钻头列传",
+          "meta": "群史编纂委员会 · 待补",
+          "body": "",
+          "publication": "published",
+          "completion": "pending",
+          "sourceRefs": []
+        }
+      ],
+      "banners": [],
+      "sidebarNav": [
+        {
+          "tag": "列传",
+          "label": "钻头列传",
+          "articleKey": "biography",
+          "style": ""
+        }
+      ],
+      "deathDate": "",
+      "deathDateLabel": "",
+      "bgColorFrom": "#1a2a3a",
+      "borderColor": "#b79864",
+      "hallTitle": "钻头 · 人物档案",
+      "hallSubtitle": "山头人物列传",
+      "coupletLeft": "",
+      "coupletRight": "",
+      "hasStamp": false,
+      "stampText": "",
+      "funeralCommittee": "",
+      "aliases": [],
+      "generationIds": [],
+      "publication": "published",
+      "editorialNotes": [],
+      "sourceRefs": [],
       "defaultArticleKey": "biography"
     }
   ],
