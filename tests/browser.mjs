@@ -45,12 +45,24 @@ try{
  await visit('#/people');assert.equal(await page.locator('.portrait').count(),data.characters.length);await page.locator('input[name=q]').fill('梦指导');await page.locator('#people-filter button').click();await page.waitForFunction(()=>location.hash.includes('q=')&&document.querySelectorAll('.portrait').length===1);assert.equal(await page.locator('.portrait').count(),1);
  for(const c of data.characters){await visit('#/person/'+c.id);assert.match(await page.locator('.article-header-title').innerText(),/列传/);assert.equal(await page.locator('.article-content').count(),1);}
  await visit('#/person/im');await page.screenshot({path:path.join(out,'memorial-desktop.png'),fullPage:true});await page.locator('.notice-item').filter({hasText:'群友挽诗三首'}).click();await page.waitForFunction(()=>location.hash.endsWith('/article/poems')&&document.querySelectorAll('.poem-line').length>0);assert.ok(await page.locator('.poem-line').count()>0);
- for(const cat of ['main','night','shantou','admins'])await visit('#/tables/'+cat);
+ for(const cat of ['main','night','shantou']){
+  await visit('#/tables/'+cat);
+  assert.deepEqual(await page.locator('thead th').allTextContents(),['群序','历史群名','起止时间','群主','沿革与说明']);
+  assert.equal(await page.locator('tbody tr td:nth-child(4):has(a[href^="#/person/"])').count(),data.groupStages.filter(s=>s.category===cat).length);
+ }
+ assert.equal(await page.locator('#record-groupS-cb47b8ee-05a .stage-owners').innerText(),'Imagedunuage → 心上秋');
+ await visit('#/tables/shantou?q='+encodeURIComponent('秋'));
+ assert.deepEqual(await page.locator('tbody strong').allTextContents(),['乌斯藏青年茶话会','中关村科技园','大中华橡胶厂']);
+ await visit('#/tables/night');
+ assert.deepEqual(await page.locator('#record-s-night2 .stage-owners,#record-s-huaming .stage-owners').allTextContents(),['清角吹寒','清角吹寒']);
+ await visit('#/tables/main');
+ assert.equal(await page.locator('#record-s19 .stage-owners').innerText(),'心上秋 → 珺宁');
+ await visit('#/tables/admins');assert.deepEqual(await page.locator('thead th').allTextContents(),['人物','所属群聊／体系','职务','任期','备注与史料']);
  await visit('#/tables/main?group=g1');assert.equal(await page.locator('tbody tr').count(),2);await visit('#/tables/admins?record=term-1');assert.equal(await page.locator('tbody tr').count(),1);
  await visit('#/gazetteers');for(const t of data.treatises)await visit('#/gazetteers/'+t.id);
  await visit('#/search?q='+encodeURIComponent('梦指导'));assert.ok(await page.locator('.result').count()>0);await visit('#/about');
  const sanitized=await page.evaluate(async()=>{const {sanitize}=await import('/assets/core.js');return sanitize('<p onclick="alert(1)">ok<script>alert(1)</script><img src="images/im.jpg" onerror="alert(1)"><a href="javascript:alert(1)">x</a><div style="position:fixed;background-image:url(https://evil.example/x)">x</div></p>');});assert.ok(!/onclick|onerror|<script|javascript:|position:|background-image/.test(sanitized));checks++;
- await page.setViewportSize({width:390,height:844});for(const route of ['#/chronicle','#/chronicle/event/election','#/chronicle/event/vol2-maocao','#/people','#/person/im','#/tables/main','#/gazetteers/xicao','#/search?q=山头']){await visit(route);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),route+' overflows');}
+ await page.setViewportSize({width:390,height:844});for(const route of ['#/chronicle','#/chronicle/event/election','#/chronicle/event/vol2-maocao','#/people','#/person/im','#/tables/main','#/tables/night','#/tables/shantou','#/gazetteers/xicao','#/search?q=山头']){await visit(route);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),route+' overflows');}
  await visit('#/chronicle/volume/vol1');
  assert.match(await page.locator('.manuscript-cover').evaluate(el=>getComputedStyle(el).fontFamily),/华文中宋/);
  assert.match(await page.locator('.manuscript-cover + h2').evaluate(el=>getComputedStyle(el).fontFamily),/方正锐正黑_GBK/);

@@ -81,7 +81,10 @@ export function validation(d){
     for(const v of d.volumes)ref('generations',v.generationId,v.id);
     for(const p of d.periods){ref('volumes',p.volumeId,p.id);ref('periods',p.parentId,p.id,true);const seen=new Set([p.id]);let q=p;let depth=0;while(q.parentId){q=find(d,'periods',q.parentId);if(!q)break;if(seen.has(q.id)){err(p.id+' 时期目录循环');break;}seen.add(q.id);depth++;if(q.volumeId!==p.volumeId)err(p.id+' 父子时期必须属于同一卷');}if(depth>1)err(p.id+' 最多支持两层时期');}
     for(const e of d.events){ref('volumes',e.volumeId,e.id);ref('periods',e.periodId,e.id,true);refs('periods',e.relatedPeriodIds,e.id);if(e.periodId&&find(d,'periods',e.periodId)?.volumeId!==e.volumeId)err(e.id+' 所属时期与卷不一致');}
-    for(const s of d.groupStages){ref('groups',s.groupId,s.id);if(!['main','night','shantou'].includes(s.category))err(s.id+' 群聊类别无效');}
+    for(const s of d.groupStages){ref('groups',s.groupId,s.id);
+        ref('characters',s.ownerId,s.id,true);ref('characters',s.successorId,s.id,true);
+        if(s.successorId&&(!s.ownerId||s.ownerId===s.successorId))err(s.id+' 交接群主须指定不同的前任和继任人物');
+        if(!['main','night','shantou'].includes(s.category))err(s.id+' 群聊类别无效');}
     for(const t of d.tenures){ref('groups',t.groupId,t.id);ref('characters',t.characterId,t.id);if(!['owner','manager'].includes(t.role))err(t.id+' 职务无效');}
     for(const c of d.characters){
         const keys=new Set();for(const a of c.articles||[]){if(keys.has(a.key)||!/^[a-zA-Z0-9_-]+$/.test(a.key||''))err(c.name+' 文章key重复或无效');keys.add(a.key);}
@@ -105,13 +108,16 @@ export function publicData(d){
     return out;
 }
 export function inbound(d,collection,id){
-    const found=[];const fields={generations:['generationId','generationIds'],volumes:['volumeId'],periods:['parentId','periodId','relatedPeriodIds'],characters:['characterId','characterIds'],groups:['groupId','groupIds'],events:['eventIds'],treatises:['treatiseIds'],sources:['sourceId']}[collection]||[];
+    const found=[];const fields={generations:['generationId','generationIds'],volumes:['volumeId'],periods:['parentId','periodId','relatedPeriodIds'],characters:['characterId','characterIds','ownerId','successorId'],groups:['groupId','groupIds'],events:['eventIds'],treatises:['treatiseIds'],sources:['sourceId']}[collection]||[];
     walk(d,(x,k,at)=>{if(k===collection&&x.id===id)return;for(const f of fields)if(x[f]===id||Array.isArray(x[f])&&x[f].includes(id))found.push(k+'/'+at);if(collection==='sources'&&(x.sourceRefs||[]).some(r=>r.sourceId===id))found.push(k+'/'+at);const text=JSON.stringify(x);if(collection==='media'){const path=find(d,'media',id)?.path;if(path&&k!=='media'&&text.includes(path))found.push(k+'/'+at);}if(collection==='characters'&&text.includes('#/person/'+id))found.push(k+'/'+at);if(collection==='events'&&text.includes('#/chronicle/event/'+id))found.push(k+'/'+at);});
     const inspectLinks=(x,at)=>{if(contentLinks(x).some(t=>t.collection===collection&&t.id===id))found.push(at);};
     walk(d,(x,k,at)=>inspectLinks(x,k+'/'+at));inspectLinks(d,'站点正文');
     if(collection==='media'){const path=find(d,'media',id)?.path;if(path&&[d.preface,d.conventions].some(x=>x?.includes(path)))found.push('站点正文');}
     if(collection==='volumes')for(const p of d.periods.filter(x=>x.volumeId===id))found.push('periods/'+p.id);
     return [...new Set(found)];
+}
+export function stageOwners(d,s){
+    return [s.ownerId,s.successorId].filter(Boolean).map(id=>find(d,'characters',id)).filter(published);
 }
 export function searchIndex(d){
     const rows=[];const add=(kind,title,body,url,aliases=[])=>rows.push({kind,title,text:plain(body),url,aliases});
@@ -120,7 +126,7 @@ export function searchIndex(d){
     for(const e of d.events.filter(published))add('纪',e.title,e.body,'#/chronicle/event/'+e.id);
     for(const p of d.periods.filter(published))add('纪',p.title,p.body,'#/chronicle/period/'+p.id);
     for(const c of d.characters.filter(published)){add('传',c.name,c.articles.find(a=>a.key===c.defaultArticleKey)?.body,'#/person/'+c.id,c.aliases);for(const a of c.articles.filter(published))if(a.key!==c.defaultArticleKey)add('传',a.title,a.body,'#/person/'+c.id+'/article/'+a.key,[c.name]);}
-    for(const s of d.groupStages.filter(published)){const g=find(d,'groups',s.groupId);add('表',s.title,s.notes+' '+timeText(s.time),'#/tables/'+s.category+'?record='+s.id,g?.aliases||[]);}
+    for(const s of d.groupStages.filter(published)){const g=find(d,'groups',s.groupId);const owners=stageOwners(d,s);add('表',s.title,[owners.map(c=>c.name).join(' → '),s.notes,timeText(s.time)].join(' '),'#/tables/'+s.category+'?record='+s.id,[...(g?.aliases||[]),...owners.flatMap(c=>c.aliases||[])]);}
     for(const t of d.tenures.filter(published)){const c=find(d,'characters',t.characterId);add('表',(c?.name||'')+' · '+(t.role==='owner'?'群主':'管理员'),(find(d,'groups',t.groupId)?.name||'')+' '+timeText(t.time),'#/tables/admins?record='+t.id,c?.aliases||[]);}
     for(const t of d.treatises.filter(published)){add('志',t.title,t.body,'#/gazetteers/'+t.id);for(const c of (t.chapters||[]).filter(published))add('志',c.title,c.body,'#/gazetteers/'+t.id+'?chapter='+c.id);}
     return rows;

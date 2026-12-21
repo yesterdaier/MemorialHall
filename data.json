@@ -9224,7 +9224,8 @@
         "dachui",
         "retreat",
         "embers"
-      ]
+      ],
+      "ownerId": "char_1780706145012"
     },
     {
       "id": "s2",
@@ -9255,7 +9256,8 @@
       "eventIds": [
         "election",
         "dachui"
-      ]
+      ],
+      "ownerId": "char_1780706145012"
     },
     {
       "id": "s3",
@@ -9283,7 +9285,8 @@
           ]
         }
       ],
-      "eventIds": []
+      "eventIds": [],
+      "ownerId": "char_1780688586911"
     },
     {
       "id": "s4",
@@ -9300,7 +9303,7 @@
         "dates": [],
         "ongoing": false
       },
-      "notes": "群主新溪；10月29日被封禁。",
+      "notes": "10月29日被封禁。",
       "publication": "published",
       "sourceRefs": [
         {
@@ -9315,7 +9318,8 @@
       "eventIds": [
         "dachui",
         "regency"
-      ]
+      ],
+      "ownerId": "person-xinxi"
     },
     {
       "id": "s5",
@@ -9344,7 +9348,8 @@
       ],
       "eventIds": [
         "regency"
-      ]
+      ],
+      "ownerId": "char_1780688586911"
     },
     {
       "id": "s6",
@@ -9361,7 +9366,7 @@
         "dates": [],
         "ongoing": false
       },
-      "notes": "夜群转正。第6页11.1—11.3指梦指导回归阶段。",
+      "notes": "由夜群转正。11月1日，眼镜豆将群主交给梦指导。原稿第6页的11月1日至3日指梦指导回归阶段。",
       "publication": "published",
       "sourceRefs": [
         {
@@ -9376,7 +9381,9 @@
       "eventIds": [
         "regency",
         "retreat"
-      ]
+      ],
+      "ownerId": "char_1780706326920",
+      "successorId": "char_1780688586911"
     },
     {
       "id": "s7",
@@ -9393,7 +9400,7 @@
         "dates": [],
         "ongoing": false
       },
-      "notes": "复用1群，绩溪任群主。",
+      "notes": "原1群重新启用。",
       "publication": "published",
       "sourceRefs": [
         {
@@ -9409,7 +9416,8 @@
         "dachui",
         "retreat",
         "embers"
-      ]
+      ],
+      "ownerId": "char_1780706145012"
     },
     {
       "id": "s8",
@@ -9440,7 +9448,8 @@
       "eventIds": [
         "embers",
         "reclaim"
-      ]
+      ],
+      "ownerId": "char_1780706553097"
     },
     {
       "id": "s9",
@@ -9472,7 +9481,8 @@
         "appointments",
         "kong-crisis",
         "events-93a786c9-591"
-      ]
+      ],
+      "ownerId": "char_1780688586911"
     },
     {
       "id": "s10",
@@ -9507,7 +9517,9 @@
       "eventIds": [
         "kong-crisis",
         "events-93a786c9-591"
-      ]
+      ],
+      "ownerId": "char_1780688586911",
+      "successorId": "char_1780693211780"
     },
     {
       "id": "s11",
@@ -9524,7 +9536,7 @@
         "dates": [],
         "ongoing": false
       },
-      "notes": "群主：洗涤剂量子。12月2日接续10群，25日转入12群。",
+      "notes": "12月2日接续10群，25日转入12群。",
       "publication": "published",
       "sourceRefs": [
         {
@@ -9538,7 +9550,8 @@
           ]
         }
       ],
-      "eventIds": []
+      "eventIds": [],
+      "ownerId": "char_1780693211780"
     },
     {
       "id": "s12",
@@ -9555,7 +9568,7 @@
         "dates": [],
         "ongoing": false
       },
-      "notes": "群主：洗涤剂量子。12月29日转入13群。",
+      "notes": "12月29日转入13群。",
       "publication": "published",
       "sourceRefs": [
         {
@@ -9569,7 +9582,8 @@
           ]
         }
       ],
-      "eventIds": []
+      "eventIds": [],
+      "ownerId": "char_1780693211780"
     },
     {
       "id": "s13",
@@ -9586,7 +9600,7 @@
         "dates": [],
         "ongoing": false
       },
-      "notes": "群主：洗涤剂量子。跨年沿用至次年1月15日。",
+      "notes": "跨年沿用至次年1月15日。",
       "publication": "published",
       "sourceRefs": [
         {
@@ -9600,7 +9614,8 @@
           ]
         }
       ],
-      "eventIds": []
+      "eventIds": [],
+      "ownerId": "char_1780693211780"
     },
     {
       "id": "s14",
@@ -9617,7 +9632,7 @@
         "dates": [],
         "ongoing": false
       },
-      "notes": "群主：洗涤剂量子。1月18日转入15群。",
+      "notes": "1月18日转入15群。",
       "publication": "published",
       "sourceRefs": [
         {
@@ -9631,7 +9646,8 @@
           ]
         }
       ],
-      "eventIds": []
+      "eventIds": [],
+      "ownerId": "char_1780693211780"
     },
     {
       "id": "s15",
@@ -9648,7 +9664,7 @@
         "dates": [],
         "ongoing": false
       },
-      "notes": "群主：洗涤剂量子。1月21日，洗涤剂量子将群主交给心上秋。",
+      "notes": "1月21日，洗涤剂量子将群主交给心上秋。",
       "publication": "published",
       "sourceRefs": [
         {
@@ -9662,7 +9678,8 @@
           ]
         }
       ],
-      "eventIds": []
+      "eventIds": [],
+      "ownerId": "char_1780693211780"
     },
     {
       "id": "s16",
@@ -9679,7 +9696,7 @@
         "dates": [],
         "ongoing": false
       },
-      "notes": "群主：心上秋。心上秋接任群主当日启用16群。",
+      "notes": "心上秋接任群主当日启用16群。",
       "publication": "published",
       "sourceRefs": [
         {
@@ -9693,7 +9710,8 @@
           ]
         }
       ],
-      "eventIds": []
+      "eventIds": [],
+      "ownerId": "char_1780693546374"
     },
     {
       "id": "s17",
@@ -9710,7 +9728,7 @@
         "dates": [],
         "ongoing": false
       },
-      "notes": "群主：心上秋。原记“17群（18群）”，结束日期未显示，群号对应关系待核。",
+      "notes": "原记“17群（18群）”，结束日期未显示，群号对应关系待核。",
       "publication": "published",
       "sourceRefs": [
         {
@@ -9724,7 +9742,8 @@
           ]
         }
       ],
-      "eventIds": []
+      "eventIds": [],
+      "ownerId": "char_1780693546374"
     },
     {
       "id": "s18",
@@ -9741,7 +9760,7 @@
         "dates": [],
         "ongoing": false
       },
-      "notes": "群主：心上秋。记录另列18群，4月23日转入19群。",
+      "notes": "记录另列18群，4月23日转入19群。",
       "publication": "published",
       "sourceRefs": [
         {
@@ -9755,7 +9774,8 @@
           ]
         }
       ],
-      "eventIds": []
+      "eventIds": [],
+      "ownerId": "char_1780693546374"
     },
     {
       "id": "s19",
@@ -9772,7 +9792,7 @@
         "dates": [],
         "ongoing": true
       },
-      "notes": "群主：心上秋 → 珺宁。5月30日，珺宁接任群主，继续沿用19群。",
+      "notes": "5月30日，珺宁接任群主，继续沿用19群。",
       "publication": "published",
       "sourceRefs": [
         {
@@ -9787,7 +9807,9 @@
           ]
         }
       ],
-      "eventIds": []
+      "eventIds": [],
+      "ownerId": "char_1780693546374",
+      "successorId": "char_1780693731912"
     },
     {
       "id": "s-night1",
@@ -9818,7 +9840,8 @@
       "eventIds": [
         "regency",
         "retreat"
-      ]
+      ],
+      "ownerId": "char_1780693418444"
     },
     {
       "id": "s-night-bz",
@@ -9849,7 +9872,8 @@
       "eventIds": [
         "embers",
         "reclaim"
-      ]
+      ],
+      "ownerId": "char_1780693418444"
     },
     {
       "id": "s-wuzhou",
@@ -9880,7 +9904,8 @@
         "branch",
         "embers",
         "reclaim"
-      ]
+      ],
+      "ownerId": "char_1780693418444"
     },
     {
       "id": "s-branch",
@@ -9912,7 +9937,8 @@
         "branch",
         "embers",
         "reclaim"
-      ]
+      ],
+      "ownerId": "char_1780706326920"
     },
     {
       "id": "s-transfer",
@@ -9944,7 +9970,8 @@
         "branch",
         "embers",
         "reclaim"
-      ]
+      ],
+      "ownerId": "char_1780706326920"
     },
     {
       "id": "s-backup",
@@ -9975,7 +10002,8 @@
       "eventIds": [
         "embers",
         "reclaim"
-      ]
+      ],
+      "ownerId": "char_1780706553097"
     },
     {
       "id": "s-night2",
@@ -10002,7 +10030,8 @@
           ]
         }
       ],
-      "eventIds": []
+      "eventIds": [],
+      "ownerId": "char_1780693418444"
     },
     {
       "id": "s-huaming",
@@ -10029,7 +10058,8 @@
           ]
         }
       ],
-      "eventIds": []
+      "eventIds": [],
+      "ownerId": "char_1780693418444"
     },
     {
       "id": "s-shantou-pre",
@@ -10053,7 +10083,8 @@
         "station",
         "night-talk",
         "shantou"
-      ]
+      ],
+      "ownerId": "im"
     },
     {
       "id": "s-shantou",
@@ -10077,7 +10108,8 @@
         "station",
         "night-talk",
         "shantou"
-      ]
+      ],
+      "ownerId": "im"
     },
     {
       "id": "s-mall",
@@ -10094,14 +10126,15 @@
         "dates": [],
         "ongoing": false
       },
-      "notes": "沿用同一群聊；后续群名和变更日待补。",
+      "notes": "山头事变后沿用原群，12月22日更名为乌斯藏青年茶话会。",
       "publication": "published",
       "sourceRefs": [],
       "eventIds": [
         "station",
         "night-talk",
         "shantou"
-      ]
+      ],
+      "ownerId": "im"
     },
     {
       "id": "groupS-cb47b8ee-05a",
@@ -10124,10 +10157,12 @@
         "dates": [],
         "ongoing": false
       },
-      "notes": "",
+      "notes": "2026年1月31日，Imagedunuage 将群主交给心上秋。",
       "eventIds": [
         "kong-crisis"
-      ]
+      ],
+      "ownerId": "im",
+      "successorId": "char_1780693546374"
     },
     {
       "id": "groupS-53c66b32-fe8",
@@ -10150,8 +10185,9 @@
         "dates": [],
         "ongoing": false
       },
-      "notes": "",
-      "eventIds": []
+      "notes": "松江学院、浦东革委、铜湾革委三个群名沿用期间，Imagedunuage 再任群主。",
+      "eventIds": [],
+      "ownerId": "im"
     },
     {
       "id": "groupS-05fc5aca-a45",
@@ -10174,8 +10210,9 @@
         "dates": [],
         "ongoing": false
       },
-      "notes": "",
-      "eventIds": []
+      "notes": "心上秋再任群主。",
+      "eventIds": [],
+      "ownerId": "char_1780693546374"
     },
     {
       "id": "groupS-88346a98-d73",
@@ -10199,7 +10236,8 @@
         "ongoing": false
       },
       "notes": "",
-      "eventIds": []
+      "eventIds": [],
+      "ownerId": "char_1780693546374"
     },
     {
       "id": "groupS-03e04ded-3d5",
@@ -10223,7 +10261,8 @@
         "ongoing": true
       },
       "notes": "",
-      "eventIds": []
+      "eventIds": [],
+      "ownerId": "char_1780693211780"
     }
   ],
   "tenures": [
