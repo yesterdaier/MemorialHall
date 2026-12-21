@@ -14,16 +14,12 @@
         {
           "key": "manager",
           "title": "管理"
-        },
-        {
-          "key": "shantou",
-          "title": "山头管理"
         }
       ]
     },
     {
       "key": "main",
-      "title": "山头",
+      "title": "群友",
       "subtitle": ""
     },
     {
@@ -4113,74 +4109,6 @@
       "defaultArticleKey": "biography"
     },
     {
-      "id": "person-wslf",
-      "name": "王思洛夫",
-      "imagePath": "",
-      "homeSection": "main",
-      "homeRole": "",
-      "homeOrder": 44,
-      "status": "normal",
-      "statusText": "",
-      "homeNote": "",
-      "articles": [
-        {
-          "key": "biography",
-          "title": "王思洛夫列传",
-          "meta": "群史编纂委员会 · 据原稿迁录",
-          "body": "<p>王思洛夫（也称wslf）严格来说和素槽这个群没有关系。王斯洛夫和水银灯一样，自称是王教授理论的忠实信徒。他现实里是一个在港中大读读大学的香港人，他在鉴证圈内以魔怔为名，他加入了以狂热无底线“乳猫”（侮辱要乐奈）为纲领的“朴吧”并高强度发布触犯底线的“反猫”内容，以及和意见相左者对骂，甚至使用“开盒”手段。因此，王斯洛夫本人并不是一个符合素槽纯良氛围的人，不过这并不是重点。他在素槽被津津乐道主要还是缘于他和梦指导间炒作的“王梦cp”。</p>\n<h3>【王梦cp】</h3>\n<p>两人的结缘始于王思洛夫在朴群的一句评价：“我感觉真女人只有希槽那个桃子梦女” （指梦指导）这句带有一定“性压抑”色彩的感叹，迅速被炒作嗅觉敏锐了诡异的高度统一——他们都狂热地喜爱长崎素世和海铃。这种“老婆一致，立场相反”的矛盾的梦指导抓住并且在希槽群里大量复读和二次创作，并顺着话自称为“希槽吧花”，在炒作自己之余也炒起来了王梦CP桥段。根据梦指导自述，她曾先后两次在梦中见到王思洛夫，在“施佩尔 3群”时期，梦中的两人对坐痛哭、倾诉衷肠；而到了“施佩尔 21 群”步入社会后，梦境中梦指导带着王思洛夫游览祖国河山，期间王思洛夫始终保持着一种“笑吟吟认真聆听”的温和形象，这种“梦境中的温情”与现实中王思洛夫魔怔、极端的网络形象形成了强烈的反差。作为“朴吧”高层，王思洛夫以极端立场和“开盒”手段闻名；而梦指导则是建制派基地的缔造者，但奇妙的是，两人在亚文化审美上达成属性，成为了“王梦CP”能够被群友津津乐道的基础。在网络对线中，王思洛夫对待异见者手段残忍，然而，据梦指导自述，即便她曾在B站对王思洛夫的相关评论进行嘲讽，甚至当面辱骂，王思洛夫也始终未对她施以“开盒”报复。素槽群友对此调侃为“王指导性压抑”或其作为“桃子梦女”的特殊待遇，认为王思洛夫在确认梦指导女性身份后，产生了一种跨越阵营的“怜香惜玉”。不过归根到底，这段关系在很大程度上是梦指导主动“炒作”的结果。通过分享在朴群和微信的互动记录，梦指导成功地将一个极具攻击性的网络恶人解构为了素槽叙事里的“痴情反派”或“异向挚友”，不仅用一个共同的话题增加了素槽的社群凝聚力，也让王思洛夫这个本不属于此处的名字，成为了素槽历史中一段不可磨灭的诡谲谈资。</p>",
-          "publication": "published",
-          "completion": "complete",
-          "sourceRefs": [
-            {
-              "sourceId": "source-history",
-              "pages": [
-                14
-              ]
-            }
-          ],
-          "sourceHeading": "【王思洛夫（wslf）】：“被捆绑炒作的朴吧魔怔人”"
-        }
-      ],
-      "banners": [],
-      "sidebarNav": [
-        {
-          "tag": "列传",
-          "label": "王思洛夫列传",
-          "articleKey": "biography",
-          "style": ""
-        }
-      ],
-      "deathDate": "",
-      "deathDateLabel": "",
-      "bgColorFrom": "#1a2a3a",
-      "borderColor": "#b79864",
-      "hallTitle": "王思洛夫 · 人物档案",
-      "hallSubtitle": "素槽群史人物列传",
-      "coupletLeft": "",
-      "coupletRight": "",
-      "hasStamp": false,
-      "stampText": "",
-      "funeralCommittee": "",
-      "aliases": [
-        "wslf",
-        "王斯洛夫"
-      ],
-      "generationIds": [
-        "gen1"
-      ],
-      "publication": "published",
-      "editorialNotes": [],
-      "sourceRefs": [
-        {
-          "sourceId": "source-history",
-          "pages": [
-            14
-          ]
-        }
-      ],
-      "defaultArticleKey": "biography"
-    },
-    {
       "id": "person-muqing",
       "name": "沐卿让恋",
       "imagePath": "",
@@ -4250,7 +4178,7 @@
       "name": "玉华",
       "imagePath": "",
       "homeSection": "admin",
-      "homeRole": "shantou",
+      "homeRole": "manager",
       "homeOrder": 46,
       "status": "normal",
       "statusText": "",
@@ -4314,7 +4242,7 @@
       "name": "厚顺米",
       "imagePath": "",
       "homeSection": "admin",
-      "homeRole": "shantou",
+      "homeRole": "manager",
       "homeOrder": 47,
       "status": "normal",
       "statusText": "",
@@ -4499,194 +4427,11 @@
       "defaultArticleKey": "biography"
     },
     {
-      "id": "person-angel",
-      "name": "纯良小天使",
-      "imagePath": "",
-      "homeSection": "main",
-      "homeRole": "",
-      "homeOrder": 50,
-      "status": "normal",
-      "statusText": "",
-      "homeNote": "",
-      "articles": [
-        {
-          "key": "biography",
-          "title": "纯良小天使列传",
-          "meta": "群史编纂委员会 · 待补",
-          "body": "",
-          "publication": "published",
-          "completion": "pending",
-          "sourceRefs": [
-            {
-              "sourceId": "source-history",
-              "pages": [
-                17,
-                18
-              ]
-            }
-          ]
-        }
-      ],
-      "banners": [],
-      "sidebarNav": [
-        {
-          "tag": "列传",
-          "label": "纯良小天使列传",
-          "articleKey": "biography",
-          "style": ""
-        }
-      ],
-      "deathDate": "",
-      "deathDateLabel": "",
-      "bgColorFrom": "#1a2a3a",
-      "borderColor": "#b79864",
-      "hallTitle": "纯良小天使 · 人物档案",
-      "hallSubtitle": "素槽群史人物列传",
-      "coupletLeft": "",
-      "coupletRight": "",
-      "hasStamp": false,
-      "stampText": "",
-      "funeralCommittee": "",
-      "aliases": [],
-      "generationIds": [
-        "gen3"
-      ],
-      "publication": "published",
-      "editorialNotes": [],
-      "sourceRefs": [
-        {
-          "sourceId": "source-legacy",
-          "pages": []
-        }
-      ],
-      "defaultArticleKey": "biography"
-    },
-    {
-      "id": "person-emma",
-      "name": "改开艾玛",
-      "imagePath": "",
-      "homeSection": "main",
-      "homeRole": "",
-      "homeOrder": 51,
-      "status": "normal",
-      "statusText": "",
-      "homeNote": "",
-      "articles": [
-        {
-          "key": "biography",
-          "title": "改开艾玛列传",
-          "meta": "群史编纂委员会 · 待补",
-          "body": "",
-          "publication": "published",
-          "completion": "pending",
-          "sourceRefs": [
-            {
-              "sourceId": "source-history",
-              "pages": [
-                17,
-                18
-              ]
-            }
-          ]
-        }
-      ],
-      "banners": [],
-      "sidebarNav": [
-        {
-          "tag": "列传",
-          "label": "改开艾玛列传",
-          "articleKey": "biography",
-          "style": ""
-        }
-      ],
-      "deathDate": "",
-      "deathDateLabel": "",
-      "bgColorFrom": "#1a2a3a",
-      "borderColor": "#b79864",
-      "hallTitle": "改开艾玛 · 人物档案",
-      "hallSubtitle": "素槽群史人物列传",
-      "coupletLeft": "",
-      "coupletRight": "",
-      "hasStamp": false,
-      "stampText": "",
-      "funeralCommittee": "",
-      "aliases": [],
-      "generationIds": [
-        "gen2"
-      ],
-      "publication": "published",
-      "editorialNotes": [
-        "旧站存在艾玛图片，但与“改开艾玛”身份对应未核，暂用姓名占位。"
-      ],
-      "sourceRefs": [
-        {
-          "sourceId": "source-legacy",
-          "pages": []
-        }
-      ],
-      "defaultArticleKey": "biography"
-    },
-    {
-      "id": "person-ling",
-      "name": "铃",
-      "imagePath": "",
-      "homeSection": "main",
-      "homeRole": "",
-      "homeOrder": 52,
-      "status": "normal",
-      "statusText": "",
-      "homeNote": "",
-      "articles": [
-        {
-          "key": "biography",
-          "title": "铃列传",
-          "meta": "群史编纂委员会 · 待补",
-          "body": "",
-          "publication": "published",
-          "completion": "pending",
-          "sourceRefs": []
-        }
-      ],
-      "banners": [],
-      "sidebarNav": [
-        {
-          "tag": "列传",
-          "label": "铃列传",
-          "articleKey": "biography",
-          "style": ""
-        }
-      ],
-      "deathDate": "",
-      "deathDateLabel": "",
-      "bgColorFrom": "#1a2a3a",
-      "borderColor": "#b79864",
-      "hallTitle": "铃 · 人物档案",
-      "hallSubtitle": "素槽群史人物列传",
-      "coupletLeft": "",
-      "coupletRight": "",
-      "hasStamp": false,
-      "stampText": "",
-      "funeralCommittee": "",
-      "aliases": [],
-      "generationIds": [
-        "gen1"
-      ],
-      "publication": "published",
-      "editorialNotes": [],
-      "sourceRefs": [
-        {
-          "sourceId": "source-legacy",
-          "pages": []
-        }
-      ],
-      "defaultArticleKey": "biography"
-    },
-    {
       "id": "person--e69e97",
       "name": "纯良受诱林",
       "imagePath": "",
       "homeSection": "admin",
-      "homeRole": "shantou",
+      "homeRole": "manager",
       "homeOrder": 152,
       "status": "normal",
       "statusText": "",
@@ -4734,7 +4479,7 @@
       "name": "Darkpig",
       "imagePath": "",
       "homeSection": "admin",
-      "homeRole": "shantou",
+      "homeRole": "manager",
       "homeOrder": 153,
       "status": "normal",
       "statusText": "",
@@ -4782,7 +4527,7 @@
       "name": "冗左希顺罗",
       "imagePath": "",
       "homeSection": "admin",
-      "homeRole": "shantou",
+      "homeRole": "manager",
       "homeOrder": 154,
       "status": "normal",
       "statusText": "",
@@ -4830,7 +4575,7 @@
       "name": "祈愿如梦亦如幻",
       "imagePath": "",
       "homeSection": "admin",
-      "homeRole": "shantou",
+      "homeRole": "manager",
       "homeOrder": 155,
       "status": "normal",
       "statusText": "",
@@ -4878,7 +4623,7 @@
       "name": "流水不争先",
       "imagePath": "",
       "homeSection": "admin",
-      "homeRole": "shantou",
+      "homeRole": "manager",
       "homeOrder": 156,
       "status": "normal",
       "statusText": "",
@@ -6983,9 +6728,7 @@
         "char_1780706284326",
         "char_1780706326920",
         "char_1780995451511",
-        "person-xinxi",
-        "person-wslf",
-        "person-ling"
+        "person-xinxi"
       ],
       "time": {
         "label": "2025-10-03 — 2025-11-21",
@@ -7061,8 +6804,7 @@
         "person-yuhua",
         "person-houshunmi",
         "person-wangmie",
-        "person-teyi",
-        "person-emma"
+        "person-teyi"
       ],
       "time": {
         "label": "2025-11-21 — 2026-09-07",
@@ -7097,8 +6839,7 @@
         "char_1780693731912",
         "char_1790100913101",
         "char_1790100957096",
-        "person-yuhua",
-        "person-angel"
+        "person-yuhua"
       ],
       "time": {
         "label": "2026-09-07 — 今",
@@ -7775,8 +7516,7 @@
         "char_1780706145012",
         "char_1780706284326",
         "char_1780706326920",
-        "char_1780995451511",
-        "person-wslf"
+        "char_1780995451511"
       ],
       "groupIds": [
         "g1",
@@ -7864,8 +7604,7 @@
         "ongoing": false
       },
       "characterIds": [
-        "char_1780688586911",
-        "person-wslf"
+        "char_1780688586911"
       ],
       "groupIds": [],
       "treatiseIds": [
@@ -11851,65 +11590,6 @@
       ]
     },
     {
-      "id": "term-54",
-      "characterId": "person-emma",
-      "groupId": "main-system",
-      "role": "manager",
-      "time": {
-        "label": "第二代期间，具体群聊与起止待核",
-        "start": null,
-        "end": null,
-        "precision": "day",
-        "dates": [],
-        "ongoing": false
-      },
-      "notes": "PDF名单记载，任职范围暂参考旧站备注。",
-      "generationIds": [
-        "gen2"
-      ],
-      "publication": "published",
-      "sourceRefs": [
-        {
-          "sourceId": "source-history",
-          "pages": [
-            17,
-            18
-          ]
-        },
-        {
-          "sourceId": "source-legacy",
-          "pages": []
-        }
-      ]
-    },
-    {
-      "id": "term-55",
-      "characterId": "person-angel",
-      "groupId": "main-system",
-      "role": "manager",
-      "time": {
-        "label": "第三代成员，具体起止待补",
-        "start": null,
-        "end": null,
-        "precision": "day",
-        "dates": [],
-        "ongoing": false
-      },
-      "notes": "",
-      "generationIds": [
-        "gen3"
-      ],
-      "publication": "published",
-      "sourceRefs": [
-        {
-          "sourceId": "source-history",
-          "pages": [
-            18
-          ]
-        }
-      ]
-    },
-    {
       "id": "term-eggplant",
       "characterId": "char_1775094627771",
       "groupId": "main-system",
@@ -11935,6 +11615,132 @@
           ]
         }
       ]
+    },
+    {
+      "id": "term-shantou-person--e69e97",
+      "characterId": "person--e69e97",
+      "groupId": "g-shantou",
+      "role": "manager",
+      "time": {
+        "label": "山头管理，具体起止待补",
+        "start": null,
+        "end": null,
+        "precision": "day",
+        "dates": [],
+        "ongoing": false
+      },
+      "notes": "山头管理",
+      "generationIds": [],
+      "publication": "published",
+      "sourceRefs": []
+    },
+    {
+      "id": "term-shantou-person-houshunmi",
+      "characterId": "person-houshunmi",
+      "groupId": "g-shantou",
+      "role": "manager",
+      "time": {
+        "label": "山头管理，具体起止待补",
+        "start": null,
+        "end": null,
+        "precision": "day",
+        "dates": [],
+        "ongoing": false
+      },
+      "notes": "山头管理",
+      "generationIds": [],
+      "publication": "published",
+      "sourceRefs": []
+    },
+    {
+      "id": "term-shantou-person-darkpig-706967",
+      "characterId": "person-darkpig-706967",
+      "groupId": "g-shantou",
+      "role": "manager",
+      "time": {
+        "label": "山头管理，具体起止待补",
+        "start": null,
+        "end": null,
+        "precision": "day",
+        "dates": [],
+        "ongoing": false
+      },
+      "notes": "山头管理",
+      "generationIds": [],
+      "publication": "published",
+      "sourceRefs": []
+    },
+    {
+      "id": "term-shantou-person--e7bd97",
+      "characterId": "person--e7bd97",
+      "groupId": "g-shantou",
+      "role": "manager",
+      "time": {
+        "label": "山头管理，具体起止待补",
+        "start": null,
+        "end": null,
+        "precision": "day",
+        "dates": [],
+        "ongoing": false
+      },
+      "notes": "山头管理",
+      "generationIds": [],
+      "publication": "published",
+      "sourceRefs": []
+    },
+    {
+      "id": "term-shantou-person-yuhua",
+      "characterId": "person-yuhua",
+      "groupId": "g-shantou",
+      "role": "manager",
+      "time": {
+        "label": "山头管理，具体起止待补",
+        "start": null,
+        "end": null,
+        "precision": "day",
+        "dates": [],
+        "ongoing": false
+      },
+      "notes": "山头管理",
+      "generationIds": [],
+      "publication": "published",
+      "sourceRefs": []
+    },
+    {
+      "id": "term-shantou-person--e5b9bb",
+      "characterId": "person--e5b9bb",
+      "groupId": "g-shantou",
+      "role": "manager",
+      "time": {
+        "label": "山头管理，具体起止待补",
+        "start": null,
+        "end": null,
+        "precision": "day",
+        "dates": [],
+        "ongoing": false
+      },
+      "notes": "山头管理",
+      "generationIds": [],
+      "publication": "published",
+      "sourceRefs": []
+    },
+    {
+      "id": "term-shantou-person--e58588",
+      "characterId": "person--e58588",
+      "groupId": "g-shantou",
+      "role": "manager",
+      "time": {
+        "label": "山头管理，具体起止待补",
+        "start": null,
+        "end": null,
+        "precision": "day",
+        "dates": [],
+        "ongoing": false
+      },
+      "notes": "山头管理",
+      "generationIds": [],
+      "publication": "published",
+      "sourceRefs": []
     }
   ],
   "treatises": [
