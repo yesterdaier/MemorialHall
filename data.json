@@ -4109,71 +4109,6 @@
       "defaultArticleKey": "biography"
     },
     {
-      "id": "person-muqing",
-      "name": "沐卿让恋",
-      "imagePath": "",
-      "homeSection": "main",
-      "homeRole": "",
-      "homeOrder": 45,
-      "status": "normal",
-      "statusText": "",
-      "homeNote": "",
-      "articles": [
-        {
-          "key": "biography",
-          "title": "沐卿让恋列传",
-          "meta": "群史编纂委员会 · 待补",
-          "body": "",
-          "publication": "published",
-          "completion": "pending",
-          "sourceRefs": [
-            {
-              "sourceId": "source-history",
-              "pages": [
-                17,
-                18
-              ]
-            }
-          ]
-        }
-      ],
-      "banners": [],
-      "sidebarNav": [
-        {
-          "tag": "列传",
-          "label": "沐卿让恋列传",
-          "articleKey": "biography",
-          "style": ""
-        }
-      ],
-      "deathDate": "",
-      "deathDateLabel": "",
-      "bgColorFrom": "#1a2a3a",
-      "borderColor": "#b79864",
-      "hallTitle": "沐卿让恋 · 人物档案",
-      "hallSubtitle": "素槽群史人物列传",
-      "coupletLeft": "",
-      "coupletRight": "",
-      "hasStamp": false,
-      "stampText": "",
-      "funeralCommittee": "",
-      "aliases": [],
-      "generationIds": [
-        "gen2"
-      ],
-      "publication": "published",
-      "editorialNotes": [
-        "与旧站“沐鄉让恋”可能相关，尚未核定，暂单独保留。"
-      ],
-      "sourceRefs": [
-        {
-          "sourceId": "source-legacy",
-          "pages": []
-        }
-      ],
-      "defaultArticleKey": "biography"
-    },
-    {
       "id": "person-yuhua",
       "name": "玉华",
       "imagePath": "images/玉华.jpg",
@@ -4765,7 +4700,7 @@
     {
       "id": "person-shantou-42616e6b",
       "name": "Bank",
-      "imagePath": "",
+      "imagePath": "images/bank.jpg",
       "homeSection": "main",
       "homeRole": "",
       "homeOrder": 159,
@@ -4861,7 +4796,7 @@
     {
       "id": "person-shantou-9ce593bc",
       "name": "颜哼",
-      "imagePath": "",
+      "imagePath": "images/颜哼.jpg",
       "homeSection": "main",
       "homeRole": "",
       "homeOrder": 161,
@@ -4909,7 +4844,7 @@
     {
       "id": "person-shantou-9be7abb9",
       "name": "含青洛竹",
-      "imagePath": "",
+      "imagePath": "images/含青洛竹.jpg",
       "homeSection": "main",
       "homeRole": "",
       "homeOrder": 162,
@@ -4957,7 +4892,7 @@
     {
       "id": "person-shantou-88e5979d",
       "name": "哈哈哈嗝",
-      "imagePath": "",
+      "imagePath": "images/哈哈哈嗝.jpg",
       "homeSection": "main",
       "homeRole": "",
       "homeOrder": 163,
@@ -5005,7 +4940,7 @@
     {
       "id": "person-shantou-8be8af97",
       "name": "未之诗",
-      "imagePath": "",
+      "imagePath": "images/未之诗.jpg",
       "homeSection": "main",
       "homeRole": "",
       "homeOrder": 164,
@@ -5053,7 +4988,7 @@
     {
       "id": "person-shantou-b9e5ad90",
       "name": "玄虹子",
-      "imagePath": "",
+      "imagePath": "images/玄虹子.jpg",
       "homeSection": "main",
       "homeRole": "",
       "homeOrder": 165,
@@ -5149,7 +5084,7 @@
     {
       "id": "person-shantou-85e596b5",
       "name": "是勇者喵",
-      "imagePath": "",
+      "imagePath": "images/勇者.jpg",
       "homeSection": "main",
       "homeRole": "",
       "homeOrder": 167,
@@ -5341,7 +5276,7 @@
     {
       "id": "person-shantou-aee4bd8d",
       "name": "印欧人改我键位",
-      "imagePath": "",
+      "imagePath": "images/印欧人.jpg",
       "homeSection": "main",
       "homeRole": "",
       "homeOrder": 171,
@@ -6848,7 +6783,6 @@
         "char_1790100957096",
         "char_1790100980360",
         "char_1790101173997",
-        "person-muqing",
         "person-yuhua",
         "person-houshunmi",
         "person-wangmie",
@@ -11411,38 +11345,6 @@
       ]
     },
     {
-      "id": "term-47",
-      "characterId": "person-muqing",
-      "groupId": "main-system",
-      "role": "manager",
-      "time": {
-        "label": "第二代期间，具体群聊与起止待核",
-        "start": null,
-        "end": null,
-        "precision": "day",
-        "dates": [],
-        "ongoing": false
-      },
-      "notes": "PDF名单记载，任职范围暂参考旧站备注。",
-      "generationIds": [
-        "gen2"
-      ],
-      "publication": "published",
-      "sourceRefs": [
-        {
-          "sourceId": "source-history",
-          "pages": [
-            17,
-            18
-          ]
-        },
-        {
-          "sourceId": "source-legacy",
-          "pages": []
-        }
-      ]
-    },
-    {
       "id": "term-48",
       "characterId": "char_1790100980360",
       "groupId": "main-system",
@@ -12511,6 +12413,62 @@
       "id": "media-8db72e6a7067",
       "path": "images/萝选第六卷.jpg",
       "alt": "萝选第六卷",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-6e6b2e6a7067",
+      "path": "images/bank.jpg",
+      "alt": "Bank",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-979d2e6a7067",
+      "path": "images/哈哈哈嗝.jpg",
+      "alt": "哈哈哈嗝",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-abb92e6a7067",
+      "path": "images/含青洛竹.jpg",
+      "alt": "含青洛竹",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-af972e6a7067",
+      "path": "images/未之诗.jpg",
+      "alt": "未之诗",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-ad902e6a7067",
+      "path": "images/玄虹子.jpg",
+      "alt": "玄虹子",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-93bc2e6a7067",
+      "path": "images/颜哼.jpg",
+      "alt": "颜哼",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-80852e6a7067",
+      "path": "images/勇者.jpg",
+      "alt": "是勇者喵",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-696d616765732fe58db0e6aca7e4baba2e6a7067",
+      "path": "images/印欧人.jpg",
+      "alt": "印欧人改我键位",
       "caption": "",
       "publication": "published"
     }
