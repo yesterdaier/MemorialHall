@@ -31,3 +31,5 @@ body.memorial{background:#090909;color:#aaa}body.memorial .site-header{backgroun
 .volume-one p.manuscript-paragraph,.volume-one .manuscript-paragraph:not(.manuscript-cover) [style*="font-family"],
 .reader .manuscript-paragraph[style*="方正锐正黑"],.reader .manuscript-heading[style*="方正锐正黑"],
 .reader .manuscript-paragraph [style*="方正锐正黑"],.reader .manuscript-heading [style*="方正锐正黑"]{font-family:var(--manuscript-sans)!important}
+
+.stage-time .stage-range{white-space:nowrap}

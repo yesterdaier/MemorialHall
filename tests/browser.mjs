@@ -56,7 +56,8 @@ try{
  await visit('#/tables/night');
  assert.deepEqual(await page.locator('#record-s-night2 .stage-owners,#record-s-huaming .stage-owners').allTextContents(),['清角吹寒','清角吹寒']);
  await visit('#/tables/main');
- assert.equal(await page.locator('#record-s19 .stage-owners').innerText(),'心上秋 → 珺宁');
+ assert.deepEqual(await page.locator('tbody tr').filter({hasText:/素槽(?:18|19|2[0-5])群/}).locator('.stage-owners').allTextContents(),['心上秋','心上秋','心上秋','心上秋 → 珺宁','心上秋 → 珺宁','珺宁','珺宁','珺宁']);
+ assert.equal(await page.locator('#record-s21 .stage-time').innerText(),'2026-05-12 — 2026-05-22\n2026-07-23 — 2026-08-05');
  await visit('#/tables/admins');assert.deepEqual(await page.locator('thead th').allTextContents(),['人物','所属群聊／体系','职务','任期','备注与史料']);
  await visit('#/tables/main?group=g1');assert.equal(await page.locator('tbody tr').count(),2);await visit('#/tables/admins?record=term-1');assert.equal(await page.locator('tbody tr').count(),1);
  await visit('#/gazetteers');for(const t of data.treatises)await visit('#/gazetteers/'+t.id);

@@ -5713,6 +5713,12 @@
       "title": "矢禾女转发的素槽10至19群聊天记录",
       "author": "矢禾女",
       "publisher": ""
+    },
+    {
+      "id": "source-main-18-25",
+      "title": "素槽18至25群沿革补记",
+      "author": "",
+      "publisher": ""
     }
   ],
   "migration": {
@@ -9073,6 +9079,10 @@
         {
           "sourceId": "source-shihe-main-groups",
           "pages": []
+        },
+        {
+          "sourceId": "source-main-18-25",
+          "pages": []
         }
       ]
     },
@@ -9086,6 +9096,94 @@
       "sourceRefs": [
         {
           "sourceId": "source-shihe-main-groups",
+          "pages": []
+        },
+        {
+          "sourceId": "source-main-18-25",
+          "pages": []
+        }
+      ]
+    },
+    {
+      "id": "g20",
+      "name": "素槽20群",
+      "aliases": [],
+      "isSystem": false,
+      "publication": "published",
+      "notes": "",
+      "sourceRefs": [
+        {
+          "sourceId": "source-main-18-25",
+          "pages": []
+        }
+      ]
+    },
+    {
+      "id": "g21",
+      "name": "素槽21群",
+      "aliases": [],
+      "isSystem": false,
+      "publication": "published",
+      "notes": "",
+      "sourceRefs": [
+        {
+          "sourceId": "source-main-18-25",
+          "pages": []
+        }
+      ]
+    },
+    {
+      "id": "g22",
+      "name": "素槽22群",
+      "aliases": [],
+      "isSystem": false,
+      "publication": "published",
+      "notes": "",
+      "sourceRefs": [
+        {
+          "sourceId": "source-main-18-25",
+          "pages": []
+        }
+      ]
+    },
+    {
+      "id": "g23",
+      "name": "素槽23群",
+      "aliases": [],
+      "isSystem": false,
+      "publication": "published",
+      "notes": "",
+      "sourceRefs": [
+        {
+          "sourceId": "source-main-18-25",
+          "pages": []
+        }
+      ]
+    },
+    {
+      "id": "g24",
+      "name": "素槽24群",
+      "aliases": [],
+      "isSystem": false,
+      "publication": "published",
+      "notes": "",
+      "sourceRefs": [
+        {
+          "sourceId": "source-main-18-25",
+          "pages": []
+        }
+      ]
+    },
+    {
+      "id": "g25",
+      "name": "素槽25群",
+      "aliases": [],
+      "isSystem": false,
+      "publication": "published",
+      "notes": "",
+      "sourceRefs": [
+        {
+          "sourceId": "source-main-18-25",
           "pages": []
         }
       ]
@@ -9753,25 +9851,19 @@
       "sequence": 18,
       "order": 17,
       "time": {
-        "label": "2026-03-19 — 2026-04-23",
+        "label": "2026-03-19 — 2026-04-09",
         "start": "2026-03-19",
-        "end": "2026-04-23",
+        "end": "2026-04-09",
         "precision": "day",
         "dates": [],
         "ongoing": false
       },
-      "notes": "记录另列18群，4月23日转入19群。",
+      "notes": "4月9日转入19群。",
       "publication": "published",
       "sourceRefs": [
         {
-          "sourceId": "source-shihe-main-groups",
+          "sourceId": "source-main-18-25",
           "pages": []
-        },
-        {
-          "sourceId": "source-history",
-          "pages": [
-            16
-          ]
         }
       ],
       "eventIds": [],
@@ -9785,31 +9877,186 @@
       "sequence": 19,
       "order": 18,
       "time": {
-        "label": "2026-04-23 — 至今",
-        "start": "2026-04-23",
-        "end": null,
+        "label": "2026-04-09 — 2026-04-23",
+        "start": "2026-04-09",
+        "end": "2026-04-23",
         "precision": "day",
         "dates": [],
-        "ongoing": true
+        "ongoing": false
       },
-      "notes": "5月30日，珺宁接任群主，继续沿用19群。",
+      "notes": "4月23日转入20群。",
       "publication": "published",
       "sourceRefs": [
         {
-          "sourceId": "source-shihe-main-groups",
+          "sourceId": "source-main-18-25",
           "pages": []
-        },
+        }
+      ],
+      "eventIds": [],
+      "ownerId": "char_1780693546374"
+    },
+    {
+      "id": "s20",
+      "groupId": "g20",
+      "category": "main",
+      "title": "素槽20群",
+      "sequence": 20,
+      "order": 19,
+      "time": {
+        "label": "2026-04-23 — 2026-05-12",
+        "start": "2026-04-23",
+        "end": "2026-05-12",
+        "precision": "day",
+        "dates": [],
+        "ongoing": false
+      },
+      "notes": "5月12日转入21群。",
+      "publication": "published",
+      "sourceRefs": [
         {
-          "sourceId": "source-history",
-          "pages": [
-            16,
-            18
-          ]
+          "sourceId": "source-main-18-25",
+          "pages": []
+        }
+      ],
+      "eventIds": [],
+      "ownerId": "char_1780693546374"
+    },
+    {
+      "id": "s21",
+      "groupId": "g21",
+      "category": "main",
+      "title": "素槽21群",
+      "sequence": 21,
+      "order": 20,
+      "time": {
+        "label": "2026-05-12 — 2026-05-22；2026-07-23 — 2026-08-05",
+        "start": "2026-05-12",
+        "end": "2026-08-05",
+        "precision": "day",
+        "dates": [
+          "2026-05-12",
+          "2026-05-22",
+          "2026-07-23",
+          "2026-08-05"
+        ],
+        "ongoing": false
+      },
+      "notes": "首次启用时由心上秋任群主。5月22日转入22群，7月23日重新启用21群时，群主已是珺宁。8月5日转入23群。",
+      "publication": "published",
+      "sourceRefs": [
+        {
+          "sourceId": "source-main-18-25",
+          "pages": []
         }
       ],
       "eventIds": [],
       "ownerId": "char_1780693546374",
       "successorId": "char_1780693731912"
+    },
+    {
+      "id": "s22",
+      "groupId": "g22",
+      "category": "main",
+      "title": "素槽22群",
+      "sequence": 22,
+      "order": 21,
+      "time": {
+        "label": "2026-05-22 — 2026-07-23",
+        "start": "2026-05-22",
+        "end": "2026-07-23",
+        "precision": "day",
+        "dates": [],
+        "ongoing": false
+      },
+      "notes": "5月30日，心上秋将群主交给珺宁。7月23日转回21群。",
+      "publication": "published",
+      "sourceRefs": [
+        {
+          "sourceId": "source-main-18-25",
+          "pages": []
+        }
+      ],
+      "eventIds": [],
+      "ownerId": "char_1780693546374",
+      "successorId": "char_1780693731912"
+    },
+    {
+      "id": "s23",
+      "groupId": "g23",
+      "category": "main",
+      "title": "素槽23群",
+      "sequence": 23,
+      "order": 22,
+      "time": {
+        "label": "2026-08-05 — 2026-08-11",
+        "start": "2026-08-05",
+        "end": "2026-08-11",
+        "precision": "day",
+        "dates": [],
+        "ongoing": false
+      },
+      "notes": "8月11日转入24群。",
+      "publication": "published",
+      "sourceRefs": [
+        {
+          "sourceId": "source-main-18-25",
+          "pages": []
+        }
+      ],
+      "eventIds": [],
+      "ownerId": "char_1780693731912"
+    },
+    {
+      "id": "s24",
+      "groupId": "g24",
+      "category": "main",
+      "title": "素槽24群",
+      "sequence": 24,
+      "order": 23,
+      "time": {
+        "label": "2026-08-11 — 2026-08-15",
+        "start": "2026-08-11",
+        "end": "2026-08-15",
+        "precision": "day",
+        "dates": [],
+        "ongoing": false
+      },
+      "notes": "8月15日转入25群。",
+      "publication": "published",
+      "sourceRefs": [
+        {
+          "sourceId": "source-main-18-25",
+          "pages": []
+        }
+      ],
+      "eventIds": [],
+      "ownerId": "char_1780693731912"
+    },
+    {
+      "id": "s25",
+      "groupId": "g25",
+      "category": "main",
+      "title": "素槽25群",
+      "sequence": 25,
+      "order": 24,
+      "time": {
+        "label": "2026-08-15 — 2026-08-28",
+        "start": "2026-08-15",
+        "end": "2026-08-28",
+        "precision": "day",
+        "dates": [],
+        "ongoing": false
+      },
+      "notes": "8月28日结束使用。",
+      "publication": "published",
+      "sourceRefs": [
+        {
+          "sourceId": "source-main-18-25",
+          "pages": []
+        }
+      ],
+      "eventIds": [],
+      "ownerId": "char_1780693731912"
     },
     {
       "id": "s-night1",
