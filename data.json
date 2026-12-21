@@ -2788,7 +2788,7 @@
       "name": "陕西大锤哥",
       "status": "purged",
       "statusText": "素草流毒",
-      "imagePath": "",
+      "imagePath": "images/陕西大锤哥.jpg",
       "deathDate": "2026-06-09",
       "deathDateLabel": "离开我们",
       "bgColorFrom": "#1a2a3a",
@@ -2887,7 +2887,7 @@
       "name": "羲和",
       "status": "purged",
       "statusText": "能图大王",
-      "imagePath": "",
+      "imagePath": "images/羲和.jpg",
       "deathDate": "2026-06-09",
       "deathDateLabel": "离开我们",
       "bgColorFrom": "#1a2a3a",
@@ -4044,7 +4044,7 @@
     {
       "id": "person-xinxi",
       "name": "新溪",
-      "imagePath": "",
+      "imagePath": "images/新溪.jpg",
       "homeSection": "main",
       "homeRole": "",
       "homeOrder": 43,
@@ -4176,7 +4176,7 @@
     {
       "id": "person-yuhua",
       "name": "玉华",
-      "imagePath": "",
+      "imagePath": "images/玉华.jpg",
       "homeSection": "admin",
       "homeRole": "manager",
       "homeOrder": 46,
@@ -4240,7 +4240,7 @@
     {
       "id": "person-houshunmi",
       "name": "厚顺米",
-      "imagePath": "",
+      "imagePath": "images/厚顺米.jpg",
       "homeSection": "admin",
       "homeRole": "manager",
       "homeOrder": 47,
@@ -4303,7 +4303,7 @@
     {
       "id": "person-wangmie",
       "name": "汪咩",
-      "imagePath": "",
+      "imagePath": "images/汪咩.jpg",
       "homeSection": "toxic",
       "homeRole": "",
       "homeOrder": 48,
@@ -4366,7 +4366,7 @@
     {
       "id": "person-teyi",
       "name": "特异人士",
-      "imagePath": "",
+      "imagePath": "images/特异人士.jpg",
       "homeSection": "toxic",
       "homeRole": "",
       "homeOrder": 49,
@@ -4429,7 +4429,7 @@
     {
       "id": "person--e69e97",
       "name": "纯良受诱林",
-      "imagePath": "",
+      "imagePath": "images/纯良受诱林.jpg",
       "homeSection": "admin",
       "homeRole": "manager",
       "homeOrder": 152,
@@ -4477,7 +4477,7 @@
     {
       "id": "person-darkpig-706967",
       "name": "Darkpig",
-      "imagePath": "",
+      "imagePath": "images/darkpig.jpg",
       "homeSection": "admin",
       "homeRole": "manager",
       "homeOrder": 153,
@@ -4525,7 +4525,7 @@
     {
       "id": "person--e7bd97",
       "name": "冗左希顺罗",
-      "imagePath": "",
+      "imagePath": "images/希顺罗.png",
       "homeSection": "admin",
       "homeRole": "manager",
       "homeOrder": 154,
@@ -4573,7 +4573,7 @@
     {
       "id": "person--e5b9bb",
       "name": "祈愿如梦亦如幻",
-      "imagePath": "",
+      "imagePath": "images/祈愿.png",
       "homeSection": "admin",
       "homeRole": "manager",
       "homeOrder": 155,
@@ -4621,7 +4621,7 @@
     {
       "id": "person--e58588",
       "name": "流水不争先",
-      "imagePath": "",
+      "imagePath": "images/流水不争先.jpg",
       "homeSection": "admin",
       "homeRole": "manager",
       "homeOrder": 156,
@@ -4669,7 +4669,7 @@
     {
       "id": "person-shantou-8fe9a9ac",
       "name": "邪恶小马",
-      "imagePath": "",
+      "imagePath": "images/邪恶小马.jpg",
       "homeSection": "main",
       "homeRole": "",
       "homeOrder": 157,
@@ -4717,7 +4717,7 @@
     {
       "id": "person-shantou-6c61626f",
       "name": "Milabo",
-      "imagePath": "",
+      "imagePath": "images/milabo.jpg",
       "homeSection": "main",
       "homeRole": "",
       "homeOrder": 158,
@@ -4813,7 +4813,7 @@
     {
       "id": "person-shantou-b9e9b89f",
       "name": "根鸟",
-      "imagePath": "",
+      "imagePath": "images/根鸟.jpg",
       "homeSection": "main",
       "homeRole": "",
       "homeOrder": 160,
@@ -5101,7 +5101,7 @@
     {
       "id": "person-shantou-b8e69dbf",
       "name": "小纸板",
-      "imagePath": "",
+      "imagePath": "images/小纸板.jpg",
       "homeSection": "main",
       "homeRole": "",
       "homeOrder": 166,
@@ -5197,7 +5197,7 @@
     {
       "id": "person-shantou-736f796f",
       "name": "稚嫩的soyo",
-      "imagePath": "",
+      "imagePath": "images/稚嫩的soyo.jpg",
       "homeSection": "main",
       "homeRole": "",
       "homeOrder": 168,
@@ -5245,7 +5245,7 @@
     {
       "id": "person-shantou-a9e6989f",
       "name": "KMS天星",
-      "imagePath": "",
+      "imagePath": "images/kms天星.jpg",
       "homeSection": "main",
       "homeRole": "",
       "homeOrder": 169,
@@ -5293,7 +5293,7 @@
     {
       "id": "person-shantou-b4e9878c",
       "name": "五河琴里",
-      "imagePath": "",
+      "imagePath": "images/五河琴里.jpg",
       "homeSection": "main",
       "homeRole": "",
       "homeOrder": 170,
@@ -5389,7 +5389,7 @@
     {
       "id": "person-shantou-88e99ba8",
       "name": "六月雨",
-      "imagePath": "",
+      "imagePath": "images/六月雨.jpg",
       "homeSection": "main",
       "homeRole": "",
       "homeOrder": 172,
@@ -5437,7 +5437,7 @@
     {
       "id": "person-shantou-afe59fba",
       "name": "233斯基",
-      "imagePath": "",
+      "imagePath": "images/233斯基.jpg",
       "homeSection": "main",
       "homeRole": "",
       "homeOrder": 173,
@@ -5485,7 +5485,7 @@
     {
       "id": "person-shantou-90e4baba",
       "name": "影子人",
-      "imagePath": "",
+      "imagePath": "images/影子人.jpg",
       "homeSection": "main",
       "homeRole": "",
       "homeOrder": 174,
@@ -5533,7 +5533,7 @@
     {
       "id": "person-shantou-97e7bbb4",
       "name": "林维",
-      "imagePath": "",
+      "imagePath": "images/林维.jpg",
       "homeSection": "main",
       "homeRole": "",
       "homeOrder": 175,
@@ -5581,7 +5581,7 @@
     {
       "id": "person-shantou-73747a7a",
       "name": "Twistzz",
-      "imagePath": "",
+      "imagePath": "images/twistzz.jpg",
       "homeSection": "main",
       "homeRole": "",
       "homeOrder": 176,
@@ -5629,7 +5629,7 @@
     {
       "id": "person-shantou-b0e5a4a9",
       "name": "绘新天",
-      "imagePath": "",
+      "imagePath": "images/绘新天.jpg",
       "homeSection": "main",
       "homeRole": "",
       "homeOrder": 177,
@@ -5677,7 +5677,7 @@
     {
       "id": "person-shantou-bee78e9b",
       "name": "樱羽艾玛",
-      "imagePath": "",
+      "imagePath": "images/艾玛.jpg",
       "homeSection": "main",
       "homeRole": "",
       "homeOrder": 178,
@@ -5725,7 +5725,7 @@
     {
       "id": "person-shantou-bbe5a4b4",
       "name": "钻头",
-      "imagePath": "",
+      "imagePath": "images/钻头.jpg",
       "homeSection": "main",
       "homeRole": "",
       "homeOrder": 179,
@@ -5758,6 +5758,54 @@
       "borderColor": "#b79864",
       "hallTitle": "钻头 · 人物档案",
       "hallSubtitle": "山头人物列传",
+      "coupletLeft": "",
+      "coupletRight": "",
+      "hasStamp": false,
+      "stampText": "",
+      "funeralCommittee": "",
+      "aliases": [],
+      "generationIds": [],
+      "publication": "published",
+      "editorialNotes": [],
+      "sourceRefs": [],
+      "defaultArticleKey": "biography"
+    },
+    {
+      "id": "person-luoxuan-diliujuan",
+      "name": "萝选第六卷",
+      "imagePath": "images/萝选第六卷.jpg",
+      "homeSection": "main",
+      "homeRole": "",
+      "homeOrder": 180,
+      "status": "normal",
+      "statusText": "",
+      "homeNote": "",
+      "articles": [
+        {
+          "key": "biography",
+          "title": "萝选第六卷列传",
+          "meta": "群史编纂委员会 · 待补",
+          "body": "",
+          "publication": "published",
+          "completion": "pending",
+          "sourceRefs": []
+        }
+      ],
+      "banners": [],
+      "sidebarNav": [
+        {
+          "tag": "列传",
+          "label": "萝选第六卷列传",
+          "articleKey": "biography",
+          "style": ""
+        }
+      ],
+      "deathDate": "",
+      "deathDateLabel": "",
+      "bgColorFrom": "#1a2a3a",
+      "borderColor": "#b79864",
+      "hallTitle": "萝选第六卷 · 人物档案",
+      "hallSubtitle": "素槽群史人物列传",
       "coupletLeft": "",
       "coupletRight": "",
       "hasStamp": false,
@@ -12267,6 +12315,202 @@
       "id": "media-d0d560aed22c",
       "path": "images/麦列霍夫.png",
       "alt": "麦列霍夫",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-93a52e6a7067",
+      "path": "images/陕西大锤哥.jpg",
+      "alt": "陕西大锤哥",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-928c2e6a7067",
+      "path": "images/羲和.jpg",
+      "alt": "羲和",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-baaa2e6a7067",
+      "path": "images/新溪.jpg",
+      "alt": "新溪",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-8d8e2e6a7067",
+      "path": "images/玉华.jpg",
+      "alt": "玉华",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-b1b32e6a7067",
+      "path": "images/厚顺米.jpg",
+      "alt": "厚顺米",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-92a92e6a7067",
+      "path": "images/汪咩.jpg",
+      "alt": "汪咩",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-a3ab2e6a7067",
+      "path": "images/特异人士.jpg",
+      "alt": "特异人士",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-9e972e6a7067",
+      "path": "images/纯良受诱林.jpg",
+      "alt": "纯良受诱林",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-69672e6a7067",
+      "path": "images/darkpig.jpg",
+      "alt": "Darkpig",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-bd972e706e67",
+      "path": "images/希顺罗.png",
+      "alt": "冗左希顺罗",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-84bf2e706e67",
+      "path": "images/祈愿.png",
+      "alt": "祈愿如梦亦如幻",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-85882e6a7067",
+      "path": "images/流水不争先.jpg",
+      "alt": "流水不争先",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-a9ac2e6a7067",
+      "path": "images/邪恶小马.jpg",
+      "alt": "邪恶小马",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-626f2e6a7067",
+      "path": "images/milabo.jpg",
+      "alt": "Milabo",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-b89f2e6a7067",
+      "path": "images/根鸟.jpg",
+      "alt": "根鸟",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-9dbf2e6a7067",
+      "path": "images/小纸板.jpg",
+      "alt": "小纸板",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-796f2e6a7067",
+      "path": "images/稚嫩的soyo.jpg",
+      "alt": "稚嫩的soyo",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-989f2e6a7067",
+      "path": "images/kms天星.jpg",
+      "alt": "KMS天星",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-878c2e6a7067",
+      "path": "images/五河琴里.jpg",
+      "alt": "五河琴里",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-9ba82e6a7067",
+      "path": "images/六月雨.jpg",
+      "alt": "六月雨",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-9fba2e6a7067",
+      "path": "images/233斯基.jpg",
+      "alt": "233斯基",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-baba2e6a7067",
+      "path": "images/影子人.jpg",
+      "alt": "影子人",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-bbb42e6a7067",
+      "path": "images/林维.jpg",
+      "alt": "林维",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-7a7a2e6a7067",
+      "path": "images/twistzz.jpg",
+      "alt": "Twistzz",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-a4a92e6a7067",
+      "path": "images/绘新天.jpg",
+      "alt": "绘新天",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-8e9b2e6a7067",
+      "path": "images/艾玛.jpg",
+      "alt": "樱羽艾玛",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-a4b42e6a7067",
+      "path": "images/钻头.jpg",
+      "alt": "钻头",
+      "caption": "",
+      "publication": "published"
+    },
+    {
+      "id": "media-8db72e6a7067",
+      "path": "images/萝选第六卷.jpg",
+      "alt": "萝选第六卷",
       "caption": "",
       "publication": "published"
     }
