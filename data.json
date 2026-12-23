@@ -10509,7 +10509,8 @@
       },
       "notes": "",
       "eventIds": [],
-      "ownerId": "char_1780693211780"
+      "ownerId": "char_1780706553097",
+      "successorId": "char_1780693211780"
     }
   ],
   "tenures": [
