@@ -639,7 +639,7 @@
       "name": "晚安梦梦梦",
       "status": "honor",
       "statusText": "开天辟地·创建素槽",
-      "imagePath": "images/meng.png",
+      "imagePath": "images/meng-uniform.png",
       "deathDate": "2026-02-21",
       "deathDateLabel": "梦指导光荣隐退",
       "bgColorFrom": "#520021",
@@ -12672,7 +12672,7 @@
     },
     {
       "id": "media-e867b6984e9e",
-      "path": "images/meng.png",
+      "path": "images/meng-uniform.png",
       "alt": "晚安梦梦梦",
       "caption": "",
       "publication": "published"
