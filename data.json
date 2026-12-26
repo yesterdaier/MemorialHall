@@ -10629,15 +10629,36 @@
       "time": {
         "label": "",
         "start": "2026-07-22",
+        "end": "2026-12-26",
+        "precision": "day",
+        "dates": [],
+        "ongoing": false
+      },
+      "notes": "2026年12月26日转入湖心亭乌龙茶会。",
+      "eventIds": [],
+      "ownerId": "char_1780706553097",
+      "successorId": "char_1780693211780"
+    },
+    {
+      "id": "s-shantou-huxinting",
+      "title": "湖心亭乌龙茶会",
+      "order": 27,
+      "publication": "published",
+      "groupId": "g-shantou",
+      "category": "shantou",
+      "sequence": 8,
+      "time": {
+        "label": "",
+        "start": "2026-12-26",
         "end": null,
         "precision": "day",
         "dates": [],
         "ongoing": true
       },
-      "notes": "",
+      "notes": "接续键政后御茶会，由洗涤剂量子继续担任群主。",
+      "sourceRefs": [],
       "eventIds": [],
-      "ownerId": "char_1780706553097",
-      "successorId": "char_1780693211780"
+      "ownerId": "char_1780693211780"
     }
   ],
   "tenures": [
