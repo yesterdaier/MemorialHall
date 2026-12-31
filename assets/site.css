@@ -33,3 +33,7 @@ body.memorial{background:#090909;color:#aaa}body.memorial .site-header{backgroun
 .reader .manuscript-paragraph [style*="方正锐正黑"],.reader .manuscript-heading [style*="方正锐正黑"]{font-family:var(--manuscript-sans)!important}
 
 .stage-time .stage-range{white-space:nowrap}
+
+/* 外部社群志的小标题采用适合网页阅读的字号与段间距。 */
+.reader.gazetteer-reader .article-body h3.manuscript-paragraph{font-size:1.625rem!important;margin:1.4em 0 .65em;line-height:1.55}
+@media(max-width:760px){.reader.gazetteer-reader .article-body h3.manuscript-paragraph{font-size:1.5rem!important}}

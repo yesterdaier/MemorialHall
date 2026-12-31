@@ -66,6 +66,8 @@ try{
   assert.equal(await page.locator('.reader section[id^="chapter-"]').count(),count);
   assert.equal(await page.locator('#chapter-'+oldChapter).count(),1);
   assert.equal(await page.locator('.reader h1 .manuscript-heading').count(),1);
+  assert.equal(await page.locator('.reader .source-note').count(),0);
+  assert.ok(await page.locator('.article-body h3').evaluateAll(hs=>hs.every(el=>parseFloat(getComputedStyle(el).fontSize)>=26)));
   assert.equal(await page.locator('.article-body h3').first().evaluate(el=>getComputedStyle(el).textAlign),id==='pubar'?'justify':'center');
   assert.ok(await page.locator('.article-body p.manuscript-paragraph').first().evaluate(el=>parseFloat(getComputedStyle(el).fontSize)>=18));
   assert.equal(await page.locator('.reader .pending').count(),0);
@@ -73,6 +75,11 @@ try{
  await visit('#/search?q='+encodeURIComponent('梦指导'));assert.ok(await page.locator('.result').count()>0);await visit('#/about');
  const sanitized=await page.evaluate(async()=>{const {sanitize}=await import('/assets/core.js');return sanitize('<p onclick="alert(1)">ok<script>alert(1)</script><img src="images/im.jpg" onerror="alert(1)"><a href="javascript:alert(1)">x</a><div style="position:fixed;background-image:url(https://evil.example/x)">x</div></p>');});assert.ok(!/onclick|onerror|<script|javascript:|position:|background-image/.test(sanitized));checks++;
  await page.setViewportSize({width:390,height:844});for(const route of ['#/chronicle','#/chronicle/event/election','#/chronicle/event/vol2-maocao','#/people','#/person/im','#/tables/main','#/tables/night','#/tables/shantou','#/gazetteers/xicao','#/search?q=山头']){await visit(route);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),route+' overflows');}
+ for(const id of ['xicao','maocao','toucao','pubar']){
+  await visit('#/gazetteers/'+id);
+  assert.equal(await page.locator('.reader .source-note').count(),0);
+  assert.ok(await page.locator('.article-body h3').evaluateAll(hs=>hs.every(el=>parseFloat(getComputedStyle(el).fontSize)>=24)));
+ }
  await visit('#/chronicle/volume/vol1');
  assert.match(await page.locator('.manuscript-cover').evaluate(el=>getComputedStyle(el).fontFamily),/华文中宋/);
  assert.match(await page.locator('.manuscript-cover + h2').evaluate(el=>getComputedStyle(el).fontFamily),/方正锐正黑_GBK/);
