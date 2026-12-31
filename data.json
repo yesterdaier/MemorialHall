@@ -5719,6 +5719,12 @@
       "title": "素槽18至25群沿革补记",
       "author": "",
       "publisher": ""
+    },
+    {
+      "id": "source-formal-external",
+      "title": "正式版《外部社群志》",
+      "author": "洗涤剂量子",
+      "publisher": "素槽群史编纂委员会"
     }
   ],
   "migration": {
@@ -12465,10 +12471,15 @@
       "id": "xicao",
       "title": "希槽志",
       "body": "",
-      "summary": "",
+      "summary": "朴吧清兔后，部分群友转往希槽，鲈鱼建群，居风莲等人逐渐掌握管理权。lmk 的崛起与败露又带来一轮清算和山头收编，素槽也从这套群聊体系中走出，渐渐走上自己的道路。",
       "publication": "published",
       "completion": "complete",
-      "sourceRefs": [],
+      "sourceRefs": [
+        {
+          "sourceId": "source-formal-external",
+          "pages": []
+        }
+      ],
       "editorialNotes": [],
       "order": 0,
       "characterIds": [],
@@ -12476,71 +12487,147 @@
       "chapters": [
         {
           "id": "chapter-xicao",
-          "title": "椎名立希吐槽吧",
-          "body": "<p>椎名立希吐槽吧（简称“希槽”）是朴吧清兔运动的直接产物。被朴吧驱逐的建制派兔友一方面与朴吧进行切割，另一方面继承了其皮套论政和重视幽默感的特点，开创了使用mygo皮套隐晦的讨论政治的椎名立希吐槽吧。椎名立希吐槽吧主要围绕“椎名立希 ”这一皮套展开键盘政治讨论。到了 2025 年盛夏，椎名立希吐槽吧爆火，MyGO 皮套键政走出了朴吧、希槽吧的小圈子，逐渐成为了键政圈的显学，诸如“偷摸零吐槽吧”（简称“偷槽”、“灯槽”，围绕皮套“高松灯”）、“要乐奈吐槽”（简称”猫槽“，围绕皮套“要乐奈”）吧等模仿社群纷纷建立。长崎素世吐槽吧（素槽）同样也是那一时期的产物。但希槽始终是知名度和热度最高的社群，吧友最多达到了数万人。</p>\n<p>希槽吧的主要特点是组织严密、规则严格。希槽强调吧务团队对所有希槽系群聊和其人员的绝对领导，反对“山头主义”，对不受吧务管辖的“山头”，要么将群主转让给希槽吧务团队，归入希槽吧务领导，要么将不愿接受领导的成员开除希槽籍并移除出所有希槽系群聊。这种风格一方面保证了希槽秩序井然，纪律严明，一方面也产生了一些反对希槽吧务的“希槽流毒”。希槽的吧主从2025年开始就是居风莲（“莲指导”），吧务团队成员包括雨宫优子、卢比扬卡、又秋等。其中又秋在素槽群聊中也经常活跃，风评良好。</p>",
+          "title": "概述",
+          "body": "<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">椎名立希吐槽吧乃 MyGO 皮套键政亚文化之先驱与母体。其诞生直接源于“朴吧”的“清兔运动”：被朴吧驱逐的建制派“兔友”一方面与朴吧反建制派切割，另一方面继承了其皮套论政、热衷反串及重视幽默感的传统，于 2025 年春开创了围绕 “椎名立希”隐晦论政的希槽。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">2025 年盛夏，希槽与“烈焰升腾吧”一道爆火，使少女乐队皮套键政走出小圈子，蔚为键政圈显学。此后，“要乐奈吐槽吧”（简称“猫槽”）、“偷摸零吐槽吧”（简称“偷槽”，亦称“灯槽”）、“长崎素世吐槽吧”（简称“素槽”）及“汐槽”等衍生社群纷纷建立，然希槽始终稳居知名度与热度最高的宗主地位。其吧友最多达数万人，旗下单一分群规模往往便抵得上外群一整个主群，故在槽系版图中素有“第一世界”之称。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">希槽最鲜明的特点是组织严密、规则严格。吧务团队强调对所有希槽系群聊及人员的绝对领导，坚决反对“山头主义”：对不受管辖的衍生“山头”，要么令其将群主转让予吧务团队收归建制，要么将拒不服从的成员开除“希槽籍”并移出所有希槽系群聊。这种集权风格既保证了希槽秩序井然、长期稳固，也催生出一批反对吧务组的反对派，深刻影响了周边诸槽的地缘生态。</p>\n<hr class=\"manuscript-rule\">",
           "summary": "",
           "publication": "published",
           "completion": "complete",
           "sourceRefs": [
             {
-              "sourceId": "source-history",
-              "pages": [
-                15
-              ]
+              "sourceId": "source-formal-external",
+              "pages": []
             }
           ],
           "editorialNotes": [],
           "order": 0,
-          "sourceHeading": "【补充信息：椎名立希吐槽吧】：“皮套键政贴吧的先驱者”"
+          "sourceHeading": "概 述",
+          "sourceHeadingHtml": "<span class=\"manuscript-heading\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>概 述</strong></span>"
         },
         {
-          "id": "chapter-threeletters",
-          "title": "希槽历史：三字母事件",
-          "body": "<p>希槽历史上影响最深远的事件是2025年夏发生的“肃清三字母流毒”事件。“三字母”，也就是 lmk，是一个希槽前群友，在被肃清后名字成为希槽禁忌，故用“三字母”指代。lmk 曾经是希槽举足轻重的高层人物，历任吧务、管理，希槽许多体制，比如分群制度、资历隔离制度，都是由lmk所制定，并延续至今。他在希槽中以一个浙大竺可桢学院就读的18岁天才美少女示人，并且发过大量美少女“自拍”照片，在当时的希槽人气极高，吸引了许多群友和他搭讪撩骚。然而在2025年夏他的身份败露，被查出所有身份都是伪造和网图，还通过网恋骗取了许多群友相当的财物。有人通过“开盒”手段查出，lmk 实际的性别是男性。鉴于lmk行为影响极其恶劣，吧务通过决议肃清lmk流毒。由于lmk在希槽极其活跃且影响力巨大，这次“肃清流毒”将许多群友都牵连了进去，并且直接引发了希槽吧务“清除山头”行动，派遣吧务将lmk建立的山头收归吧务组管理。一些“山头”因为与吧务组产生矛盾被开除希槽，成员也被列为“lmk遗毒”驱逐。因为影响恶劣，lmk成为了希槽的禁忌，名字不被允许提起，只能以“三字母”代称。</p>",
+          "id": "chapter-xicao-founding",
+          "title": "草创时代（2025.3—2025.5）",
+          "body": "<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:21pt\"><strong>【鲈鱼建群】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">圈内素有“希槽万物起朴”之说。2025 年 3 月 13 日，出身朴吧的职业反串者鲈鱼创建了首个希槽 QQ 群并在贴吧公开宣群。彼时后来长期主政的吧主居风莲（亦作鞠凤莲，称“莲指导”）尚未上位，群内充斥着朴系黑话、职黑梗与大串子风气，老资历常将这段无序草创期追述为希槽的“石器时代”。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">鲈鱼虽为开山群主，却缺乏个人魅力，整日沉迷反串整活，至中期强人 lmk（倒台后其名成希槽禁忌，唯以“三字母”或“螺”代称）崛起时便已被边缘化。随后的权力洗牌中，吧务核心顺势给鲈鱼扣上依附旁系的“走lmk派”帽子将其排挤出局，使其沦为希槽首批“流毒”。被逐后的鲈鱼愤而另开“鲈群”，痛骂希槽官方为“太监”；不料其早年曾在 QQ 空间透露学历并发布大头照，旋即遭极端群友翻出真实姓名涌入鲈群刷屏“开盒”，导致鲈鱼破防散群，一度转战抖音。此后，“鲈群”与到处搬运其记录发癫的矮松灯所建之“矮群”，一度并称为希槽官方管不到的“金三角”。</p>\n<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:21pt\"><strong>【白茶事件】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">终结希槽“石器时代”的转折点，是 2025 年春爆发的“白茶事件”。该事件源于群内极端网暴失控酿成的严重危机，令初生的希槽面临覆灭之虞。危机之中，以居风莲、卢比扬卡（亦名澪，外围或称“羊区”）与“应”（常以头像“大户爱”代称）为核心的吧务集团迅速收拢权柄，铁腕清理肇事者并整肃群纪，正式确立起希槽高度集权的寡头统治结构。</p>\n<hr class=\"manuscript-rule\">",
           "summary": "",
           "publication": "published",
           "completion": "complete",
           "sourceRefs": [
             {
-              "sourceId": "source-history",
-              "pages": [
-                15
-              ]
+              "sourceId": "source-formal-external",
+              "pages": []
             }
           ],
           "editorialNotes": [],
           "order": 1,
-          "sourceHeading": "【希槽历史：三字母事件】"
+          "sourceHeading": "草创时代（2025.3—2025.5）",
+          "sourceHeadingHtml": "<span class=\"manuscript-heading\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>草创时代（2025.3—2025.5）</strong></span>"
         },
         {
-          "id": "chapter-relations",
-          "title": "希槽和素槽的关系",
-          "body": "<p>素槽吧的三元老梦指导、小月亮和im全部出自希槽吧，早期的高层也几乎全是梦指导从希槽带来的，在素槽早期，两吧以梦指导为纽带形成了十分密切的关系。不过在另一方面，希槽出身的高层始终有将素槽看作从属于希槽的“第三世界”的倾向，当然，这在早期确实是事实。不过随着本土派素槽群友逐渐掌握话语权，素槽的希槽烙印逐渐消退，到了第二代领导集体时期，希槽成员基本退出了素槽高层。尽管在组织上淡化了从属关系，但是由于历史渊源和意识形态上的契合，两吧的交往联系依旧紧密，许多高层都互相熟悉并在对方群聊中。</p>",
+          "id": "chapter-xicao-leadership",
+          "title": "管理层领导体制",
+          "body": "<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:21pt\"><strong>【决策核心】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">自 2025 年起，希槽形成了延续近两年的双层权力架构。希槽运行的是“幕后核心决策、前台总管执政”体制。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">居于最高决策层者，为居风莲、卢比扬卡与“应”三人核心：居风莲自 2025 年起稳坐吧主之位掌握最高法统，后期极少在群内发言，近乎垂拱而治，但始终坚定维护核心团队权威，亦是官方收编外群时要求挂名的最高象征；卢比扬卡掌管人事整肃与“学生会”群，作风强硬，以果断踢除异己著称；“应”则为现存资历最深的幕后元老，统筹重大清算与全局布局。早期核心五人组中尚有元老蠢面目，系清算 lmk 檄文的实际执笔人，退隐后仍具崇高声望。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">居于三人核心之下主持前台日常群务者，方是统管吧群、吧代会与小资历群的雨宫优子。其尝自比“奥古斯都”，留下“我来时希槽吧群是一个死群，留下的则是一个狂热炒作之群”等语。与此同时，卢比扬卡创建的内部山头“学生会”群承担着“黄埔军校”式的储才功能，陆续培养出又秋、也四能、匿名等新生代吧务与管理。</p>\n<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:21pt\"><strong>【资历隔离】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">在制度上，希槽实行严密的多层群聊隔离制与熟人担保会员制。从吧务核心群、吧主群、夜群、老资历群，到面向新人的“学生会”与小资历群，层层筑有信息屏障，严禁外传记录与私拉小群。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">在生态上，希槽政治底色锚定稳健建制派，严禁冲塔，亦少硬核左右路线辩论。得益于彻底的层级隔离，上层风波极少波及底层，小资历群群友所见皆为和睦日常，对高层流毒恩怨毫无察觉。</p>\n<hr class=\"manuscript-rule\">",
           "summary": "",
           "publication": "published",
           "completion": "complete",
           "sourceRefs": [
             {
-              "sourceId": "source-history",
-              "pages": [
-                16
-              ]
+              "sourceId": "source-formal-external",
+              "pages": []
             }
           ],
           "editorialNotes": [],
           "order": 2,
-          "sourceHeading": "【希槽和素槽的关系】"
+          "sourceHeading": "管理层领导体制",
+          "sourceHeadingHtml": "<span class=\"manuscript-heading\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>管理层领导体制</strong></span>"
+        },
+        {
+          "id": "chapter-threeletters",
+          "title": "三字母的兴亡（2025.5—2025.8）",
+          "body": "<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:21pt\"><strong>【大树群盛世】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">希槽历史上影响最深远的分水岭，是 2025 年夏爆发的“肃清三字母流毒”事件。lmk 早年混迹波兰球与邦烤圈，立场偏右，5 月前后崛起于希槽，历任吧务、管理；希槽沿用至今的分群制与资历隔离制，多由其制定。活跃期间，lmk 伪造了“浙大竺可桢学院 18 岁天才美少女”身份并频发美少女“自拍”，辅以激进小号“叛逆美竹兰”双线炒作，人气极盛，引来大批群友搭讪撩骚。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">凭此号召力，lmk 在官方群外建起庞大的旁系群系：5 月建“烟花大会群”，热度令新吧友难辨官民；继设招新群“管弦乐”、“图书馆”、十二人禁言备用群“农学院”及核心生活群“大树群”。大树群气氛松弛亲昵，lmk 甚至仿《水浒传》为百余群友册封梁山头衔并作漏味评级。该群被不少亲历者追忆为希槽“黄金时代”，素槽元老 im日后在小山头的封官玩法与生活化群风，亦多承袭于此。</p>\n<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:21pt\"><strong>【败露清算】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">然而 lmk 虚假人设隐患深重，不仅借网恋骗取多名群友财物，后期更因掩饰真身屡屡情绪失控、得罪骨干。2025 年 8 月，有人通过“开盒”查实 lmk 实为男性，所有才女身份与自拍皆系伪造网图。因影响极其恶劣，吧务当即决议清算，由蠢面目执笔、“应”发布《所谓“lmk”的面目》《有关“LMK”若干问题的批评与最终决议》及处理公告三份文件，将其定为头号流毒。lmk 旋即弃号隐匿；大树群由鲈鱼短暂接手后，在其醉酒时发表“黑暗时代降临了，我们应该各自逃命”后自行解散。自此“lmk”成希槽绝对禁词，唯以“三字母”代称。（同年 12 月中旬，lmk 曾换号伪装女性与素槽群友来日方长［俗称“图案”］网恋生波，事见《素槽纪事·第二卷》。）</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">清算之后，追查并未止息。“应”曾追剿其踪迹半年；待其彻底换号断线后，高层仍长期排查疑似其转生小号或传人，俗称搜寻“三字母六根”。直至 2026 年下半年，连二希槽的纯良小天使乃至素槽的水银灯，亦曾因说话神态被怀疑为“三字母六根”而受希槽关注。</p>\n<hr class=\"manuscript-rule\">",
+          "summary": "",
+          "publication": "published",
+          "completion": "complete",
+          "sourceRefs": [
+            {
+              "sourceId": "source-formal-external",
+              "pages": []
+            }
+          ],
+          "editorialNotes": [],
+          "order": 3,
+          "sourceHeading": "三字母的兴亡（2025.5—2025.8）",
+          "sourceHeadingHtml": "<span class=\"manuscript-heading\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>三字母的兴亡（2025.5—2025.8）</strong></span>"
+        },
+        {
+          "id": "chapter-xicao-later",
+          "title": "后期历史（2025.8—今）",
+          "body": "<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:0pt\"><strong>【收编山头】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">因 lmk 牵涉极广，八月“肃清流毒”迅速扩大化，直接引发了 2025 年秋冬至 2026 年初大规模的“清除山头”行动。曾被lmk提拔任农学院首任管理的勇者被猜忌为“lmk流毒”。吧主居风莲随即颁布严苛收编令：一切衍生希槽小群须将群主移交居风莲并接受派驻五名管理，否则定为非法，勒令成员“二选一”。这一政策直接引发了希槽分裂，“教坊司”与“图书馆”正式拒绝收编独立，许多希槽等早期骨干此后流亡外群。</p>\n<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:0pt\"><strong>【遗世独立】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">进入 2026 年，历经动荡的希槽转向内敛封闭：对外严防信息外流，至年底与外围诸槽渐趋脱钩；对内收紧担保会员制，贴吧引流放缓。而部分被逐流毒仍在外组建“奶茶群”等“民办希槽”，折射出其深厚的亚文化惯性。</p>\n<hr class=\"manuscript-rule\">",
+          "summary": "",
+          "publication": "published",
+          "completion": "complete",
+          "sourceRefs": [
+            {
+              "sourceId": "source-formal-external",
+              "pages": []
+            }
+          ],
+          "editorialNotes": [],
+          "order": 4,
+          "sourceHeading": "后期历史（2025.8—今）",
+          "sourceHeadingHtml": "<span class=\"manuscript-heading\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:0pt\"><strong>后期历史（2025.8—今）</strong></span>"
+        },
+        {
+          "id": "chapter-relations",
+          "title": "希槽与素槽关系总论",
+          "body": "<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">常言“一部素槽史，半部反希槽”，两吧关系实由血缘母体与制度反拨交织而成。</p>\n<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:21pt\"><strong>【组织渊源】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>组织渊源上，素槽脱胎于希槽旁系。</strong> 2025 年夏希槽围剿 lmk 之际，梦指导借 lmk 遗留的“农学院”引流，创立素槽。素槽建群三元老梦指导、微笑小月亮、im 及初代高层悉数出自希槽。早期两吧以梦指导为纽带往来密切，希槽高层亦普遍将素槽视作从属的“第三世界”。直到第二代领导集体接班，希槽成员淡出高层，组织从属方告终结；唯因渊源与建制立场相契，两吧高层仍多彼此熟稔、互在群中。</p>\n<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:21pt\"><strong>【文化塑造】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>制度与文化上，大树群间接塑造了了素槽。</strong> 素槽建群元老im始终称lmk为他的键政圈“三大恩人”之一，他将“大树群”跨越分歧的生活化亲昵引入他创建的小山头“素槽水电站扩大会议”和“新世纪百货商场”，孕育了素槽小山头的温情内核，并随着第二代领导集体上台反哺塑造了主群温和包容的氛围。</p>\n<p class=\"manuscript-paragraph manuscript-blank\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><br></p>",
+          "summary": "",
+          "publication": "published",
+          "completion": "complete",
+          "sourceRefs": [
+            {
+              "sourceId": "source-formal-external",
+              "pages": []
+            }
+          ],
+          "editorialNotes": [],
+          "order": 5,
+          "sourceHeading": "希槽与素槽关系总论",
+          "sourceHeadingHtml": "<span class=\"manuscript-heading\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:0pt\"><strong>希槽与素槽关系总论</strong></span>"
+        },
+        {
+          "id": "chapter-xicao-epilogue",
+          "title": "结语",
+          "body": "<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">纵观希槽历次风波，它以牺牲部分松弛感为代价，凭“反体制外卡里斯马”“严密资历隔离”与“稳握贴吧流量”三大支柱筑起稳固堡垒，在周边诸槽聚散无常间屹立不倒，成为槽系群史中绕不开的宗主坐标。</p>\n<p class=\"manuscript-paragraph manuscript-blank\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><br></p>",
+          "summary": "",
+          "publication": "published",
+          "completion": "complete",
+          "sourceRefs": [
+            {
+              "sourceId": "source-formal-external",
+              "pages": []
+            }
+          ],
+          "editorialNotes": [],
+          "order": 6,
+          "sourceHeading": "结语",
+          "sourceHeadingHtml": "<span class=\"manuscript-heading\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>结语</strong></span>"
         }
-      ]
+      ],
+      "sourceHeading": "椎名立希吐槽吧志",
+      "sourceHeadingHtml": "<span class=\"manuscript-heading\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:2em\"><strong>椎名立希吐槽吧志</strong></span>"
     },
     {
       "id": "maocao",
       "title": "猫槽志",
       "body": "",
-      "summary": "",
+      "summary": "猫槽聚起了建制派管理与不断涌入的左翼群友，十月冲突后，双方一度在大群、夜群之间维持平衡。十二月夜群被封、大群清理成员，旧猫槽最终分裂，矢禾女等人开始向外讲述事变经过。",
       "publication": "published",
-      "completion": "partial",
-      "sourceRefs": [],
+      "completion": "complete",
+      "sourceRefs": [
+        {
+          "sourceId": "source-formal-external",
+          "pages": []
+        }
+      ],
       "editorialNotes": [],
       "order": 1,
       "characterIds": [],
@@ -12548,33 +12635,93 @@
       "chapters": [
         {
           "id": "chapter-maocao",
-          "title": "要乐奈吐槽吧",
-          "body": "<p>要乐奈吐槽吧，又称</p>",
+          "title": "概述",
+          "body": "<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">要乐奈吐槽吧（简称“猫槽”，亦作“猫草”），是继椎名立希吐槽吧（简称“希槽”）之后第二个爆火的 MyGO 皮套键政贴吧。该吧围绕第一代“要乐奈”（即“猫”）这一核心皮套展开历史与政治讨论，在槽系意识形态坐标中居于希槽与极左“小王吧”之间，天然成为槽系版图中的左翼大本营。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">与素槽、希槽、偷摸零吐槽吧（简称“偷槽”）之间人员高度互通的格局不同，猫槽在组织渊源上堪称一座封闭的“独立王国”。猫槽原本并非键政贴吧，其吧主兼主群群主本身不谙键政，而掌握实权的管理团队亦非脱胎于希槽，而是与外部建制派社群“果粉笑话吧”（简称“果笑吧”）深度绑定。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">这种特殊的权力结构，使猫槽自草创起便潜伏着深刻的内在张力：以建制立场为底色的“兼职左”（亦称“兔左”）管理集团，与十月后大量涌入、热衷批判第二代历史人物及现实弊病的激进“网左”群体同处一室。双方围绕言论边界与群聊主导权暗流激荡，历经十月“反指导事件”的初次摩擦与大群、夜群分庭抗礼的短暂僵持，终在 2025 年 12 月 20 日演变为震动槽系的“猫槽清左事变”，开启了猫槽一分为二的漫长分裂史。</p>\n<hr class=\"manuscript-rule\">",
           "summary": "",
           "publication": "published",
-          "completion": "pending",
+          "completion": "complete",
           "sourceRefs": [
             {
-              "sourceId": "source-history",
-              "pages": [
-                16
-              ]
+              "sourceId": "source-formal-external",
+              "pages": []
             }
           ],
           "editorialNotes": [],
           "order": 0,
-          "sourceHeading": "【补充信息：要乐奈吐槽吧】“左派的忒修斯之船”"
+          "sourceHeading": "概 述",
+          "sourceHeadingHtml": "<span class=\"manuscript-heading\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>概 述</strong></span>"
+        },
+        {
+          "id": "chapter-maocao-founding",
+          "title": "草创时代（2025.8—2025.9）",
+          "body": "<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:21pt\"><strong>【红白歌会】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">猫槽的建群时间与偷槽相仿，同在 2025 年 8 月中旬。猫槽被键政群体接管之初，首批涌入的成员多来自希槽，群体底色以温和的建制左派为主。草创未久，闻风而来的朴吧成员便大举进犯，双方在贴吧展开了一场声势浩大的“红白歌会”论战。彼时朴吧高层王思洛夫亦屡屡亲身下场对线，结果不仅在辩论中败北、被猫槽群友整理出“黑材料集合”长期挂于群相册示众，事后试图动用“开盒”手段报复数名猫槽吧务时，更闹出了全部开错人的乌龙。</p>\n<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:21pt\"><strong>【循异建群】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">“红白歌会”战罢，猫槽正式由贴吧转战 QQ 群，然早期建群历程颇为周折。8 月中旬群友初聚时，曾同时建有纯良群与键政群；仅数日后，负责组织群聊的循异因忌惮朴吧间谍混入，将众人尽数转移至纯良群，旋即又将纯良群解散。此后循异另起备用群，为防举报与渗透实行长达数周的全员禁言，仅留数名管理员在群内讨论头像，未几再度就地解散。如是几经反复，至 9 月上旬，猫槽方才正式放开键政讨论，步入相对稳定的成长期。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">建群之初，群内希槽出身的建制左派占优，定下了猫槽早期的成员基调。随着群聊放开，讨论风气渐趋左转，部分希槽旧人陆续淡出；至十月以后，大批新晋左翼群友涌入，群内常态化讨论“二代”（改革开放时期）历史黑料与现实贪腐议题，“乳儿”表情包亦在公屏自由流传，为日后的路线冲突埋下了伏笔。</p>\n<hr class=\"manuscript-rule\">",
+          "summary": "",
+          "publication": "published",
+          "completion": "complete",
+          "sourceRefs": [
+            {
+              "sourceId": "source-formal-external",
+              "pages": []
+            }
+          ],
+          "editorialNotes": [],
+          "order": 1,
+          "sourceHeading": "草创时代（2025.8—2025.9）",
+          "sourceHeadingHtml": "<span class=\"manuscript-heading\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>草创时代（2025.8—2025.9）</strong></span>"
+        },
+        {
+          "id": "chapter-maocao-factions",
+          "title": "独立王国与两派暗流（2025.9—2025.11）",
+          "body": "<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:21pt\"><strong>【派系分立】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">稳定后的猫槽主群定名为“要乐奈吐槽吧歌迷联合早饭第三司令部”（简称“三司”），另设有夜间群“科学发展的猫槽吧群（夜间）”（简称“猫槽夜群”）。在权力架构上，吧主兼大群群主 die 起初只是一位不熟悉键政圈黑话的“萌萌人”，虽握有最高权限，却长期高居事外、不问群政；另有包括后来的群主绿豆（全称“哈基米莫南北绿豆，曼波曼波哦嘛几里曼波”）在内的两名高中生管理员处于被架空状态，并无实权。而在群主之下，猫槽的实际管理层早已分裂为截然对立的两派：</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">一派是以建群元老 bin 哥为代表的左翼力量。bin 哥现实中系一位基层扶贫干部，入群之初尚自称建制派，随着群内风气左转，其左翼立场不再掩饰，常在群内批评二代历史人物，并在建制派群友嘲讽“网左”时出面阻止，为此多次与其他管理员爆发争执。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">另一派则是排斥 bin 哥、与外部果笑吧关系密切的建制派管理小团体，核心成员包括钢铁公司美咲（早年称“邦多利高祖”，后改称“钢铁公司型市谷有咲”）、白菜人、和小猫晒太阳、南通高通紧固件公司、老娘舅大石头、penicillin、“.....”以及后来出任果笑吧吧主的伊蕾娜等人（此外群内尚有加拿大、澳洲两名海外留学生活跃发声支持建制派，后其中加拿大留学生更被增补入吧务组）。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">两派矛盾的根源在于政治底线的错位。猫槽早期的非正式共识原本较为宽松，底线仅在于“不反一代和五代”，其余历史人物皆可锐评；然在果笑系建制派管理眼中，左翼群友对二代的攻讦无异于“攻击不同发展阶段、给反贼递刀子”。十月间，甚至发生了管理员白菜人将群内一名攻击二代言辞过激的群友直接“开盒”的恶性事件；10 月 26 日深夜，白菜人、老娘舅大石头等人更在私群中商议指派他人撰写讨伐网左的“讨贼书”，双方嫌隙日深。</p>\n<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:21pt\"><strong>【第一次清左】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">10 月 13 日，两派冲突首次公开引爆。管理员钢铁公司美咲执意将活跃于“户山香澄吐槽吧”的朴吧吧务兼乐子人“反指导”（自称愿抛弃“反猫贼”身份入群）拉入猫槽，遭到 bin 哥以及素槽兼猫槽成员矢禾女、厚顺米等人的坚决抵制（其间白菜人表面在夜群附和矢禾女，实则站在建制派一侧）。管理层内部为此大吵一架，“反指导”虽最终未能入群，建制派管理却顺势借题发挥，以“既按群规拒斥反指导，便须一视同仁清理群内违规者”为由，强行将一批与 bin 哥交好的左派群友踢出大群，制造了猫槽史上“第一次小规模清左”。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">不过，十月的初次清洗很快因一场意外而中断。约一个月后（11 月中旬前夕），猫槽主群突遭封禁；群友转移至备用群时，因先前被踢出的左派群友早已潜伏在备用群内，管理层未将其再度清除，大批左派遂借机重返大群。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">这便造就了十一月间猫槽诡异的“南北对峙”僵局：一方面，在大群“三司”内部，只要握有最高权限的群主 die 保持中立不下场，同为管理员的果笑系建制派便奈何不得元老 bin 哥，双方只能维持表面和平；另一方面，猫槽夜群掌握在诸多左派管理员手中，成为左翼大本营，矢禾女、bin 哥、伯利克里、福 gaka、“至高”（即“至暗时刻，破晓时分”）等人更在私下组建了一个十八人的跨群左派小团体，专门用以声讨和批斗建制派管理（该小群后意外炸群）。</p>\n<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:21pt\"><strong>【素槽来访】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">正是在这段山雨欲来的对峙期，内部趋于安定的素槽第二代成员于 11 月中旬大举走访猫槽。除早已扎根猫槽的矢禾女、厚顺米外，洗涤剂量子、清角吹寒、SA（即 Setite Antediluvian）、sangfei、米兰笛小铁匠等素槽骨干相继入群交流。素槽众人的进驻在无形中改善了猫槽群内对第四代（长崎素世）的历史评价。</p>\n<hr class=\"manuscript-rule\">",
+          "summary": "",
+          "publication": "published",
+          "completion": "complete",
+          "sourceRefs": [
+            {
+              "sourceId": "source-formal-external",
+              "pages": []
+            }
+          ],
+          "editorialNotes": [],
+          "order": 2,
+          "sourceHeading": "独立王国与两派暗流（2025.9—2025.11）",
+          "sourceHeadingHtml": "<span class=\"manuscript-heading\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>独立王国与两派暗流（2025.9—2025.11）</strong></span>"
+        },
+        {
+          "id": "chapter-maocao-dec20",
+          "title": "一二·二〇清左事变（2025.12）",
+          "body": "<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:21pt\"><strong>【夜群夺权】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">步入 12 月中旬，果笑系建制派管理决意打破僵局，率先向作为左翼大本营的猫槽夜群发难。12 月 12 日深夜，建制派管理私聊猫槽夜群群主，提出“转让群主，转让也可以当管理”，并以“夜间群太多极左，之前想过分裂”为由，提议将夜群改为日常禁言的纯夜间群。夜群群主当即回绝称：“篡群夺权，群主不是铁椅子，要能上能下、能留能转，我不想做第七排。”与此同时，白菜人等管理亦在私下将夜群群主定性为“网左”，扬言发表声明正式切割夜间群。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">面对大群管理层的步步紧逼，猫槽夜群群主陷入首鼠两端的困境：其既不愿轻易交出夜群控制权，又不愿与大群公开决裂背负分裂之名，在对方私聊安抚称系“误会”后便放松了警惕，未能提前构筑防备机制。</p>\n<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:21pt\"><strong>【夜群爆破】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">2025 年 12 月 20 日凌晨 0 时 52 分，事变骤然打响。建制派管理员和小猫晒太阳将账号“看你紫叠西服洋不洋气”（该词句早于 10 月 27 日即曾由和小猫晒太阳本人在夜群提及）邀请进入猫槽夜群。该账号入群后，在数分钟内连续发送大量涉政违规敏感图片并旋即遭到举报，致使猫槽夜群当场被系统封停，群内大批成员的 QQ 账号亦遭连带封禁。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">事发仅数分钟后，和小猫晒太阳在群内佯装惊诧询问该号来历，另一建制派管理员“.....”亦配合追问“是不是你一键邀请了”，并于当日上午 11 时 45 分在大群“三司”以红底字通告全体成员“夜群炸了”。左翼群友迅速查出拉人记录，怒斥建制派管理系蓄谋已久的“自导自演、贼喊捉贼”。经此一击，左翼赖以栖身的夜群阵地灰飞烟灭；而此前试图维持妥协的原夜群群主在痛失群聊后，仅换来新建夜间群的一个普通管理员席位，被流亡左派痛惜而讥讽地比作“现实版的华（华国锋）”。</p>\n<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:21pt\"><strong>【大群清左】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">夜群既毁，大群“三司”的全面清洗旋即于 12 月 20 日白天展开。决定胜负的天平最终倒向了建制派一侧——长期居中不问世事的吧主兼大群群主 die，在长久旁观群内争端后选择下场站队建制派，亲自出手将同级管理员无法撼动的左翼元老 bin 哥移出群聊（此前另一名数字昵称默认头像的吧务亦被撤换为立场偏建制的加拿大留学生）。随着群主亲自下场，维持数月的派系均势瞬间瓦解。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">当日上午 10 时 53 分许，管理员 penicillin 代表群管理组在大群正式发布《清理公告》，援引群规第一条“禁止以任何形式侮辱、恶搞、曲解历史人物”，宣布“即日起集中清理违规账号，严格执行群规，不设过渡期，不再重复警告”。下午 15 时 43 分前后，清洗进入高潮：钢铁公司美咲在内部直言“扫净屋子，走新发展路线”，老娘舅大石头附和“老东西阻碍发展了”；在大群公屏上，钢铁公司美咲高调宣布“目前情况已彻底铲除反革命集团”，管理员“.....”与绿豆亦接连刷出“猫槽明天会更好”以示庆贺。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">在这场雷霆清洗中，以 bin 哥、矢禾女、伯利克里、福 gaka、“至高”等为代表的十月后入群左翼活跃骨干被悉数踢除或愤而退群。事变发生后，作为反抗方核心人物之一的矢禾女迅速搜集群聊截图与亲历者口述，制作了长达十页的《炮打伪猫草，我的一张大字报》公诸各群，系统揭露自十月清洗至夜群爆破的事变内幕。经此“一二·二〇清左事变”，早期左右共处于一炉的旧猫槽宣告终结，猫槽社群自此正式裂变为果笑系建制派独掌的官方猫槽与流亡左翼另立的新阵营。</p>\n<p class=\"manuscript-paragraph manuscript-blank\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:0pt\"><br></p>",
+          "summary": "",
+          "publication": "published",
+          "completion": "complete",
+          "sourceRefs": [
+            {
+              "sourceId": "source-formal-external",
+              "pages": []
+            }
+          ],
+          "editorialNotes": [],
+          "order": 3,
+          "sourceHeading": "一二·二〇清左事变（2025.12）",
+          "sourceHeadingHtml": "<span class=\"manuscript-heading\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>一二·二〇清左事变（2025.12）</strong></span>"
         }
-      ]
+      ],
+      "sourceHeading": "要乐奈吐槽吧志",
+      "sourceHeadingHtml": "<span class=\"manuscript-heading\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>要乐奈吐槽吧志</strong></span>"
     },
     {
       "id": "toucao",
       "title": "偷槽志",
       "body": "",
-      "summary": "",
+      "summary": "大锤哥与雨指导建起偷槽，贴吧被封后，群聊靠外群引流继续存在。高尔夫从两群往来的常客变成被素槽驱逐的流毒，又与布罗兹轮流主持偷槽，双方的纠葛延续了数月。",
       "publication": "published",
       "completion": "complete",
-      "sourceRefs": [],
+      "sourceRefs": [
+        {
+          "sourceId": "source-formal-external",
+          "pages": []
+        }
+      ],
       "editorialNotes": [],
       "order": 2,
       "characterIds": [],
@@ -12582,33 +12729,93 @@
       "chapters": [
         {
           "id": "chapter-toucao",
-          "title": "偷摸零吐槽吧",
-          "body": "<p>偷摸零吐槽吧，又称偷槽/偷群/灯槽/灯群，是以皮套“高松灯”为主题的mygo皮套键政贴吧。偷摸零吐槽吧和长崎素世吐槽吧是同一时期的产物，都是2025年暑假模仿椎名立希吐槽吧成立的，创始成员包括雨指导、大锤哥和耄耋（大锤哥就是素槽第一个流毒）。由于雨指导和大锤哥都是希槽出身，偷槽早期主要持建制派立场，特色是一个名叫“又又又又（” 又指导）的群聊是皮套“二叶筑紫”和“高松灯”的梦女，经常在群里分享资料，品评两人的 cp。但是在2026年后，随着早期管理逐渐隐退，偷槽管理逐渐落入高尔夫（他也是素槽另一个流毒）、布罗兹等极端反要乐奈（反第一代领导人）派手中，群聊主要内容变为和左派斗争，以及辱猫（侮辱第一代领导人），不再自认建制派群聊。大约在2026年2月，高尔夫取代雨指导成为偷槽群主，因为他素槽流毒的身份以及 3 月至 5 月的素槽高尔夫风波，偷槽成为高尔夫和素槽对抗的基地。5 月后高尔夫风波结束，偷槽肃清了所有素槽成员，继续发展。</p>",
+          "title": "概述",
+          "body": "<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:0pt\">偷摸零吐槽吧（简称“偷槽”，亦称“灯槽”），是 2025 年盛夏椎名立希吐槽吧（简称“希槽”）爆火后衍生的主要 MyGO 皮套键政社群之一。该群围绕第二代“高松灯”（即“灯”或“2”）这一皮套展开历史与政治讨论，天然汇聚了反对第一代“要乐奈”（即“猫”）及其左翼拥趸、推崇改革开放与市场经济的右翼群友。在槽系政治光谱中，若以小王吧居最左、朴吧居最右、素槽与希槽居中轴，偷槽便落于素槽、希槽与朴吧之间，与左翼大本营要乐奈吐槽吧（简称“猫槽”）遥相对峙。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:0pt\">在组织形态上，偷槽最显著的特征在于其长期作为“无吧之群”存续。因母贴吧在 2025 年秋末的封禁浪潮中覆灭且长达一年未能重建，偷槽成为槽系中唯一无法依托贴吧宣群的社群，只能长期依赖其他键政群直接引流。这一结构性制约既限制了其人口规模（全盛时亦不过百余人），也使大批朴吧成员（简称“朴友”）得以涌入其中，推动群内整体意识形态持续右移。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:0pt\">在槽系地缘政治中，偷槽是与素槽渊源最深、纠葛最烈的外部社群。其初代创始人之一陕西大锤哥（简称“大锤哥”）系素槽史上“第一流毒”，后期跻身“双峰群主”之一并充当精神领袖的高尔夫球爱好者（简称“高尔夫”，大号 Rossevelt）更是与素槽缠斗半年的著名流毒。两代素槽流毒相继主政于此，使两群在经历早期的短暂蜜月后，滑入了长达五个余月的“高尔夫战争”（2025.12.20—2026.5.30）。</p>\n<hr class=\"manuscript-rule\">",
           "summary": "",
           "publication": "published",
           "completion": "complete",
           "sourceRefs": [
             {
-              "sourceId": "source-history",
-              "pages": [
-                16
-              ]
+              "sourceId": "source-formal-external",
+              "pages": []
             }
           ],
           "editorialNotes": [],
           "order": 0,
-          "sourceHeading": "【补充信息：偷摸零吐槽吧】"
+          "sourceHeading": "概 述",
+          "sourceHeadingHtml": "<span class=\"manuscript-heading\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>概 述</strong></span>"
+        },
+        {
+          "id": "chapter-toucao-founding",
+          "title": "草创与无吧岁月（2025.8—2025.11）",
+          "body": "<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:21pt\"><strong>【大锤建群】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:0pt\">偷槽与猫槽大抵建立于同一时期，皆在 2025 年 8 月下旬，略晚于 7 月草创的素槽。初代群聊由大锤哥与雨指导（群内习称“李龙猫”）共同创立。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:0pt\">溯其前史，大锤哥本出身于邦系群聊，2025 年七八月间曾与 im（即 Imagedunuage）、三峡电网一道在邦群活跃炒作，后转入希槽并与素槽缔造者梦指导（即晚安梦梦梦）结为微信好友。10 月上旬，大锤哥在素槽草创期因“乳猫”、转发敏感记录及擅自搬运梦指导朋友圈而历经“三起三落”，沦为素槽首个流毒；但在 10 月 24 日其潜伏小号“海南粽煮息”被识破清退之前，大锤哥仍于 10 月 20 日在素槽 4 群公开宣群偷槽 2 群，洗涤剂量子等一众素槽群友亦由此首度踏足偷槽。</p>\n<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:21pt\"><strong>【早期生态】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:0pt\">偷槽早期的右翼基本盘大体可分为两脉：一脉是与希槽渊源颇深的温和建制右翼，包括雨指导、流水不争先、Aoko、祝融机等人（其中流水不争先同为素槽十月系元老，Aoko 日后亦被引入素槽）；另一脉则是自朴吧引流而来、极端反“猫”反左的激进朴友。不过在草创之初，群内意识形态分野尚未泾渭分明，经大锤哥引流而来的矢禾女、根鸟等左翼群友亦曾在群内颇为活跃。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:0pt\">在早期成员中，建群伊始便已入群的高尔夫最为引人注目。其持鲜明的反左与自由市场经济立场，推崇“紫”，言辞激进且富于进攻性。素槽元老空指导（即空割）亦系偷槽首批成员，彼时他持政治自由主义立场，因与高尔夫同好“紫”且皆不喜“猫”而相谈甚欢，一度有意将高尔夫培养为自己在素槽的自由派（“目田”）接班人（直至 2026 年秋冬空指导转向自由左翼与委员会共产主义、公开抨击新自由主义，昔日并肩的二人方才彻底分道扬镳）。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:0pt\">硬核键政之外，早期偷槽尚有一“梦男”一“梦女”颇具风采：群友“3emoji”系重度周公梦男，常以独特语调倾诉仰慕；又指导（即“又双叒叕”）则系二叶筑紫梦女，凭借丰富学识与小众史料发掘出“二叶筑紫与高松灯”的历史 CP，成为群内一景。</p>\n<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:21pt\"><strong>【无吧之群】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:0pt\">2025 年 10 月末至 11 月初，槽系贴吧遭遇大规模封禁浪潮。相较于尚能依托后备吧或旧帖维系的兄弟社群，偷槽遭受的打击尤为致命——母贴吧“偷摸零吐槽吧”被封后长期未能重建，致使偷槽沦为槽系中唯一的“无吧之群”（这一局面直至一年后的 2026 年 11 月初“偷摸零爱吧”兴起方才改变）。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:0pt\">失去贴吧这一大众引流漏斗后，偷槽不得不完全依赖从其他键政群直接吸纳成员。这一方面使其体量始终受限，至 11 月末发展至偷槽五群时约八十余人，已属其历史上规模最盛的阶段之一；另一方面，引流渠道的高度圈层化使云幻、“皇汉安人朱加什维利”等大批朴友集中涌入，进一步加深了偷槽反左、亲朴的右翼色彩。</p>\n<hr class=\"manuscript-rule\">",
+          "summary": "",
+          "publication": "published",
+          "completion": "complete",
+          "sourceRefs": [
+            {
+              "sourceId": "source-formal-external",
+              "pages": []
+            }
+          ],
+          "editorialNotes": [],
+          "order": 1,
+          "sourceHeading": "草创与无吧岁月（2025.8—2025.11）",
+          "sourceHeadingHtml": "<span class=\"manuscript-heading\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>草创与无吧岁月（2025.8—2025.11）</strong></span>"
+        },
+        {
+          "id": "chapter-toucao-dual",
+          "title": "决裂与双峰体制（2025.11—2026.2）",
+          "body": "<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:21pt\"><strong>【短暂蜜月】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:0pt\">至 2025 年 11 月末，偷槽五群内部权力格局已趋明朗：雨指导执掌群主之位，大锤哥退居管理员，高尔夫彼时虽发言活跃，尚未进入管理层。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:0pt\">随着 11 月 21 日素槽第二代领导集体上台、内部局势企稳，素槽与偷槽迎来了一段短暂的蜜月期。洗涤剂量子、清角吹寒、SA（即 Setite Antediluvian）等素槽十月系骨干在“键海遨游”期间频频活跃于偷槽五群，与群内右翼激辩闲聊；偷槽活跃成员亦开始反向流入素槽——12 月 2 日，高尔夫在洗涤剂量子的引荐下正式加入素槽主群，并于 12 月 11 日进入核心小山头“新世纪百货商场”。彼时两群尚能求同存异，未料十余日后的一场冲突便令关系急转直下。</p>\n<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:21pt\"><strong>【灭蛤风波】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:0pt\">高尔夫进入素槽主群与百货商场后保持了高强度发言，虽带有一定反左攻击性，起初尚能与众人正常交流。矛盾的导火索源于素槽主群内“蛤左”众多：高尔夫因厌恶群内跟风风气，连带迁怒于“蛤”，遂在素槽大群将昵称改为“灭蛤者”终日攻讦。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:0pt\">12 月 19 日，高尔夫在小山头内与自希槽流亡、曾创立“桃花源”的群友颜哼（外群化名“燕青”）爆发激烈语言冲突。小山头管理层先行将高尔夫禁言以平息事态（高尔夫事后斥之为“小团体权我”）；高尔夫愤懑难平，遂将小山头的争端直接引至素槽大群继续激烈开火。面对管理员“再吵即踢”的警告，高尔夫拒不服软，最终于 12 月 20 日被正式移出素槽（依据四天前刚颁布的《修订的素槽群规》定性除名），与大锤哥、陈爹并列为素槽流毒。两群蜜月自此终结。</p>\n<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:21pt\"><strong>【双峰群主】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:0pt\">高尔夫被逐后，偷槽与素槽的关系在偷槽六群至十一群期间（约 2026 年 1 月至 3 月）跌入冰点。受高尔夫冲突波及，时任群主雨指导任内的偷槽陆续踢除了大批素槽背景群友，仅清角吹寒与空指导等极少数人尚能同时留存于两群之中；期间虽有偷槽群友“小苹果”专程赴素槽提议恢复两群正常往来，终因积怨已深而不了了之。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:0pt\">与此同时，高尔夫在偷槽内部声望日隆。至 2026 年初（约 2、3 月间），高尔夫引荐铁托派群友布罗兹入主管理层，确立了由高尔夫与布罗兹轮流担任群主的“双峰群主”体制（原群主雨指导退居群内），高尔夫由此正式成为偷槽的掌舵者与精神旗帜。</p>\n<hr class=\"manuscript-rule\">",
+          "summary": "",
+          "publication": "published",
+          "completion": "complete",
+          "sourceRefs": [
+            {
+              "sourceId": "source-formal-external",
+              "pages": []
+            }
+          ],
+          "editorialNotes": [],
+          "order": 2,
+          "sourceHeading": "决裂与双峰体制（2025.11—2026.2）",
+          "sourceHeadingHtml": "<span class=\"manuscript-heading\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>决裂与双峰体制（2025.11—2026.2）</strong></span>"
+        },
+        {
+          "id": "chapter-toucao-golf",
+          "title": "高尔夫战争（2026.1—2026.5）",
+          "body": "<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:21pt\"><strong>【潜伏平反】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:0pt\">尽管两群在组织上处于冷战状态，高尔夫与素槽的纠葛却远未结束。2026 年 1 月至 3 月间，高尔夫屡屡变换小号重返素槽活动：在素槽大群，他以“汉左誓死保卫计划经济”“亚当 smith”等马甲效仿朴群作风大搞反串；在小山头，他更以“网友艾顺玛”之名成功潜伏近一个月（当时仅 im 与空指导知晓其真身，清角吹寒等管理一度坚信其并非高尔夫，甚至在山头特别法庭上与其他管理为此争辩），并于 3 月一度获得素槽短暂平反。</p>\n<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:21pt\"><strong>【再肃流毒】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:0pt\">然而，短暂的缓和无法弥合双方深层的意识形态裂痕。彼时素槽的早期宿敌“涛声依旧吧”群聊（简称“涛群”，2026 年 1 月起由曾任素槽双面间谍管理的 tianmsf 任群主、自称“蒋左”的 16 岁果粉串子“残灯难续”任管理）与高尔夫往来密切。高尔夫在涛群高调炒作“屠素”“灭素兴涛”，并抛出了后来被 SA 归纳为“高尔夫主义”的五条激进语录——“图纳，图左，图团，图素，图辣”。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:0pt\">在素槽内部，左翼群友西园寺出任管理员与吧务令高尔夫极为不满，高尔夫随即将其讥刺为“辣园寺”（并接连给多名素槽左翼扣帽）；加之当时素槽群友根鸟发表“乳二”（攻击第二代）言论而管理层未予惩处，更令高尔夫怒不可遏。在偷槽与素槽全面对抗的态势下，2026 年 4 月 1 日，即将退网的 im 主持撰写红头文件，再度宣布肃清高尔夫流毒，标志着素槽与高尔夫的又一次正式决裂。（颇具戏剧性的是，高尔夫事后曾私信 im 撰写长篇诚恳道歉信以求和解，不料 im 读罢仅回了一句标志性的“叫主人”，当场彻底点燃高尔夫怒火，双方再无转圜余地。）</p>\n<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:center;text-indent:21pt\"><strong>【高家军潮】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:0pt\">二度决裂后，高尔夫仍持续更换马甲潜入素槽辩经反串或窥看记录。据 SA 统计，高尔夫先后动用的小号多达十余个，诸如“看红旗飘”“长期爱素食”“弗里德曼”“偏左的朴”“经济极左人士勒布朗”等不一而足。令人始料未及的是，其极具辨识度的马甲命名方式竟在素槽内部引发了一场反向解构的玩梗热潮——大批素槽群友纷纷效仿其句式，将群昵称改为“××誓死保卫××”，戏称为“高家军”风潮。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:0pt\">这场横跨两群、兼具火药味与荒诞色彩的“高尔夫战争”，直至 2026 年 5 月末心上秋卸任素槽群主前后方才渐告平息（此后高尔夫曾于 8 月一度复出，至 10 月淡出隐退）。而偷槽在历经与素槽的长期对峙后，亦继续在右翼键政圈中独立演化，直至 2026 年 11 月“偷摸零爱吧”兴起，方才开启其有吧时代的后话。</p>\n<p class=\"manuscript-paragraph manuscript-blank\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:0pt\"><br></p>\n<p class=\"manuscript-paragraph manuscript-blank\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:0pt\"><br></p>",
+          "summary": "",
+          "publication": "published",
+          "completion": "complete",
+          "sourceRefs": [
+            {
+              "sourceId": "source-formal-external",
+              "pages": []
+            }
+          ],
+          "editorialNotes": [],
+          "order": 3,
+          "sourceHeading": "高尔夫战争（2026.1—2026.5）",
+          "sourceHeadingHtml": "<span class=\"manuscript-heading\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>高尔夫战争（2026.1—2026.5）</strong></span>"
         }
-      ]
+      ],
+      "sourceHeading": "偷摸零吐槽吧志",
+      "sourceHeadingHtml": "<span class=\"manuscript-heading\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>偷摸零吐槽吧志</strong></span>"
     },
     {
       "id": "pubar",
       "title": "朴吧志",
       "body": "",
-      "summary": "",
+      "summary": "五学流民进入朴吧，百指导带起反串风潮，少女乐队皮套也在此逐渐成形。清兔、封号与迁往汉江接连改变了群体面貌，旧人退隐、新人掌权，诸槽则带着从朴吧继承的玩法各自发展。",
       "publication": "published",
       "completion": "complete",
-      "sourceRefs": [],
+      "sourceRefs": [
+        {
+          "sourceId": "source-formal-external",
+          "pages": []
+        }
+      ],
       "editorialNotes": [],
       "order": 3,
       "characterIds": [],
@@ -12616,25 +12823,151 @@
       "chapters": [
         {
           "id": "chapter-pubar",
-          "title": "朴正熙吧",
-          "body": "<p>朴正熙吧，简称朴吧，是鉴证圈一个及其特殊的存在，他和素槽一样经历了不同时期的演变。最早的朴吧正如吧名“朴正熙吧”一样，是讨论韩国政治剧《第五共和国》的历史贴吧，后来随着2022年以来键盘政治的兴起，朴正熙吧成为了左右两派交锋的战场。不同于一般鉴证贴吧，朴吧特别强调论政的“油麦感”（即幽默感），比起实际的政治立场，朴吧更在意你是否能以有幽默感，令人捧腹或者会心一笑的形式表达出来。鉴证圈如今两大重要法宝，“皮套论政”和“定型文”都是朴吧首先发明的。到了2024年，朴吧主要构成成分为有幽默感的建制派（俗称为“兔友”），用mygo角色皮套和要乐奈的定型文讨论。在2025年，朴吧吧主“星野爱”发动了“清兔”运动，肃清了吧内持建制派观点的吧友(“兔友”)。清兔运动影响深远，被驱逐的建制派朴友延续了皮套论政做法，直接促成了持建制派观点的“椎名立希吐槽吧”的建立；而朴吧本身在温和派离开后不可避免向着无底线和恶俗化迅速滑落，建制派的位置被极端汉民族主义群体“皇汉”所填补，朴吧的“油麦感”异化为了开“主唱”们的无底线笑话，挑战普遍的道德底线，并对要乐奈极尽所能辱骂。王斯洛夫、星野爱都是代表人物。</p>",
+          "title": "概述",
+          "body": "<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">朴正熙吧乃简中互联网最具传奇色彩的键政社群，亦是整个少女乐队槽系亚文化的共同“祖庭”。该吧发轫于精朝旧吧遗址与韩剧《第五共和国》的“五学”讨论，数载间历经赛博科米、红白歌会、反串天堂、激进反毛及皇汉乐园等多重演变，巅峰时关注者逾十三万、累计发帖近五百万，一手开创了“定型文反解构”与“皮套键政”两套深刻改写键政圈生态的底层炒作范式。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">在社群结构上，朴吧与希槽严密集权的寡头堡垒体制适成两极。其最鲜明的特质，在于“高层路线百花齐放、底层同温层极弱”的无序大帐篷生态：自百指导、星野爱、王思洛夫（亦作王斯洛夫）、卡卡巴巴羊（简称巴巴羊）、汐念，至后期崛起的洛克威尔法典，各路强人名流轮番登场；伴随数度贴吧迁徙、内部清洗与吧友大会，社群底色随掌权者更迭反复变色。这种不设边界的野蛮生长，既在裂变中直接催生了希槽等建制派槽系分支，亦因后期的开盒恶俗与低米线烂炒，使其渐为成熟后的诸槽所疏离。</p>\n<p class=\"manuscript-paragraph manuscript-blank\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><br></p>",
           "summary": "",
           "publication": "published",
           "completion": "complete",
           "sourceRefs": [
             {
-              "sourceId": "source-history",
-              "pages": [
-                14,
-                15
-              ]
+              "sourceId": "source-formal-external",
+              "pages": []
             }
           ],
           "editorialNotes": [],
           "order": 0,
-          "sourceHeading": "【补充信息：朴正熙吧】“反要乐奈皇汉的恶俗无底线狂欢”"
+          "sourceHeading": "概 述",
+          "sourceHeadingHtml": "<span class=\"manuscript-heading\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>概 述</strong></span>"
+        },
+        {
+          "id": "chapter-pubar-founding",
+          "title": "草创与解构时代（2021—2024.7）",
+          "body": "<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>【五学入驻】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">朴吧创立之初本为左右互搏之所，首任吧主系一位“精朝老左派”，日后长期沿用的朝鲜国旗吧头即为其历史遗泽。2021 年“五学吧”被封后，大批五学流民迁入，令该吧作为键政据点重焕生机。2022 年前后的早期朴吧兼具五学梗吧与青年键政吧色彩，风气尚称“纯良”：五学爱好者、温和中左、开明建制与本土自由派杂处其间，常围绕后发民族国家崛起、社会主义市场机制与民主集中制等议题严肃辩经，并率先尝试以《战锤 40K》（帝皇、基里曼、荷鲁斯）及《咒术回战》（5t5）角色充当初代键政皮套。彼时朴吧与日后的宿敌“小王吧”甚至一度结为“友情吧”（王思洛夫尝追述小王吧原属己方阵营，后遭网左举报夺取）。</p>\n<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>【百指导开山】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">终结朴吧早期严肃辩经风气的转折点，是 2022 年 9 月“百指导”（ID“百花开后我开杀”“百花开千万杀”）的入驻。百指导高产发布《网左在他爷爷聊天时不小心聊到了挨饿的日子》等荒诞反串钓鱼帖，并大力推广以墨索里尼（称“墨指导”或“duce”）梗图戏谑解构毛左话语的早期定型文（后世套娃定型文戏称“用墨指导图反毛，这是朴吧的一大发明”）。其人虽两度炸号，早年亦常因“云fufu（孕妇）”等花边梗遭吧友调侃，却凭一己之力将朴吧引向无差别抽象解构的“反左大帐篷”。直至 2025 年夏，吧内仍流行追念“百指导晚年”的定型文，将其历史功绩概括为“与网左斗”与“搞自由朴吧把流量发展上去”两端。</p>\n<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>【抗神与无主】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">2023 年夏，朴吧反左大帐篷风格初步定型。因吧友主体仍秉持朴素爱国主义、频频批判逆向民族主义言论，遂招致“神友”动用“盒武器”大举爆吧并开盒多名吧友；朴友顶住开盒风险组织反击，在拉锯中锤炼出早期的社群认同。同年 8 月，中间派吧主“矿利普贝当”（亦系“墨圈”创始人）辞职，此后近一年吧主申请通道关闭，朴吧由此步入“只有解构没有建构、只有引流没有甄别”的无政府野蛮生长期。</p>\n<p class=\"manuscript-paragraph manuscript-blank\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><br></p>",
+          "summary": "",
+          "publication": "published",
+          "completion": "complete",
+          "sourceRefs": [
+            {
+              "sourceId": "source-formal-external",
+              "pages": []
+            }
+          ],
+          "editorialNotes": [],
+          "order": 1,
+          "sourceHeading": "草创与解构时代（2021—2024.7）",
+          "sourceHeadingHtml": "<span class=\"manuscript-heading\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>草创与解构时代（2021—2024.7）</strong></span>"
+        },
+        {
+          "id": "chapter-pubar-masks",
+          "title": "皮套诞生与朴王交恶（2024.7—2024.11）",
+          "body": "<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>【木柜子殖民】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">2024 年 7 月，老资历“最不清真的那位”申请吧主获批，上任仅一周便擅自将吧头更换为《BanG Dream! It's MyGO!!!!!》角色千早爱音，旋即迫于压力辞职。此举被视作“键政引流木柜子（少女乐队番爱好者）之始”。以吧务“人人皆国王”（查指导）为首的本土派虽极力抵制二次元涌入，然在随后的吧头公投中，得票第一的朴正熙肖像未能过审，吧主遂换上排名第二的“高松灯朴正熙”合成图，致使动漫受众持续涌入。</p>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">同年 8 月，“网红文吧”新吧主“火姬面”驱逐乐子人，大批流民携“邓氏鱼”及人物生卒年伪史图等隐喻玩法涌入朴吧，与吧内 MyGO 爱好者合流，正式锻造出以少女乐队角色对应五代领导核心的《邦多利键政皮套密码本》。至 11 月，吧主“肃齐万里贾逵”（肃指导）遭举报下台，木柜子群体在小王吧支持下竞逐吧主失利；胜出的朴系势力当即宣布驱逐纯二次元群体并换回朝鲜国旗旧吧头，而成熟的少女乐队皮套体系则作为核心遗产沉淀下来。</p>\n<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>【阳和平风波】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">与皮套范式成型同步，2024 年夏秋发酵的“阳和平争议”促成了朴吧首次大规模破圈。美籍左翼学者阳和平“原子弹下尽是冤魂”相关视频引发舆论哗然，部分网左在辩护中流露的逆向民族主义倾向被斥为“神左合流”。大批愤懑的民族主义者齐聚朴吧，创制出“疯狂的网左”及《墨选》体等海量定型文高强度反击，甚至迫使小王吧吧务发布反日军国主义公告自清。朴吧与小王吧围绕语录解构、反串钓鱼与互相举报的全面对抗自此步入高潮。</p>\n<p class=\"manuscript-paragraph manuscript-blank\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><br></p>",
+          "summary": "",
+          "publication": "published",
+          "completion": "complete",
+          "sourceRefs": [
+            {
+              "sourceId": "source-formal-external",
+              "pages": []
+            }
+          ],
+          "editorialNotes": [],
+          "order": 2,
+          "sourceHeading": "皮套诞生与朴王交恶（2024.7—2024.11）",
+          "sourceHeadingHtml": "<span class=\"manuscript-heading\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>皮套诞生与朴王交恶（2024.7—2024.11）</strong></span>"
+        },
+        {
+          "id": "chapter-pubar-purges",
+          "title": "清兔运动与七月重创（2025.1—2025.9）",
+          "body": "<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>【清兔运动】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">随着破圈引流，吧内肯定“前三十年”的建制派“兔友”与反毛老资历矛盾日炽。星野爱、王思洛夫与人人皆国王等核心层认定，建制史观对前三十年及文革敏感议题的回避，使网左垄断了“释经权”，导致兔友在思想辩经中沦为“网左的下位者”（所谓“不抛弃前三十年，与网左辩经永远处于下风”）；加之部分兔友自恃政治正确肆意举报异见，吧务层（含外围记载所称“摩指导清洗”）遂于 2025 年上半年发起大规模“清兔（驱兔）运动”，系统性封禁、驱逐亲毛及维护文革的兔友。这批被逐兔友既与朴吧反建制倾向切割，又完整继承了其皮套话术与反串幽默，遂于 2025 年春另辟“椎名立希吐槽吧”（希槽），直接拉开了槽系键政圈分立与盛夏爆火的序幕。</p>\n<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>【七月封号潮】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">清兔之后，失去制衡的朴吧迅速滑向最激进的反毛解构阶段，尤以小吧主王思洛夫高强度活动期为代表。2025 年 7 月，因吧内高频刷屏“湖南腊肉梗”触碰平台红线，朴正熙吧全体吧务遭到百度官方集中封禁，社群元气大伤。同年 9 月，与其缠斗经年的网左大本营“小王吧”亦在长期互挂举报中被官方永久封禁，喧嚣一时的“朴王之争”终以双双受创落幕。</p>\n<p class=\"manuscript-paragraph manuscript-blank\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><br></p>",
+          "summary": "",
+          "publication": "published",
+          "completion": "complete",
+          "sourceRefs": [
+            {
+              "sourceId": "source-formal-external",
+              "pages": []
+            }
+          ],
+          "editorialNotes": [],
+          "order": 3,
+          "sourceHeading": "清兔运动与七月重创（2025.1—2025.9）",
+          "sourceHeadingHtml": "<span class=\"manuscript-heading\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>清兔运动与七月重创（2025.1—2025.9）</strong></span>"
+        },
+        {
+          "id": "chapter-pubar-hanjiang",
+          "title": "汉江迁徙与后期变局（2026.1—今）",
+          "body": "<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>【转战汉江与五二大会】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">历经七月封号重创后，朴正熙吧主吧陷入严重限流。2026 年 1 月底，核心组织者“歌名小将星野爱”等人号召吧友战略转移至“汉江奇迹吧”（称“汉江新区”），喊出“建设汉江是朴吧的十年大计”。同年 5 月 2 日，朴系召开标志性的“吧友大会”改选领导层，新兴强人“洛克威尔法典”（ID“真左洛克威”，称“洛指导”）当选三字吧（朴吧）吧主并负责协调管理全部朴系贴吧；其人凭身兼朴吧吧主、朴正熙吧小吧与汉江奇迹吧小吧之职，事实上总揽了朴系各吧最高大权。</p>\n<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>【元老退隐与皇汉回潮】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">五二大会后的权力重组引发了深刻的人事与路线洗牌。至 2026 年下半年，功勋元老星野爱因与新吧务委员会路线分歧过大而退居二线（被戏称为“朴吧教员”独善其身），其力主的“清兔路线”渐遭边缘化，引致大批兔友回流；昔日风云人物王思洛夫与著名串子赤木哲相继隐退，曾与王思洛夫并称的卡卡巴巴羊亦被排挤出管理层。与此同时，主政的洛克威尔法典带有较鲜明的皇汉倾向，吧内皇汉叙事、GTA 新变体皮套与低米线烂炒泛滥，令不少早期老资历心生厌倦、感慨“因皇汉而脱朴”。</p>\n<p class=\"manuscript-paragraph manuscript-blank\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><br></p>",
+          "summary": "",
+          "publication": "published",
+          "completion": "complete",
+          "sourceRefs": [
+            {
+              "sourceId": "source-formal-external",
+              "pages": []
+            }
+          ],
+          "editorialNotes": [],
+          "order": 4,
+          "sourceHeading": "汉江迁徙与后期变局（2026.1—今）",
+          "sourceHeadingHtml": "<span class=\"manuscript-heading\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>汉江迁徙与后期变局（2026.1—今）</strong></span>"
+        },
+        {
+          "id": "chapter-pubar-ecology",
+          "title": "风云群像与生态特质",
+          "body": "<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>【风云群像】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">相较希槽垂拱而治的稳固寡头，朴吧实为各路草莽强人轮番弄潮的舞台。除开山舵手百指导与后期集权者洛克威尔法典外，中期组织核心星野爱（自认“经济左、文化右”，主张财富共享与工人自治而反对先锋队与文化左翼）对朴吧壮大为键政大派居功至伟；改开派威权民族主义者王思洛夫以港校背景传闻、凌厉反毛及“朴吧一霸、开盒狂魔、进群必炸”的凶名震慑圈内外；话题人物卡卡巴巴羊则以“朴吧大明星”及“朴兔”标签活跃于“见闻话题分享吧”诸群，亦因被网左反串骗出私照、假捐二百元风波等黑历史沦为圈内笑谈。此外，摩指导、汐念、水井喷头、因过于恶俗遭左人与安人联手切割的大串子赤木哲，乃至经济学素养较高的新凯恩斯主义者“绿欧姆”（greenΩ），共同构成了群魔乱舞又才具奇诡的朴系名人堂。</p>\n<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>【低米线大帐篷】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">外界常争论朴吧究系“解构一切反建制思潮的特殊威权派”，抑或“滑向虚无反毛的神系变种”。实则朴吧从未完成意识形态统一，其内部兼收朴兔、朴神、朴左、果粉乃至皇汉，俨然一座鱼龙混杂的赛博大帐篷。真正贯通各期的底层公约数，唯“现代犬儒乐子人”式的键政地狱笑话美学，以及一条不设底线的“低米线反左（反毛）”铁律而已。</p>\n<p class=\"manuscript-paragraph manuscript-blank\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><br></p>",
+          "summary": "",
+          "publication": "published",
+          "completion": "complete",
+          "sourceRefs": [
+            {
+              "sourceId": "source-formal-external",
+              "pages": []
+            }
+          ],
+          "editorialNotes": [],
+          "order": 5,
+          "sourceHeading": "风云群像与生态特质",
+          "sourceHeadingHtml": "<span class=\"manuscript-heading\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>风云群像与生态特质</strong></span>"
+        },
+        {
+          "id": "chapter-pubar-relations",
+          "title": "朴吧与诸槽关系总论",
+          "body": "<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">常言“槽系万物起朴”，朴吧对包括素槽在内的周边诸槽兼具“观念母体”与“反面镜像”的双重意义。</p>\n<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>【范式祖庭】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">话语谱系上，朴吧乃槽系文化的直接源头。不仅希槽、偷槽等早期骨干直接脱胎于朴吧流民，诸槽日常通用的套娃定型文与《邦多利键政皮套密码本》亦悉数承袭自朴吧。素槽核心层中，洗涤剂量子、清角吹寒、SA、不才樗等人入槽前皆有混迹或阅览朴吧的经历；初代领袖梦指导更因与王思洛夫著名的跨圈“和亲/CP”玩梗互动（一度改名“王思洛夫”），在圈内留下了“朴吧吧花”的戏称。</p>\n<h3 class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>【米线分野】</strong></h3>\n<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">价值取向上，成熟后的槽系社群则自觉完成了“去朴化”的文明切割。尤以确立“高米线理性讨论”群规与温情山头文化的第二代素槽为代表，面对后期朴吧泛滥的开盒恶俗、极端冲塔梗与皇汉撕咬，诸槽群友普遍持审视与排拒态度，乃至留下“朴吧无权为我授勋”等切割名言。昔日的引流祖庭，终在岁月淘洗中化作了槽系社群标定自身秩序与底线边界的外部参照。</p>\n<p class=\"manuscript-paragraph manuscript-blank\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><br></p>",
+          "summary": "",
+          "publication": "published",
+          "completion": "complete",
+          "sourceRefs": [
+            {
+              "sourceId": "source-formal-external",
+              "pages": []
+            }
+          ],
+          "editorialNotes": [],
+          "order": 6,
+          "sourceHeading": "朴吧与诸槽关系总论",
+          "sourceHeadingHtml": "<span class=\"manuscript-heading\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>朴吧与诸槽关系总论</strong></span>"
+        },
+        {
+          "id": "chapter-pubar-epilogue",
+          "title": "结语",
+          "body": "<p class=\"manuscript-paragraph\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\">纵观朴正熙吧数年浮沉，它如同一座永不停歇的亚文化活火山：凭无禁区的解构狂欢与草莽创造力，一手锻造出改写简中键政版图的定型文与皮套范式；却也因缺乏制度锚点与米线约束，在封禁、清洗与路线摇摆中不断吞噬自身元老、流散昔日精华，最终化作槽系群史遥远而喧嚣的源头背景。</p>\n<p class=\"manuscript-paragraph manuscript-blank\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><br></p>\n<p class=\"manuscript-paragraph manuscript-blank\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><br></p>",
+          "summary": "",
+          "publication": "published",
+          "completion": "complete",
+          "sourceRefs": [
+            {
+              "sourceId": "source-formal-external",
+              "pages": []
+            }
+          ],
+          "editorialNotes": [],
+          "order": 7,
+          "sourceHeading": "结语",
+          "sourceHeadingHtml": "<span class=\"manuscript-heading\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>结语</strong></span>"
         }
-      ]
+      ],
+      "sourceHeading": "朴正熙吧志",
+      "sourceHeadingHtml": "<span class=\"manuscript-heading\" style=\"font-size:10.5pt;color:#000000;font-family:&quot;方正锐正黑_GBK&quot;,&quot;Noto Sans CJK SC&quot;,&quot;Microsoft YaHei&quot;,sans-serif;text-align:justify;text-indent:21pt\"><strong>朴正熙吧志</strong></span>"
     },
     {
       "id": "erxicao",

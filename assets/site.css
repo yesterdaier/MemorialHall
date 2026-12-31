@@ -15,7 +15,7 @@ body.memorial{background:#090909;color:#aaa}body.memorial .site-header{backgroun
 .reader .manuscript-heading{display:block;font-size:inherit!important;font-weight:normal;overflow-wrap:anywhere}
 .reader .article-body .manuscript-paragraph{line-height:1.85;margin:0}
 .reader .article-body p.manuscript-paragraph{font-size:var(--manuscript-text-size)!important}
-.reader .article-body h2.manuscript-paragraph{font-size:var(--manuscript-subhead-size)!important;line-height:1.55}
+.reader .article-body h2.manuscript-paragraph,.reader .article-body h3.manuscript-paragraph{font-size:var(--manuscript-subhead-size)!important;line-height:1.55}
 .reader .article-body h2.manuscript-cover{font-size:clamp(1.75rem,4vw,2.375rem)!important;margin:0 0 .4em}
 .reader .manuscript-paragraph [style*="font-size"],.reader .manuscript-heading [style*="font-size"]{font-size:inherit!important}
 .manuscript-rule{border:0;border-top:1px solid #a0a0a0;margin:1.65em 0}

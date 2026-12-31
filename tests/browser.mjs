@@ -61,6 +61,15 @@ try{
  await visit('#/tables/admins');assert.deepEqual(await page.locator('thead th').allTextContents(),['人物','所属群聊／体系','职务','任期','备注与史料']);
  await visit('#/tables/main?group=g1');assert.equal(await page.locator('tbody tr').count(),2);await visit('#/tables/admins?record=term-1');assert.equal(await page.locator('tbody tr').count(),1);
  await visit('#/gazetteers');for(const t of data.treatises)await visit('#/gazetteers/'+t.id);
+ for(const [id,count,oldChapter] of [['xicao',7,'chapter-threeletters'],['maocao',4,'chapter-maocao'],['toucao',4,'chapter-toucao'],['pubar',8,'chapter-pubar']]){
+  await visit('#/gazetteers/'+id+'?chapter='+oldChapter);
+  assert.equal(await page.locator('.reader section[id^="chapter-"]').count(),count);
+  assert.equal(await page.locator('#chapter-'+oldChapter).count(),1);
+  assert.equal(await page.locator('.reader h1 .manuscript-heading').count(),1);
+  assert.equal(await page.locator('.article-body h3').first().evaluate(el=>getComputedStyle(el).textAlign),id==='pubar'?'justify':'center');
+  assert.ok(await page.locator('.article-body p.manuscript-paragraph').first().evaluate(el=>parseFloat(getComputedStyle(el).fontSize)>=18));
+  assert.equal(await page.locator('.reader .pending').count(),0);
+ }
  await visit('#/search?q='+encodeURIComponent('梦指导'));assert.ok(await page.locator('.result').count()>0);await visit('#/about');
  const sanitized=await page.evaluate(async()=>{const {sanitize}=await import('/assets/core.js');return sanitize('<p onclick="alert(1)">ok<script>alert(1)</script><img src="images/im.jpg" onerror="alert(1)"><a href="javascript:alert(1)">x</a><div style="position:fixed;background-image:url(https://evil.example/x)">x</div></p>');});assert.ok(!/onclick|onerror|<script|javascript:|position:|background-image/.test(sanitized));checks++;
  await page.setViewportSize({width:390,height:844});for(const route of ['#/chronicle','#/chronicle/event/election','#/chronicle/event/vol2-maocao','#/people','#/person/im','#/tables/main','#/tables/night','#/tables/shantou','#/gazetteers/xicao','#/search?q=山头']){await visit(route);assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1),route+' overflows');}
